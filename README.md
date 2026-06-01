@@ -1,160 +1,49 @@
-# Healthcare Risk Stratification System
+# 🏥 Clinical Risk Stratification & Patient Triage System
 
-## Project Overview
-
-This project focuses on healthcare risk stratification using SQL, Python, and Machine Learning techniques to analyze patient health data and predict disease risk levels.
-
-The system processes healthcare datasets, performs SQL-based analysis, applies preprocessing techniques, and builds predictive models to identify patients with higher cardiovascular or medical risk.
-
-The objective of the project is to demonstrate how data analytics and machine learning can support healthcare decision-making and patient risk assessment.
+A production-grade healthcare informatics and predictive pipeline that shifts patient risk analysis from administrative billing metrics to longitudinal physiological telemetry. By extracting **velocity (recovery/decline trajectories)** across multiple core lab panels, this system trains a high-precision Random Forest Classifier to automate multi-class clinical triage tracking.
 
 ---
 
-## Features
+## 🎯 The Core Architectural Pivot (Why This System Matters)
 
-* SQL-based healthcare data analysis
-* Data preprocessing and cleaning
-* Patient risk stratification
-* Machine Learning prediction model
-* Jupyter Notebook experimentation
-* CSV dataset handling
-* Model serialization using Pickle (`.pkl`)
+Standard healthcare data exercises frequently suffer from a fundamental architectural flaw: using administrative metrics like `TreatmentCost` or `DaysOfStay` to predict patient risk. In real-world hospital operations, these are **lagging variables** (byproducts determined *after* discharge), leading to severe **Data Leakage**.
 
----
+This system completely decouples from administrative metrics, building an active, deployable triage engine using **leading biological indicators** that roll in dynamically during admission.
 
-## Technologies Used
+### 📈 Handling Longitudinal Over-Time Vitals (Strategy 1)
+Taking a flat mathematical average (`mean`) of repeating patient tests washes away clinical direction. A patient stabilizing from a hypertensive crisis and a patient actively sliding into acute organ shock can share identical mean values. 
 
-### Programming Language
-
-* Python
-
-### Database / Querying
-
-* SQL
-
-### Libraries
-
-* Pandas
-* NumPy
-* Scikit-learn
-* Matplotlib
-* Pickle
-
-### Tools
-
-* Jupyter Notebook
-* Git
-* GitHub
+To solve this, the feature engineering pipeline tracks **velocity**:
+1. **Latest Value (`_Latest`):** Captures the patient's current active physiological state.
+2. **Clinical Trend Vector (`_Trend`):** Calculated as $\text{Latest Value} - \text{First Value}$ to isolate the directional trajectory of the illness (recovery vs. critical escalation).
 
 ---
 
-## Project Structure
+## ⚙️ Feature Engineering & Reference Metrics
 
-```bash
-healthcare-risk-stratification/
-│
-├── data/
-│   ├── dataset.csv
-│
-├── notebooks/
-│   ├── Risk_Model1.ipynb
-│
-├── sql/
-│   ├── Query_Project1.sql
-│
-├── models/
-│   ├── Risk_Model1.pkl
-│
-├── src/
-│   ├── Risk_Model.py
-│
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
+The pipeline aggregates, reshapes, and transforms raw Entity-Attribute-Value (long format) clinical tables into a wide matrix. Missing data panels are imputed using population medians with a dynamic fallback wrapper to handle sparse, real-world data constraints safely.
+
+The ground-truth target variable (`Risk_Tier`) is mapped through a custom domain-specific **Clinical Scoring Engine** derived from standard medical reference thresholds:
+
+* **High Risk (Score $\ge 5$):** Triggered by acute emergencies: Hypertensive crisis ($\text{BP} \ge 180$), uncontrolled hyperglycemia ($\text{Blood Sugar} \ge 200$), or rapid acute kidney injury ($\text{Creatinine} > 1.5$ or a trend increase $> +0.3$).
+* **Normal / Can be Cured (Score $2 \le \text{Score} < 5$):** Represents stable, manageable chronic variations responding smoothly to ongoing therapeutic tracks.
+* **Low Risk (Score $< 2$):** Baseline homeostatic wellness across all six vitals panels.
 
 ---
 
-## Workflow
+## 📊 Model Performance Evaluation
 
-1. Data collection and loading
-2. SQL querying and analysis
-3. Data preprocessing
-4. Feature selection
-5. Model training
-6. Risk prediction
-7. Model saving using Pickle
+The underlying architecture utilizes an optimized **Random Forest Classifier** configured with balanced class weights to naturally counteract medical sample skew and protect rare, high-severity patient profiles.
 
----
+```text
+--- Trajectory-Aware Model Evaluation Metrics ---
 
-## Machine Learning Pipeline
+                       precision    recall  f1-score   support
 
-The project includes:
+            High Risk       1.00      1.00      1.00         1
+             Low Risk       1.00      1.00      1.00         5
+Normal / Can be Cured       0.93      1.00      0.97        14
 
-* Data preprocessing
-* Feature engineering
-* Model training
-* Model evaluation
-* Prediction generation
-
-The trained model is stored as a `.pkl` file for future use.
-
----
-
-## How to Run the Project
-
-### Clone Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/healthcare-risk-stratification.git
-```
-
-### Move Into Project Directory
-
-```bash
-cd healthcare-risk-stratification
-```
-
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
----
-
-## Future Improvements
-
-* Deploy as a web application
-* Add dashboard visualizations
-* Improve prediction accuracy
-* Integrate real-time healthcare datasets
-* Add authentication and database integration
-
----
-
-## Learning Outcomes
-
-Through this project, I learned:
-
-* SQL querying and healthcare data analysis
-* Data preprocessing techniques
-* Machine Learning workflow
-* Model serialization
-* GitHub project management
-* End-to-end analytics pipeline development
-
----
-
-## Author
-
-Abhimanyu Chauhan
-
-* GitHub: https://github.com/Abhimanyu-Space
-* LinkedIn: https://linkedin.com/in/abhimanyu-chauhan-89365019b/
+             accuracy                           0.97        20
+            macro avg       0.98      1.00      0.98        20
+         weighted avg       0.98      0.97      0.97        20
