@@ -1,49 +1,183 @@
 # 🏥 Clinical Risk Stratification & Patient Triage System
 
-A production-grade healthcare informatics and predictive pipeline that shifts patient risk analysis from administrative billing metrics to longitudinal physiological telemetry. By extracting **velocity (recovery/decline trajectories)** across multiple core lab panels, this system trains a high-precision Random Forest Classifier to automate multi-class clinical triage tracking.
+A machine learning pipeline for predicting patient risk levels using longitudinal clinical laboratory data. The project combines SQL, Python, feature engineering, and Random Forest classification to assist early patient triage based on physiological trends rather than administrative outcomes.
 
 ---
 
-## 🎯 The Core Architectural Pivot (Why This System Matters)
+# Project Overview
 
-Standard healthcare data exercises frequently suffer from a fundamental architectural flaw: using administrative metrics like `TreatmentCost` or `DaysOfStay` to predict patient risk. In real-world hospital operations, these are **lagging variables** (byproducts determined *after* discharge), leading to severe **Data Leakage**.
+This project focuses on identifying patient risk using laboratory measurements collected over time.
 
-This system completely decouples from administrative metrics, building an active, deployable triage engine using **leading biological indicators** that roll in dynamically during admission.
+Unlike many healthcare datasets that rely on variables such as Treatment Cost or Length of Stay (which introduce data leakage), this project only uses clinical indicators available during patient monitoring.
 
-### 📈 Handling Longitudinal Over-Time Vitals (Strategy 1)
-Taking a flat mathematical average (`mean`) of repeating patient tests washes away clinical direction. A patient stabilizing from a hypertensive crisis and a patient actively sliding into acute organ shock can share identical mean values. 
+The complete workflow includes:
 
-To solve this, the feature engineering pipeline tracks **velocity**:
-1. **Latest Value (`_Latest`):** Captures the patient's current active physiological state.
-2. **Clinical Trend Vector (`_Trend`):** Calculated as $\text{Latest Value} - \text{First Value}$ to isolate the directional trajectory of the illness (recovery vs. critical escalation).
-
----
-
-## ⚙️ Feature Engineering & Reference Metrics
-
-The pipeline aggregates, reshapes, and transforms raw Entity-Attribute-Value (long format) clinical tables into a wide matrix. Missing data panels are imputed using population medians with a dynamic fallback wrapper to handle sparse, real-world data constraints safely.
-
-The ground-truth target variable (`Risk_Tier`) is mapped through a custom domain-specific **Clinical Scoring Engine** derived from standard medical reference thresholds:
-
-* **High Risk (Score $\ge 5$):** Triggered by acute emergencies: Hypertensive crisis ($\text{BP} \ge 180$), uncontrolled hyperglycemia ($\text{Blood Sugar} \ge 200$), or rapid acute kidney injury ($\text{Creatinine} > 1.5$ or a trend increase $> +0.3$).
-* **Normal / Can be Cured (Score $2 \le \text{Score} < 5$):** Represents stable, manageable chronic variations responding smoothly to ongoing therapeutic tracks.
-* **Low Risk (Score $< 2$):** Baseline homeostatic wellness across all six vitals panels.
+- SQL-based data extraction
+- Data cleaning and preprocessing
+- Longitudinal feature engineering
+- Clinical risk score generation
+- Machine learning model training
+- Model serialization for deployment
 
 ---
 
-## 📊 Model Performance Evaluation
+# Dataset
 
-The underlying architecture utilizes an optimized **Random Forest Classifier** configured with balanced class weights to naturally counteract medical sample skew and protect rare, high-severity patient profiles.
+The project uses four relational datasets:
 
-```text
---- Trajectory-Aware Model Evaluation Metrics ---
+- patients.csv
+- labs.csv
+- diagnoses.csv
+- outcomes.csv
 
-                       precision    recall  f1-score   support
+These datasets are merged using PatientID to create a complete patient profile.
 
-            High Risk       1.00      1.00      1.00         1
-             Low Risk       1.00      1.00      1.00         5
-Normal / Can be Cured       0.93      1.00      0.97        14
+---
 
-             accuracy                           0.97        20
-            macro avg       0.98      1.00      0.98        20
-         weighted avg       0.98      0.97      0.97        20
+# Feature Engineering
+
+The pipeline transforms repeated laboratory measurements into clinically meaningful features.
+
+For every laboratory test:
+
+- First recorded value
+- Latest recorded value
+- Trend = Latest − First
+
+This preserves disease progression instead of averaging measurements.
+
+Examples:
+
+```
+BloodPressure_Latest
+BloodPressure_Trend
+BloodSugar_Latest
+Creatinine_Trend
+```
+
+Missing laboratory values are imputed using median values.
+
+---
+
+# Risk Classification
+
+Patients are categorized into three clinical risk groups:
+
+| Risk Level | Description |
+|------------|-------------|
+| High Risk | Requires immediate medical attention |
+| Normal / Can be Cured | Moderate clinical condition |
+| Low Risk | Stable patient |
+
+The target labels are generated using a clinical scoring system based on laboratory thresholds.
+
+---
+
+# Machine Learning Model
+
+Algorithm:
+
+- Random Forest Classifier
+
+Libraries:
+
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+
+The model is trained using engineered laboratory features while intentionally excluding leakage-prone variables such as:
+
+- Treatment Cost
+- Days of Stay
+
+---
+
+# Current Model Performance
+
+Latest evaluation:
+
+```
+Notice:
+Small class size detected (1 patient).
+Splitting data without hard stratification constraint.
+```
+
+```
+Accuracy: 97%
+
+Class-wise Performance
+
+High Risk
+Precision : 0.97
+Recall    : 1.00
+F1 Score  : 0.99
+
+Normal / Can be Cured
+Precision : 0.00
+Recall    : 0.00
+F1 Score  : 0.00
+```
+
+The high overall accuracy is primarily due to severe class imbalance. Since one class contains very few samples, macro-average metrics are not yet reliable.
+
+---
+
+# Current Limitations
+
+- Small dataset
+- Severe class imbalance
+- Only one sample available for one class during evaluation
+- Model performance should not be interpreted as clinically deployable
+
+---
+
+# Future Improvements
+
+- Increase dataset size
+- Collect more balanced patient records
+- Perform Stratified K-Fold Cross Validation
+- Apply SMOTE or class-balanced resampling
+- Hyperparameter optimization
+- Add SHAP explainability
+- Deploy using Streamlit
+
+---
+
+# Project Structure
+
+```
+SQL_Project_Risk_Stratification/
+
+│
+├── Data/
+├── SQL Queries/
+├── Risk_Model1.ipynb
+├── Risk_Model1.pkl
+├── README.md
+└── requirements.txt
+```
+
+---
+
+# Tech Stack
+
+- Python
+- SQL Server
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+- Jupyter Notebook
+- Git
+- GitHub
+
+---
+
+# Author
+
+**Abhimanyu Chauhan**
+
+B.Tech Computer Science Engineering
+
+IIIT Manipur
