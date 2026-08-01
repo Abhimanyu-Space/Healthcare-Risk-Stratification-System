@@ -95,89 +95,32 @@ The model is trained using engineered laboratory features while intentionally ex
 
 # Current Model Performance
 
-Latest evaluation:
+Latest evaluation (200 patients, augmented labs, SMOTE-balanced training set):
 
 ```
-Notice:
-Small class size detected (1 patient).
-Splitting data without hard stratification constraint.
+Class counts before SMOTE: {'Normal / Can be Cured': 110, 'Low Risk': 66, 'High Risk': 24}
+Class counts after SMOTE (train only): {'Low Risk': 88, 'Normal / Can be Cured': 88, 'High Risk': 88}
+
+                       precision    recall  f1-score   support
+
+            High Risk       0.50      0.20      0.29         5
+             Low Risk       0.93      1.00      0.96        13
+Normal / Can be Cured       0.83      0.91      0.87        22
+
+             accuracy                           0.85        40
 ```
 
-```
-Accuracy: 97%
-
-Class-wise Performance
-
-High Risk
-Precision : 0.97
-Recall    : 1.00
-F1 Score  : 0.99
-
-Normal / Can be Cured
-Precision : 0.00
-Recall    : 0.00
-F1 Score  : 0.00
-```
-
-The high overall accuracy is primarily due to severe class imbalance. Since one class contains very few samples, macro-average metrics are not yet reliable.
-
----
+Every class now has real support. High Risk is still the hardest to call (only 24 of
+200 patients even after augmentation) -- that's a real reflection of how strict the
+scoring rule is, not a leftover data bug.
 
 # Current Limitations
 
-- Small dataset
-- Severe class imbalance
-- Only one sample available for one class during evaluation
-- Model performance should not be interpreted as clinically deployable
+- `data/labs.csv` now contains synthetic readings (clearly tagged `DataSource`) used to
+  fill in missing trend history -- this is a class-project augmentation technique, not
+  real additional patient data
+- High Risk (24 patients) is still the smallest class -- SMOTE helps training but real
+  additional High Risk patients would help more than synthetic oversampling ever can
+- `TreatmentCost` and patient `Name` are original synthetic fields, not clinically
+  meaningful -- kept for schema compatibility but not used as model features
 
----
-
-# Future Improvements
-
-- Increase dataset size
-- Collect more balanced patient records
-- Perform Stratified K-Fold Cross Validation
-- Apply SMOTE or class-balanced resampling
-- Hyperparameter optimization
-- Add SHAP explainability
-- Deploy using Streamlit
-
----
-
-# Project Structure
-
-```
-SQL_Project_Risk_Stratification/
-
-│
-├── Data/
-├── SQL Queries/
-├── Risk_Model1.ipynb
-├── Risk_Model1.pkl
-├── README.md
-└── requirements.txt
-```
-
----
-
-# Tech Stack
-
-- Python
-- SQL Server
-- Pandas
-- NumPy
-- Scikit-learn
-- Joblib
-- Jupyter Notebook
-- Git
-- GitHub
-
----
-
-# Author
-
-**Abhimanyu Chauhan**
-
-B.Tech Computer Science Engineering
-
-IIIT Manipur

@@ -1,0 +1,2401 @@
+LabID,PatientID,TestName,Result,NormalRange,ReadingOrder,DataSource
+1,1,Blood Pressure,128.0,90-120 mmHg,1,Synthetic
+2,1,Blood Pressure,128.5,90-120 mmHg,2,Synthetic
+3,1,Blood Sugar,216.6,70-140 mg/dL,1,Synthetic
+4,1,Blood Sugar,215.3,70-140 mg/dL,2,Synthetic
+5,1,Cholesterol,229.5,125-200 mg/dL,1,Synthetic
+6,1,Cholesterol,227.5,125-200 mg/dL,2,Synthetic
+7,1,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+8,1,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+9,1,Hemoglobin,14.3,12-17 g/dL,1,Synthetic
+10,1,Hemoglobin,15.5,12-17 g/dL,2,Synthetic
+11,1,Vitamin D,27.5,20-50 ng/mL,1,Synthetic
+12,1,Vitamin D,29.0,20-50 ng/mL,2,Synthetic
+13,2,Blood Pressure,111.1,90-120 mmHg,1,Synthetic
+14,2,Blood Pressure,113.8,90-120 mmHg,2,Synthetic
+15,2,Blood Sugar,245.0,70-140 mg/dL,1,Real
+16,2,Blood Sugar,246.2,70-140 mg/dL,2,Synthetic
+17,2,Cholesterol,154.4,125-200 mg/dL,1,Synthetic
+18,2,Cholesterol,155.6,125-200 mg/dL,2,Synthetic
+19,2,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+20,2,Creatinine,2.3,0.6-1.3 mg/dL,2,Synthetic
+21,2,Hemoglobin,13.6,12-17 g/dL,1,Synthetic
+22,2,Hemoglobin,13.3,12-17 g/dL,2,Synthetic
+23,2,Vitamin D,31.9,20-50 ng/mL,1,Synthetic
+24,2,Vitamin D,32.5,20-50 ng/mL,2,Synthetic
+25,3,Blood Pressure,107.3,90-120 mmHg,1,Synthetic
+26,3,Blood Pressure,103.3,90-120 mmHg,2,Synthetic
+27,3,Blood Sugar,80.1,70-140 mg/dL,1,Synthetic
+28,3,Blood Sugar,81.2,70-140 mg/dL,2,Synthetic
+29,3,Cholesterol,194.3,125-200 mg/dL,1,Synthetic
+30,3,Cholesterol,192.5,125-200 mg/dL,2,Synthetic
+31,3,Creatinine,0.7,0.6-1.3 mg/dL,1,Synthetic
+32,3,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+33,3,Hemoglobin,15.3,12-17 g/dL,1,Synthetic
+34,3,Hemoglobin,15.4,12-17 g/dL,2,Synthetic
+35,3,Vitamin D,34.6,20-50 ng/mL,1,Synthetic
+36,3,Vitamin D,34.6,20-50 ng/mL,2,Synthetic
+37,4,Blood Pressure,142.1,90-120 mmHg,1,Synthetic
+38,4,Blood Pressure,143.7,90-120 mmHg,2,Synthetic
+39,4,Blood Sugar,87.4,70-140 mg/dL,1,Synthetic
+40,4,Blood Sugar,87.4,70-140 mg/dL,2,Synthetic
+41,4,Cholesterol,254.3,125-200 mg/dL,1,Synthetic
+42,4,Cholesterol,252.7,125-200 mg/dL,2,Synthetic
+43,4,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+44,4,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+45,4,Hemoglobin,15.6,12-17 g/dL,1,Synthetic
+46,4,Hemoglobin,16.4,12-17 g/dL,2,Synthetic
+47,4,Vitamin D,162.8,20-50 ng/mL,1,Real
+48,4,Vitamin D,162.4,20-50 ng/mL,2,Synthetic
+49,5,Blood Pressure,126.3,90-120 mmHg,1,Synthetic
+50,5,Blood Pressure,126.4,90-120 mmHg,2,Synthetic
+51,5,Blood Sugar,123.5,70-140 mg/dL,1,Synthetic
+52,5,Blood Sugar,123.4,70-140 mg/dL,2,Synthetic
+53,5,Cholesterol,67.0,125-200 mg/dL,1,Real
+54,5,Cholesterol,65.3,125-200 mg/dL,2,Synthetic
+55,5,Creatinine,2.6,0.6-1.3 mg/dL,1,Synthetic
+56,5,Creatinine,1.0,0.6-1.3 mg/dL,2,Synthetic
+57,5,Hemoglobin,14.4,12-17 g/dL,1,Synthetic
+58,5,Hemoglobin,14.2,12-17 g/dL,2,Synthetic
+59,5,Vitamin D,25.5,20-50 ng/mL,1,Synthetic
+60,5,Vitamin D,27.5,20-50 ng/mL,2,Synthetic
+61,6,Blood Pressure,125.9,90-120 mmHg,1,Synthetic
+62,6,Blood Pressure,126.0,90-120 mmHg,2,Synthetic
+63,6,Blood Sugar,101.5,70-140 mg/dL,1,Synthetic
+64,6,Blood Sugar,99.8,70-140 mg/dL,2,Synthetic
+65,6,Cholesterol,181.8,125-200 mg/dL,1,Synthetic
+66,6,Cholesterol,175.5,125-200 mg/dL,2,Synthetic
+67,6,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+68,6,Creatinine,0.6,0.6-1.3 mg/dL,2,Synthetic
+69,6,Hemoglobin,13.7,12-17 g/dL,1,Synthetic
+70,6,Hemoglobin,15.0,12-17 g/dL,2,Synthetic
+71,6,Vitamin D,29.3,20-50 ng/mL,1,Synthetic
+72,6,Vitamin D,30.1,20-50 ng/mL,2,Synthetic
+73,7,Blood Pressure,133.8,90-120 mmHg,1,Real
+74,7,Blood Pressure,138.7,90-120 mmHg,2,Synthetic
+75,7,Blood Sugar,102.6,70-140 mg/dL,1,Synthetic
+76,7,Blood Sugar,103.9,70-140 mg/dL,2,Synthetic
+77,7,Cholesterol,142.0,125-200 mg/dL,1,Synthetic
+78,7,Cholesterol,143.4,125-200 mg/dL,2,Synthetic
+79,7,Creatinine,1.5,0.6-1.3 mg/dL,1,Synthetic
+80,7,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+81,7,Hemoglobin,90.2,12-17 g/dL,1,Real
+82,7,Hemoglobin,88.8,12-17 g/dL,2,Synthetic
+83,7,Vitamin D,296.9,20-50 ng/mL,1,Real
+84,7,Vitamin D,295.7,20-50 ng/mL,2,Synthetic
+85,8,Blood Pressure,131.5,90-120 mmHg,1,Synthetic
+86,8,Blood Pressure,133.0,90-120 mmHg,2,Synthetic
+87,8,Blood Sugar,79.0,70-140 mg/dL,1,Synthetic
+88,8,Blood Sugar,83.6,70-140 mg/dL,2,Synthetic
+89,8,Cholesterol,165.2,125-200 mg/dL,1,Synthetic
+90,8,Cholesterol,164.7,125-200 mg/dL,2,Synthetic
+91,8,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+92,8,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+93,8,Hemoglobin,89.9,12-17 g/dL,1,Real
+94,8,Hemoglobin,91.1,12-17 g/dL,2,Synthetic
+95,8,Vitamin D,24.6,20-50 ng/mL,1,Synthetic
+96,8,Vitamin D,23.5,20-50 ng/mL,2,Synthetic
+97,9,Blood Pressure,145.0,90-120 mmHg,1,Synthetic
+98,9,Blood Pressure,144.6,90-120 mmHg,2,Synthetic
+99,9,Blood Sugar,103.4,70-140 mg/dL,1,Synthetic
+100,9,Blood Sugar,102.0,70-140 mg/dL,2,Synthetic
+101,9,Cholesterol,194.6,125-200 mg/dL,1,Synthetic
+102,9,Cholesterol,199.0,125-200 mg/dL,2,Synthetic
+103,9,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+104,9,Creatinine,0.9,0.6-1.3 mg/dL,2,Synthetic
+105,9,Hemoglobin,242.6,12-17 g/dL,1,Real
+106,9,Hemoglobin,241.2,12-17 g/dL,2,Synthetic
+107,9,Vitamin D,34.8,20-50 ng/mL,1,Synthetic
+108,9,Vitamin D,34.4,20-50 ng/mL,2,Synthetic
+109,10,Blood Pressure,161.6,90-120 mmHg,1,Synthetic
+110,10,Blood Pressure,165.6,90-120 mmHg,2,Synthetic
+111,10,Blood Sugar,107.1,70-140 mg/dL,1,Synthetic
+112,10,Blood Sugar,108.8,70-140 mg/dL,2,Synthetic
+113,10,Cholesterol,165.6,125-200 mg/dL,1,Synthetic
+114,10,Cholesterol,171.8,125-200 mg/dL,2,Synthetic
+115,10,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+116,10,Creatinine,2.8,0.6-1.3 mg/dL,2,Synthetic
+117,10,Hemoglobin,15.0,12-17 g/dL,1,Synthetic
+118,10,Hemoglobin,12.2,12-17 g/dL,2,Synthetic
+119,10,Vitamin D,220.1,20-50 ng/mL,1,Real
+120,10,Vitamin D,218.4,20-50 ng/mL,2,Synthetic
+121,11,Blood Pressure,68.1,90-120 mmHg,1,Real
+122,11,Blood Pressure,69.5,90-120 mmHg,2,Synthetic
+123,11,Blood Sugar,105.1,70-140 mg/dL,1,Synthetic
+124,11,Blood Sugar,109.7,70-140 mg/dL,2,Synthetic
+125,11,Cholesterol,135.5,125-200 mg/dL,1,Real
+126,11,Cholesterol,143.4,125-200 mg/dL,2,Synthetic
+127,11,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+128,11,Creatinine,6.1,0.6-1.3 mg/dL,2,Synthetic
+129,11,Hemoglobin,13.0,12-17 g/dL,1,Synthetic
+130,11,Hemoglobin,11.7,12-17 g/dL,2,Synthetic
+131,11,Vitamin D,170.0,20-50 ng/mL,1,Real
+132,11,Vitamin D,168.7,20-50 ng/mL,2,Synthetic
+133,12,Blood Pressure,127.7,90-120 mmHg,1,Synthetic
+134,12,Blood Pressure,127.3,90-120 mmHg,2,Synthetic
+135,12,Blood Sugar,77.3,70-140 mg/dL,1,Synthetic
+136,12,Blood Sugar,80.0,70-140 mg/dL,2,Synthetic
+137,12,Cholesterol,232.9,125-200 mg/dL,1,Real
+138,12,Cholesterol,229.6,125-200 mg/dL,2,Synthetic
+139,12,Creatinine,261.2,0.6-1.3 mg/dL,1,Real
+140,12,Creatinine,262.6,0.6-1.3 mg/dL,2,Synthetic
+141,12,Hemoglobin,267.7,12-17 g/dL,1,Real
+142,12,Hemoglobin,267.2,12-17 g/dL,2,Synthetic
+143,12,Vitamin D,32.5,20-50 ng/mL,1,Synthetic
+144,12,Vitamin D,32.6,20-50 ng/mL,2,Synthetic
+145,13,Blood Pressure,128.7,90-120 mmHg,1,Synthetic
+146,13,Blood Pressure,134.1,90-120 mmHg,2,Synthetic
+147,13,Blood Sugar,79.3,70-140 mg/dL,1,Synthetic
+148,13,Blood Sugar,82.0,70-140 mg/dL,2,Synthetic
+149,13,Cholesterol,202.8,125-200 mg/dL,1,Synthetic
+150,13,Cholesterol,220.2,125-200 mg/dL,2,Synthetic
+151,13,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+152,13,Creatinine,4.7,0.6-1.3 mg/dL,2,Synthetic
+153,13,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+154,13,Hemoglobin,12.8,12-17 g/dL,2,Synthetic
+155,13,Vitamin D,25.8,20-50 ng/mL,1,Synthetic
+156,13,Vitamin D,23.1,20-50 ng/mL,2,Synthetic
+157,14,Blood Pressure,123.0,90-120 mmHg,1,Synthetic
+158,14,Blood Pressure,122.7,90-120 mmHg,2,Synthetic
+159,14,Blood Sugar,172.2,70-140 mg/dL,1,Real
+160,14,Blood Sugar,170.3,70-140 mg/dL,2,Synthetic
+161,14,Cholesterol,178.2,125-200 mg/dL,1,Synthetic
+162,14,Cholesterol,180.5,125-200 mg/dL,2,Synthetic
+163,14,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+164,14,Creatinine,1.4,0.6-1.3 mg/dL,2,Synthetic
+165,14,Hemoglobin,9.9,12-17 g/dL,1,Synthetic
+166,14,Hemoglobin,8.5,12-17 g/dL,2,Synthetic
+167,14,Vitamin D,26.8,20-50 ng/mL,1,Synthetic
+168,14,Vitamin D,24.6,20-50 ng/mL,2,Synthetic
+169,15,Blood Pressure,107.3,90-120 mmHg,1,Synthetic
+170,15,Blood Pressure,107.4,90-120 mmHg,2,Synthetic
+171,15,Blood Sugar,112.8,70-140 mg/dL,1,Synthetic
+172,15,Blood Sugar,113.1,70-140 mg/dL,2,Synthetic
+173,15,Cholesterol,240.1,125-200 mg/dL,1,Synthetic
+174,15,Cholesterol,237.5,125-200 mg/dL,2,Synthetic
+175,15,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+176,15,Creatinine,1.7,0.6-1.3 mg/dL,2,Synthetic
+177,15,Hemoglobin,16.1,12-17 g/dL,1,Synthetic
+178,15,Hemoglobin,14.4,12-17 g/dL,2,Synthetic
+179,15,Vitamin D,39.3,20-50 ng/mL,1,Synthetic
+180,15,Vitamin D,37.7,20-50 ng/mL,2,Synthetic
+181,16,Blood Pressure,126.3,90-120 mmHg,1,Synthetic
+182,16,Blood Pressure,129.4,90-120 mmHg,2,Synthetic
+183,16,Blood Sugar,68.0,70-140 mg/dL,1,Real
+184,16,Blood Sugar,69.6,70-140 mg/dL,2,Synthetic
+185,16,Cholesterol,209.4,125-200 mg/dL,1,Synthetic
+186,16,Cholesterol,209.6,125-200 mg/dL,2,Synthetic
+187,16,Creatinine,0.4,0.6-1.3 mg/dL,1,Synthetic
+188,16,Creatinine,0.7,0.6-1.3 mg/dL,2,Synthetic
+189,16,Hemoglobin,12.5,12-17 g/dL,1,Synthetic
+190,16,Hemoglobin,9.7,12-17 g/dL,2,Synthetic
+191,16,Vitamin D,28.5,20-50 ng/mL,1,Synthetic
+192,16,Vitamin D,28.9,20-50 ng/mL,2,Synthetic
+193,17,Blood Pressure,127.6,90-120 mmHg,1,Synthetic
+194,17,Blood Pressure,131.2,90-120 mmHg,2,Synthetic
+195,17,Blood Sugar,296.0,70-140 mg/dL,1,Real
+196,17,Blood Sugar,298.5,70-140 mg/dL,2,Synthetic
+197,17,Cholesterol,186.9,125-200 mg/dL,1,Real
+198,17,Cholesterol,187.2,125-200 mg/dL,2,Synthetic
+199,17,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+200,17,Creatinine,3.0,0.6-1.3 mg/dL,2,Synthetic
+201,17,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+202,17,Hemoglobin,10.6,12-17 g/dL,2,Synthetic
+203,17,Vitamin D,49.1,20-50 ng/mL,1,Synthetic
+204,17,Vitamin D,48.4,20-50 ng/mL,2,Synthetic
+205,18,Blood Pressure,141.8,90-120 mmHg,1,Synthetic
+206,18,Blood Pressure,143.3,90-120 mmHg,2,Synthetic
+207,18,Blood Sugar,96.9,70-140 mg/dL,1,Synthetic
+208,18,Blood Sugar,97.5,70-140 mg/dL,2,Synthetic
+209,18,Cholesterol,250.5,125-200 mg/dL,1,Synthetic
+210,18,Cholesterol,250.6,125-200 mg/dL,2,Synthetic
+211,18,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+212,18,Creatinine,3.9,0.6-1.3 mg/dL,2,Synthetic
+213,18,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+214,18,Hemoglobin,13.1,12-17 g/dL,2,Synthetic
+215,18,Vitamin D,38.0,20-50 ng/mL,1,Synthetic
+216,18,Vitamin D,34.9,20-50 ng/mL,2,Synthetic
+217,19,Blood Pressure,123.4,90-120 mmHg,1,Synthetic
+218,19,Blood Pressure,122.4,90-120 mmHg,2,Synthetic
+219,19,Blood Sugar,108.2,70-140 mg/dL,1,Synthetic
+220,19,Blood Sugar,107.0,70-140 mg/dL,2,Synthetic
+221,19,Cholesterol,228.5,125-200 mg/dL,1,Real
+222,19,Cholesterol,231.5,125-200 mg/dL,2,Synthetic
+223,19,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+224,19,Creatinine,1.2,0.6-1.3 mg/dL,2,Synthetic
+225,19,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+226,19,Hemoglobin,15.6,12-17 g/dL,2,Synthetic
+227,19,Vitamin D,31.0,20-50 ng/mL,1,Synthetic
+228,19,Vitamin D,32.2,20-50 ng/mL,2,Synthetic
+229,20,Blood Pressure,112.2,90-120 mmHg,1,Synthetic
+230,20,Blood Pressure,114.9,90-120 mmHg,2,Synthetic
+231,20,Blood Sugar,81.8,70-140 mg/dL,1,Synthetic
+232,20,Blood Sugar,87.1,70-140 mg/dL,2,Synthetic
+233,20,Cholesterol,222.0,125-200 mg/dL,1,Real
+234,20,Cholesterol,227.4,125-200 mg/dL,2,Synthetic
+235,20,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+236,20,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+237,20,Hemoglobin,9.9,12-17 g/dL,1,Synthetic
+238,20,Hemoglobin,6.5,12-17 g/dL,2,Synthetic
+239,20,Vitamin D,25.4,20-50 ng/mL,1,Synthetic
+240,20,Vitamin D,23.8,20-50 ng/mL,2,Synthetic
+241,21,Blood Pressure,115.2,90-120 mmHg,1,Synthetic
+242,21,Blood Pressure,117.3,90-120 mmHg,2,Synthetic
+243,21,Blood Sugar,103.7,70-140 mg/dL,1,Synthetic
+244,21,Blood Sugar,104.5,70-140 mg/dL,2,Synthetic
+245,21,Cholesterol,195.8,125-200 mg/dL,1,Synthetic
+246,21,Cholesterol,191.5,125-200 mg/dL,2,Synthetic
+247,21,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+248,21,Creatinine,3.1,0.6-1.3 mg/dL,2,Synthetic
+249,21,Hemoglobin,15.8,12-17 g/dL,1,Synthetic
+250,21,Hemoglobin,12.5,12-17 g/dL,2,Synthetic
+251,21,Vitamin D,31.8,20-50 ng/mL,1,Synthetic
+252,21,Vitamin D,30.4,20-50 ng/mL,2,Synthetic
+253,22,Blood Pressure,118.5,90-120 mmHg,1,Synthetic
+254,22,Blood Pressure,119.8,90-120 mmHg,2,Synthetic
+255,22,Blood Sugar,107.8,70-140 mg/dL,1,Synthetic
+256,22,Blood Sugar,111.5,70-140 mg/dL,2,Synthetic
+257,22,Cholesterol,200.0,125-200 mg/dL,1,Synthetic
+258,22,Cholesterol,201.6,125-200 mg/dL,2,Synthetic
+259,22,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+260,22,Creatinine,3.5,0.6-1.3 mg/dL,2,Synthetic
+261,22,Hemoglobin,156.5,12-17 g/dL,1,Real
+262,22,Hemoglobin,154.9,12-17 g/dL,2,Synthetic
+263,22,Vitamin D,36.0,20-50 ng/mL,1,Synthetic
+264,22,Vitamin D,33.3,20-50 ng/mL,2,Synthetic
+265,23,Blood Pressure,147.8,90-120 mmHg,1,Synthetic
+266,23,Blood Pressure,151.0,90-120 mmHg,2,Synthetic
+267,23,Blood Sugar,102.8,70-140 mg/dL,1,Synthetic
+268,23,Blood Sugar,105.5,70-140 mg/dL,2,Synthetic
+269,23,Cholesterol,169.0,125-200 mg/dL,1,Synthetic
+270,23,Cholesterol,162.8,125-200 mg/dL,2,Synthetic
+271,23,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+272,23,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+273,23,Hemoglobin,14.4,12-17 g/dL,1,Synthetic
+274,23,Hemoglobin,10.3,12-17 g/dL,2,Synthetic
+275,23,Vitamin D,27.4,20-50 ng/mL,1,Synthetic
+276,23,Vitamin D,26.5,20-50 ng/mL,2,Synthetic
+277,24,Blood Pressure,116.6,90-120 mmHg,1,Synthetic
+278,24,Blood Pressure,119.0,90-120 mmHg,2,Synthetic
+279,24,Blood Sugar,93.0,70-140 mg/dL,1,Synthetic
+280,24,Blood Sugar,94.6,70-140 mg/dL,2,Synthetic
+281,24,Cholesterol,221.6,125-200 mg/dL,1,Synthetic
+282,24,Cholesterol,215.6,125-200 mg/dL,2,Synthetic
+283,24,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+284,24,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+285,24,Hemoglobin,293.4,12-17 g/dL,1,Real
+286,24,Hemoglobin,294.3,12-17 g/dL,2,Synthetic
+287,24,Vitamin D,23.5,20-50 ng/mL,1,Synthetic
+288,24,Vitamin D,24.3,20-50 ng/mL,2,Synthetic
+289,25,Blood Pressure,128.2,90-120 mmHg,1,Synthetic
+290,25,Blood Pressure,129.3,90-120 mmHg,2,Synthetic
+291,25,Blood Sugar,91.9,70-140 mg/dL,1,Real
+292,25,Blood Sugar,95.6,70-140 mg/dL,2,Synthetic
+293,25,Cholesterol,247.4,125-200 mg/dL,1,Real
+294,25,Cholesterol,247.3,125-200 mg/dL,2,Synthetic
+295,25,Creatinine,118.4,0.6-1.3 mg/dL,1,Real
+296,25,Creatinine,122.4,0.6-1.3 mg/dL,2,Synthetic
+297,25,Hemoglobin,15.4,12-17 g/dL,1,Synthetic
+298,25,Hemoglobin,13.3,12-17 g/dL,2,Synthetic
+299,25,Vitamin D,46.0,20-50 ng/mL,1,Synthetic
+300,25,Vitamin D,45.1,20-50 ng/mL,2,Synthetic
+301,26,Blood Pressure,129.7,90-120 mmHg,1,Synthetic
+302,26,Blood Pressure,130.3,90-120 mmHg,2,Synthetic
+303,26,Blood Sugar,127.6,70-140 mg/dL,1,Real
+304,26,Blood Sugar,131.7,70-140 mg/dL,2,Synthetic
+305,26,Cholesterol,293.7,125-200 mg/dL,1,Real
+306,26,Cholesterol,289.1,125-200 mg/dL,2,Synthetic
+307,26,Creatinine,0.6,0.6-1.3 mg/dL,1,Synthetic
+308,26,Creatinine,1.6,0.6-1.3 mg/dL,2,Synthetic
+309,26,Hemoglobin,15.8,12-17 g/dL,1,Synthetic
+310,26,Hemoglobin,14.8,12-17 g/dL,2,Synthetic
+311,26,Vitamin D,21.0,20-50 ng/mL,1,Synthetic
+312,26,Vitamin D,21.1,20-50 ng/mL,2,Synthetic
+313,27,Blood Pressure,126.6,90-120 mmHg,1,Synthetic
+314,27,Blood Pressure,124.1,90-120 mmHg,2,Synthetic
+315,27,Blood Sugar,177.9,70-140 mg/dL,1,Synthetic
+316,27,Blood Sugar,179.5,70-140 mg/dL,2,Synthetic
+317,27,Cholesterol,199.2,125-200 mg/dL,1,Synthetic
+318,27,Cholesterol,197.7,125-200 mg/dL,2,Synthetic
+319,27,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+320,27,Creatinine,2.0,0.6-1.3 mg/dL,2,Synthetic
+321,27,Hemoglobin,12.8,12-17 g/dL,1,Synthetic
+322,27,Hemoglobin,11.1,12-17 g/dL,2,Synthetic
+323,27,Vitamin D,168.3,20-50 ng/mL,1,Real
+324,27,Vitamin D,167.6,20-50 ng/mL,2,Synthetic
+325,28,Blood Pressure,140.9,90-120 mmHg,1,Synthetic
+326,28,Blood Pressure,140.5,90-120 mmHg,2,Synthetic
+327,28,Blood Sugar,129.5,70-140 mg/dL,1,Synthetic
+328,28,Blood Sugar,130.3,70-140 mg/dL,2,Synthetic
+329,28,Cholesterol,195.3,125-200 mg/dL,1,Synthetic
+330,28,Cholesterol,196.8,125-200 mg/dL,2,Synthetic
+331,28,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+332,28,Creatinine,4.3,0.6-1.3 mg/dL,2,Synthetic
+333,28,Hemoglobin,13.3,12-17 g/dL,1,Synthetic
+334,28,Hemoglobin,10.8,12-17 g/dL,2,Synthetic
+335,28,Vitamin D,19.9,20-50 ng/mL,1,Synthetic
+336,28,Vitamin D,18.1,20-50 ng/mL,2,Synthetic
+337,29,Blood Pressure,146.1,90-120 mmHg,1,Synthetic
+338,29,Blood Pressure,149.7,90-120 mmHg,2,Synthetic
+339,29,Blood Sugar,223.4,70-140 mg/dL,1,Real
+340,29,Blood Sugar,231.4,70-140 mg/dL,2,Synthetic
+341,29,Cholesterol,186.8,125-200 mg/dL,1,Synthetic
+342,29,Cholesterol,182.2,125-200 mg/dL,2,Synthetic
+343,29,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+344,29,Creatinine,2.6,0.6-1.3 mg/dL,2,Synthetic
+345,29,Hemoglobin,115.0,12-17 g/dL,1,Real
+346,29,Hemoglobin,113.1,12-17 g/dL,2,Synthetic
+347,29,Vitamin D,45.5,20-50 ng/mL,1,Synthetic
+348,29,Vitamin D,42.2,20-50 ng/mL,2,Synthetic
+349,30,Blood Pressure,173.1,90-120 mmHg,1,Synthetic
+350,30,Blood Pressure,172.8,90-120 mmHg,2,Synthetic
+351,30,Blood Sugar,122.8,70-140 mg/dL,1,Synthetic
+352,30,Blood Sugar,122.1,70-140 mg/dL,2,Synthetic
+353,30,Cholesterol,185.2,125-200 mg/dL,1,Synthetic
+354,30,Cholesterol,180.6,125-200 mg/dL,2,Synthetic
+355,30,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+356,30,Creatinine,3.9,0.6-1.3 mg/dL,2,Synthetic
+357,30,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+358,30,Hemoglobin,13.9,12-17 g/dL,2,Synthetic
+359,30,Vitamin D,27.3,20-50 ng/mL,1,Synthetic
+360,30,Vitamin D,26.8,20-50 ng/mL,2,Synthetic
+361,31,Blood Pressure,144.0,90-120 mmHg,1,Synthetic
+362,31,Blood Pressure,145.4,90-120 mmHg,2,Synthetic
+363,31,Blood Sugar,96.4,70-140 mg/dL,1,Synthetic
+364,31,Blood Sugar,95.6,70-140 mg/dL,2,Synthetic
+365,31,Cholesterol,208.9,125-200 mg/dL,1,Synthetic
+366,31,Cholesterol,206.8,125-200 mg/dL,2,Synthetic
+367,31,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+368,31,Creatinine,2.8,0.6-1.3 mg/dL,2,Synthetic
+369,31,Hemoglobin,96.4,12-17 g/dL,1,Real
+370,31,Hemoglobin,94.6,12-17 g/dL,2,Synthetic
+371,31,Vitamin D,36.6,20-50 ng/mL,1,Synthetic
+372,31,Vitamin D,33.8,20-50 ng/mL,2,Synthetic
+373,32,Blood Pressure,112.5,90-120 mmHg,1,Synthetic
+374,32,Blood Pressure,112.4,90-120 mmHg,2,Synthetic
+375,32,Blood Sugar,86.4,70-140 mg/dL,1,Synthetic
+376,32,Blood Sugar,82.4,70-140 mg/dL,2,Synthetic
+377,32,Cholesterol,223.0,125-200 mg/dL,1,Synthetic
+378,32,Cholesterol,219.4,125-200 mg/dL,2,Synthetic
+379,32,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+380,32,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+381,32,Hemoglobin,15.2,12-17 g/dL,1,Synthetic
+382,32,Hemoglobin,16.2,12-17 g/dL,2,Synthetic
+383,32,Vitamin D,99.9,20-50 ng/mL,1,Real
+384,32,Vitamin D,101.7,20-50 ng/mL,2,Synthetic
+385,33,Blood Pressure,139.3,90-120 mmHg,1,Synthetic
+386,33,Blood Pressure,137.1,90-120 mmHg,2,Synthetic
+387,33,Blood Sugar,108.7,70-140 mg/dL,1,Synthetic
+388,33,Blood Sugar,110.5,70-140 mg/dL,2,Synthetic
+389,33,Cholesterol,204.5,125-200 mg/dL,1,Real
+390,33,Cholesterol,205.5,125-200 mg/dL,2,Synthetic
+391,33,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+392,33,Creatinine,3.1,0.6-1.3 mg/dL,2,Synthetic
+393,33,Hemoglobin,14.4,12-17 g/dL,1,Synthetic
+394,33,Hemoglobin,13.4,12-17 g/dL,2,Synthetic
+395,33,Vitamin D,28.5,20-50 ng/mL,1,Synthetic
+396,33,Vitamin D,26.5,20-50 ng/mL,2,Synthetic
+397,34,Blood Pressure,137.8,90-120 mmHg,1,Synthetic
+398,34,Blood Pressure,142.3,90-120 mmHg,2,Synthetic
+399,34,Blood Sugar,95.1,70-140 mg/dL,1,Synthetic
+400,34,Blood Sugar,96.4,70-140 mg/dL,2,Synthetic
+401,34,Cholesterol,163.9,125-200 mg/dL,1,Synthetic
+402,34,Cholesterol,157.2,125-200 mg/dL,2,Synthetic
+403,34,Creatinine,118.6,0.6-1.3 mg/dL,1,Real
+404,34,Creatinine,119.5,0.6-1.3 mg/dL,2,Synthetic
+405,34,Hemoglobin,16.0,12-17 g/dL,1,Synthetic
+406,34,Hemoglobin,14.5,12-17 g/dL,2,Synthetic
+407,34,Vitamin D,38.6,20-50 ng/mL,1,Synthetic
+408,34,Vitamin D,39.5,20-50 ng/mL,2,Synthetic
+409,35,Blood Pressure,209.1,90-120 mmHg,1,Real
+410,35,Blood Pressure,209.6,90-120 mmHg,2,Synthetic
+411,35,Blood Sugar,117.2,70-140 mg/dL,1,Synthetic
+412,35,Blood Sugar,119.0,70-140 mg/dL,2,Synthetic
+413,35,Cholesterol,205.8,125-200 mg/dL,1,Synthetic
+414,35,Cholesterol,211.2,125-200 mg/dL,2,Synthetic
+415,35,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+416,35,Creatinine,3.0,0.6-1.3 mg/dL,2,Synthetic
+417,35,Hemoglobin,15.0,12-17 g/dL,1,Synthetic
+418,35,Hemoglobin,13.5,12-17 g/dL,2,Synthetic
+419,35,Vitamin D,28.2,20-50 ng/mL,1,Synthetic
+420,35,Vitamin D,25.7,20-50 ng/mL,2,Synthetic
+421,36,Blood Pressure,166.2,90-120 mmHg,1,Synthetic
+422,36,Blood Pressure,166.5,90-120 mmHg,2,Synthetic
+423,36,Blood Sugar,208.0,70-140 mg/dL,1,Real
+424,36,Blood Sugar,207.4,70-140 mg/dL,2,Synthetic
+425,36,Cholesterol,225.6,125-200 mg/dL,1,Real
+426,36,Cholesterol,229.9,125-200 mg/dL,2,Synthetic
+427,36,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+428,36,Creatinine,2.8,0.6-1.3 mg/dL,2,Synthetic
+429,36,Hemoglobin,14.5,12-17 g/dL,1,Synthetic
+430,36,Hemoglobin,11.7,12-17 g/dL,2,Synthetic
+431,36,Vitamin D,22.0,20-50 ng/mL,1,Synthetic
+432,36,Vitamin D,24.1,20-50 ng/mL,2,Synthetic
+433,37,Blood Pressure,167.2,90-120 mmHg,1,Synthetic
+434,37,Blood Pressure,167.1,90-120 mmHg,2,Synthetic
+435,37,Blood Sugar,83.1,70-140 mg/dL,1,Synthetic
+436,37,Blood Sugar,84.0,70-140 mg/dL,2,Synthetic
+437,37,Cholesterol,192.7,125-200 mg/dL,1,Synthetic
+438,37,Cholesterol,194.3,125-200 mg/dL,2,Synthetic
+439,37,Creatinine,125.2,0.6-1.3 mg/dL,1,Real
+440,37,Creatinine,124.7,0.6-1.3 mg/dL,2,Synthetic
+441,37,Hemoglobin,14.6,12-17 g/dL,1,Synthetic
+442,37,Hemoglobin,14.5,12-17 g/dL,2,Synthetic
+443,37,Vitamin D,44.7,20-50 ng/mL,1,Synthetic
+444,37,Vitamin D,44.4,20-50 ng/mL,2,Synthetic
+445,38,Blood Pressure,120.5,90-120 mmHg,1,Synthetic
+446,38,Blood Pressure,123.7,90-120 mmHg,2,Synthetic
+447,38,Blood Sugar,74.6,70-140 mg/dL,1,Synthetic
+448,38,Blood Sugar,76.7,70-140 mg/dL,2,Synthetic
+449,38,Cholesterol,179.3,125-200 mg/dL,1,Synthetic
+450,38,Cholesterol,173.5,125-200 mg/dL,2,Synthetic
+451,38,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+452,38,Creatinine,2.4,0.6-1.3 mg/dL,2,Synthetic
+453,38,Hemoglobin,12.4,12-17 g/dL,1,Synthetic
+454,38,Hemoglobin,11.8,12-17 g/dL,2,Synthetic
+455,38,Vitamin D,29.9,20-50 ng/mL,1,Synthetic
+456,38,Vitamin D,29.6,20-50 ng/mL,2,Synthetic
+457,39,Blood Pressure,76.1,90-120 mmHg,1,Real
+458,39,Blood Pressure,73.4,90-120 mmHg,2,Synthetic
+459,39,Blood Sugar,265.0,70-140 mg/dL,1,Real
+460,39,Blood Sugar,266.8,70-140 mg/dL,2,Synthetic
+461,39,Cholesterol,245.9,125-200 mg/dL,1,Synthetic
+462,39,Cholesterol,254.4,125-200 mg/dL,2,Synthetic
+463,39,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+464,39,Creatinine,2.3,0.6-1.3 mg/dL,2,Synthetic
+465,39,Hemoglobin,14.1,12-17 g/dL,1,Synthetic
+466,39,Hemoglobin,11.7,12-17 g/dL,2,Synthetic
+467,39,Vitamin D,33.6,20-50 ng/mL,1,Synthetic
+468,39,Vitamin D,30.6,20-50 ng/mL,2,Synthetic
+469,40,Blood Pressure,115.4,90-120 mmHg,1,Synthetic
+470,40,Blood Pressure,116.8,90-120 mmHg,2,Synthetic
+471,40,Blood Sugar,220.8,70-140 mg/dL,1,Real
+472,40,Blood Sugar,222.7,70-140 mg/dL,2,Synthetic
+473,40,Cholesterol,183.6,125-200 mg/dL,1,Synthetic
+474,40,Cholesterol,177.6,125-200 mg/dL,2,Synthetic
+475,40,Creatinine,148.1,0.6-1.3 mg/dL,1,Real
+476,40,Creatinine,151.6,0.6-1.3 mg/dL,2,Synthetic
+477,40,Hemoglobin,11.5,12-17 g/dL,1,Synthetic
+478,40,Hemoglobin,9.4,12-17 g/dL,2,Synthetic
+479,40,Vitamin D,20.7,20-50 ng/mL,1,Synthetic
+480,40,Vitamin D,17.8,20-50 ng/mL,2,Synthetic
+481,41,Blood Pressure,184.3,90-120 mmHg,1,Synthetic
+482,41,Blood Pressure,188.6,90-120 mmHg,2,Synthetic
+483,41,Blood Sugar,209.6,70-140 mg/dL,1,Real
+484,41,Blood Sugar,208.8,70-140 mg/dL,2,Synthetic
+485,41,Cholesterol,176.9,125-200 mg/dL,1,Synthetic
+486,41,Cholesterol,173.9,125-200 mg/dL,2,Synthetic
+487,41,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+488,41,Creatinine,2.1,0.6-1.3 mg/dL,2,Synthetic
+489,41,Hemoglobin,14.9,12-17 g/dL,1,Synthetic
+490,41,Hemoglobin,13.2,12-17 g/dL,2,Synthetic
+491,41,Vitamin D,41.3,20-50 ng/mL,1,Synthetic
+492,41,Vitamin D,41.7,20-50 ng/mL,2,Synthetic
+493,42,Blood Pressure,100.0,90-120 mmHg,1,Real
+494,42,Blood Pressure,102.4,90-120 mmHg,2,Synthetic
+495,42,Blood Sugar,104.9,70-140 mg/dL,1,Synthetic
+496,42,Blood Sugar,108.1,70-140 mg/dL,2,Synthetic
+497,42,Cholesterol,185.4,125-200 mg/dL,1,Synthetic
+498,42,Cholesterol,191.2,125-200 mg/dL,2,Synthetic
+499,42,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+500,42,Creatinine,1.8,0.6-1.3 mg/dL,2,Synthetic
+501,42,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+502,42,Hemoglobin,13.9,12-17 g/dL,2,Synthetic
+503,42,Vitamin D,285.9,20-50 ng/mL,1,Real
+504,42,Vitamin D,287.6,20-50 ng/mL,2,Synthetic
+505,43,Blood Pressure,153.3,90-120 mmHg,1,Synthetic
+506,43,Blood Pressure,151.7,90-120 mmHg,2,Synthetic
+507,43,Blood Sugar,106.0,70-140 mg/dL,1,Synthetic
+508,43,Blood Sugar,107.9,70-140 mg/dL,2,Synthetic
+509,43,Cholesterol,192.9,125-200 mg/dL,1,Synthetic
+510,43,Cholesterol,191.0,125-200 mg/dL,2,Synthetic
+511,43,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+512,43,Creatinine,0.5,0.6-1.3 mg/dL,2,Synthetic
+513,43,Hemoglobin,12.4,12-17 g/dL,1,Synthetic
+514,43,Hemoglobin,12.6,12-17 g/dL,2,Synthetic
+515,43,Vitamin D,30.5,20-50 ng/mL,1,Synthetic
+516,43,Vitamin D,31.5,20-50 ng/mL,2,Synthetic
+517,44,Blood Pressure,148.6,90-120 mmHg,1,Synthetic
+518,44,Blood Pressure,147.9,90-120 mmHg,2,Synthetic
+519,44,Blood Sugar,134.9,70-140 mg/dL,1,Real
+520,44,Blood Sugar,134.7,70-140 mg/dL,2,Synthetic
+521,44,Cholesterol,147.4,125-200 mg/dL,1,Synthetic
+522,44,Cholesterol,149.1,125-200 mg/dL,2,Synthetic
+523,44,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+524,44,Creatinine,1.0,0.6-1.3 mg/dL,2,Synthetic
+525,44,Hemoglobin,15.2,12-17 g/dL,1,Synthetic
+526,44,Hemoglobin,16.5,12-17 g/dL,2,Synthetic
+527,44,Vitamin D,27.0,20-50 ng/mL,1,Synthetic
+528,44,Vitamin D,28.2,20-50 ng/mL,2,Synthetic
+529,45,Blood Pressure,124.4,90-120 mmHg,1,Synthetic
+530,45,Blood Pressure,124.4,90-120 mmHg,2,Synthetic
+531,45,Blood Sugar,90.8,70-140 mg/dL,1,Synthetic
+532,45,Blood Sugar,88.8,70-140 mg/dL,2,Synthetic
+533,45,Cholesterol,184.4,125-200 mg/dL,1,Synthetic
+534,45,Cholesterol,188.8,125-200 mg/dL,2,Synthetic
+535,45,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+536,45,Creatinine,4.1,0.6-1.3 mg/dL,2,Synthetic
+537,45,Hemoglobin,14.2,12-17 g/dL,1,Synthetic
+538,45,Hemoglobin,13.8,12-17 g/dL,2,Synthetic
+539,45,Vitamin D,27.4,20-50 ng/mL,1,Synthetic
+540,45,Vitamin D,29.2,20-50 ng/mL,2,Synthetic
+541,46,Blood Pressure,148.5,90-120 mmHg,1,Synthetic
+542,46,Blood Pressure,149.4,90-120 mmHg,2,Synthetic
+543,46,Blood Sugar,99.5,70-140 mg/dL,1,Synthetic
+544,46,Blood Sugar,100.7,70-140 mg/dL,2,Synthetic
+545,46,Cholesterol,235.3,125-200 mg/dL,1,Synthetic
+546,46,Cholesterol,235.0,125-200 mg/dL,2,Synthetic
+547,46,Creatinine,79.3,0.6-1.3 mg/dL,1,Real
+548,46,Creatinine,81.0,0.6-1.3 mg/dL,2,Synthetic
+549,46,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+550,46,Hemoglobin,14.7,12-17 g/dL,2,Synthetic
+551,46,Vitamin D,30.0,20-50 ng/mL,1,Synthetic
+552,46,Vitamin D,29.6,20-50 ng/mL,2,Synthetic
+553,47,Blood Pressure,212.6,90-120 mmHg,1,Real
+554,47,Blood Pressure,211.5,90-120 mmHg,2,Synthetic
+555,47,Blood Sugar,105.7,70-140 mg/dL,1,Synthetic
+556,47,Blood Sugar,108.7,70-140 mg/dL,2,Synthetic
+557,47,Cholesterol,240.3,125-200 mg/dL,1,Real
+558,47,Cholesterol,245.5,125-200 mg/dL,2,Synthetic
+559,47,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+560,47,Creatinine,2.2,0.6-1.3 mg/dL,2,Synthetic
+561,47,Hemoglobin,14.5,12-17 g/dL,1,Synthetic
+562,47,Hemoglobin,13.2,12-17 g/dL,2,Synthetic
+563,47,Vitamin D,181.6,20-50 ng/mL,1,Real
+564,47,Vitamin D,180.1,20-50 ng/mL,2,Synthetic
+565,48,Blood Pressure,173.4,90-120 mmHg,1,Synthetic
+566,48,Blood Pressure,177.0,90-120 mmHg,2,Synthetic
+567,48,Blood Sugar,100.4,70-140 mg/dL,1,Synthetic
+568,48,Blood Sugar,105.0,70-140 mg/dL,2,Synthetic
+569,48,Cholesterol,177.1,125-200 mg/dL,1,Synthetic
+570,48,Cholesterol,177.9,125-200 mg/dL,2,Synthetic
+571,48,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+572,48,Creatinine,3.0,0.6-1.3 mg/dL,2,Synthetic
+573,48,Hemoglobin,13.4,12-17 g/dL,1,Synthetic
+574,48,Hemoglobin,9.6,12-17 g/dL,2,Synthetic
+575,48,Vitamin D,30.5,20-50 ng/mL,1,Synthetic
+576,48,Vitamin D,30.3,20-50 ng/mL,2,Synthetic
+577,49,Blood Pressure,70.0,90-120 mmHg,1,Real
+578,49,Blood Pressure,71.4,90-120 mmHg,2,Synthetic
+579,49,Blood Sugar,77.7,70-140 mg/dL,1,Synthetic
+580,49,Blood Sugar,79.3,70-140 mg/dL,2,Synthetic
+581,49,Cholesterol,192.1,125-200 mg/dL,1,Synthetic
+582,49,Cholesterol,190.1,125-200 mg/dL,2,Synthetic
+583,49,Creatinine,1.3,0.6-1.3 mg/dL,1,Synthetic
+584,49,Creatinine,1.8,0.6-1.3 mg/dL,2,Synthetic
+585,49,Hemoglobin,10.3,12-17 g/dL,1,Synthetic
+586,49,Hemoglobin,10.5,12-17 g/dL,2,Synthetic
+587,49,Vitamin D,27.8,20-50 ng/mL,1,Synthetic
+588,49,Vitamin D,28.3,20-50 ng/mL,2,Synthetic
+589,50,Blood Pressure,129.0,90-120 mmHg,1,Synthetic
+590,50,Blood Pressure,126.2,90-120 mmHg,2,Synthetic
+591,50,Blood Sugar,88.5,70-140 mg/dL,1,Synthetic
+592,50,Blood Sugar,88.4,70-140 mg/dL,2,Synthetic
+593,50,Cholesterol,228.8,125-200 mg/dL,1,Synthetic
+594,50,Cholesterol,231.4,125-200 mg/dL,2,Synthetic
+595,50,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+596,50,Creatinine,0.4,0.6-1.3 mg/dL,2,Synthetic
+597,50,Hemoglobin,12.7,12-17 g/dL,1,Synthetic
+598,50,Hemoglobin,13.1,12-17 g/dL,2,Synthetic
+599,50,Vitamin D,35.9,20-50 ng/mL,1,Synthetic
+600,50,Vitamin D,39.3,20-50 ng/mL,2,Synthetic
+601,51,Blood Pressure,66.1,90-120 mmHg,1,Real
+602,51,Blood Pressure,66.9,90-120 mmHg,2,Synthetic
+603,51,Blood Sugar,90.7,70-140 mg/dL,1,Synthetic
+604,51,Blood Sugar,91.1,70-140 mg/dL,2,Synthetic
+605,51,Cholesterol,260.7,125-200 mg/dL,1,Synthetic
+606,51,Cholesterol,262.4,125-200 mg/dL,2,Synthetic
+607,51,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+608,51,Creatinine,3.7,0.6-1.3 mg/dL,2,Synthetic
+609,51,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+610,51,Hemoglobin,11.9,12-17 g/dL,2,Synthetic
+611,51,Vitamin D,44.4,20-50 ng/mL,1,Synthetic
+612,51,Vitamin D,39.4,20-50 ng/mL,2,Synthetic
+613,52,Blood Pressure,117.3,90-120 mmHg,1,Synthetic
+614,52,Blood Pressure,117.5,90-120 mmHg,2,Synthetic
+615,52,Blood Sugar,195.8,70-140 mg/dL,1,Synthetic
+616,52,Blood Sugar,195.8,70-140 mg/dL,2,Synthetic
+617,52,Cholesterol,170.0,125-200 mg/dL,1,Synthetic
+618,52,Cholesterol,166.0,125-200 mg/dL,2,Synthetic
+619,52,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+620,52,Creatinine,1.3,0.6-1.3 mg/dL,2,Synthetic
+621,52,Hemoglobin,14.3,12-17 g/dL,1,Synthetic
+622,52,Hemoglobin,15.1,12-17 g/dL,2,Synthetic
+623,52,Vitamin D,52.2,20-50 ng/mL,1,Synthetic
+624,52,Vitamin D,52.5,20-50 ng/mL,2,Synthetic
+625,53,Blood Pressure,134.5,90-120 mmHg,1,Synthetic
+626,53,Blood Pressure,139.6,90-120 mmHg,2,Synthetic
+627,53,Blood Sugar,108.8,70-140 mg/dL,1,Synthetic
+628,53,Blood Sugar,111.0,70-140 mg/dL,2,Synthetic
+629,53,Cholesterol,217.7,125-200 mg/dL,1,Synthetic
+630,53,Cholesterol,221.5,125-200 mg/dL,2,Synthetic
+631,53,Creatinine,2.9,0.6-1.3 mg/dL,1,Synthetic
+632,53,Creatinine,5.1,0.6-1.3 mg/dL,2,Synthetic
+633,53,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+634,53,Hemoglobin,13.7,12-17 g/dL,2,Synthetic
+635,53,Vitamin D,195.5,20-50 ng/mL,1,Real
+636,53,Vitamin D,192.4,20-50 ng/mL,2,Synthetic
+637,54,Blood Pressure,245.0,90-120 mmHg,1,Real
+638,54,Blood Pressure,245.8,90-120 mmHg,2,Synthetic
+639,54,Blood Sugar,100.4,70-140 mg/dL,1,Synthetic
+640,54,Blood Sugar,103.1,70-140 mg/dL,2,Synthetic
+641,54,Cholesterol,191.2,125-200 mg/dL,1,Synthetic
+642,54,Cholesterol,194.1,125-200 mg/dL,2,Synthetic
+643,54,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+644,54,Creatinine,4.1,0.6-1.3 mg/dL,2,Synthetic
+645,54,Hemoglobin,14.3,12-17 g/dL,1,Synthetic
+646,54,Hemoglobin,13.1,12-17 g/dL,2,Synthetic
+647,54,Vitamin D,157.6,20-50 ng/mL,1,Real
+648,54,Vitamin D,156.8,20-50 ng/mL,2,Synthetic
+649,55,Blood Pressure,210.9,90-120 mmHg,1,Real
+650,55,Blood Pressure,212.9,90-120 mmHg,2,Synthetic
+651,55,Blood Sugar,256.5,70-140 mg/dL,1,Real
+652,55,Blood Sugar,257.8,70-140 mg/dL,2,Synthetic
+653,55,Cholesterol,170.1,125-200 mg/dL,1,Real
+654,55,Cholesterol,168.3,125-200 mg/dL,2,Synthetic
+655,55,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+656,55,Creatinine,1.7,0.6-1.3 mg/dL,2,Synthetic
+657,55,Hemoglobin,12.2,12-17 g/dL,1,Synthetic
+658,55,Hemoglobin,11.5,12-17 g/dL,2,Synthetic
+659,55,Vitamin D,44.5,20-50 ng/mL,1,Synthetic
+660,55,Vitamin D,42.7,20-50 ng/mL,2,Synthetic
+661,56,Blood Pressure,174.7,90-120 mmHg,1,Real
+662,56,Blood Pressure,172.4,90-120 mmHg,2,Synthetic
+663,56,Blood Sugar,67.0,70-140 mg/dL,1,Synthetic
+664,56,Blood Sugar,65.5,70-140 mg/dL,2,Synthetic
+665,56,Cholesterol,164.5,125-200 mg/dL,1,Synthetic
+666,56,Cholesterol,165.1,125-200 mg/dL,2,Synthetic
+667,56,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+668,56,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+669,56,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+670,56,Hemoglobin,15.8,12-17 g/dL,2,Synthetic
+671,56,Vitamin D,13.7,20-50 ng/mL,1,Synthetic
+672,56,Vitamin D,14.3,20-50 ng/mL,2,Synthetic
+673,57,Blood Pressure,292.0,90-120 mmHg,1,Real
+674,57,Blood Pressure,293.6,90-120 mmHg,2,Synthetic
+675,57,Blood Sugar,96.4,70-140 mg/dL,1,Synthetic
+676,57,Blood Sugar,95.0,70-140 mg/dL,2,Synthetic
+677,57,Cholesterol,268.3,125-200 mg/dL,1,Synthetic
+678,57,Cholesterol,273.6,125-200 mg/dL,2,Synthetic
+679,57,Creatinine,163.1,0.6-1.3 mg/dL,1,Real
+680,57,Creatinine,164.6,0.6-1.3 mg/dL,2,Synthetic
+681,57,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+682,57,Hemoglobin,13.2,12-17 g/dL,2,Synthetic
+683,57,Vitamin D,42.6,20-50 ng/mL,1,Synthetic
+684,57,Vitamin D,42.1,20-50 ng/mL,2,Synthetic
+685,58,Blood Pressure,120.9,90-120 mmHg,1,Synthetic
+686,58,Blood Pressure,123.5,90-120 mmHg,2,Synthetic
+687,58,Blood Sugar,127.0,70-140 mg/dL,1,Synthetic
+688,58,Blood Sugar,126.2,70-140 mg/dL,2,Synthetic
+689,58,Cholesterol,193.2,125-200 mg/dL,1,Synthetic
+690,58,Cholesterol,198.1,125-200 mg/dL,2,Synthetic
+691,58,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+692,58,Creatinine,2.8,0.6-1.3 mg/dL,2,Synthetic
+693,58,Hemoglobin,13.5,12-17 g/dL,1,Synthetic
+694,58,Hemoglobin,13.2,12-17 g/dL,2,Synthetic
+695,58,Vitamin D,38.1,20-50 ng/mL,1,Synthetic
+696,58,Vitamin D,35.4,20-50 ng/mL,2,Synthetic
+697,59,Blood Pressure,229.8,90-120 mmHg,1,Real
+698,59,Blood Pressure,231.1,90-120 mmHg,2,Synthetic
+699,59,Blood Sugar,99.9,70-140 mg/dL,1,Synthetic
+700,59,Blood Sugar,104.6,70-140 mg/dL,2,Synthetic
+701,59,Cholesterol,211.9,125-200 mg/dL,1,Synthetic
+702,59,Cholesterol,214.2,125-200 mg/dL,2,Synthetic
+703,59,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+704,59,Creatinine,1.4,0.6-1.3 mg/dL,2,Synthetic
+705,59,Hemoglobin,13.2,12-17 g/dL,1,Synthetic
+706,59,Hemoglobin,11.7,12-17 g/dL,2,Synthetic
+707,59,Vitamin D,239.6,20-50 ng/mL,1,Real
+708,59,Vitamin D,236.2,20-50 ng/mL,2,Synthetic
+709,60,Blood Pressure,115.1,90-120 mmHg,1,Synthetic
+710,60,Blood Pressure,117.4,90-120 mmHg,2,Synthetic
+711,60,Blood Sugar,202.2,70-140 mg/dL,1,Synthetic
+712,60,Blood Sugar,200.2,70-140 mg/dL,2,Synthetic
+713,60,Cholesterol,207.5,125-200 mg/dL,1,Synthetic
+714,60,Cholesterol,210.4,125-200 mg/dL,2,Synthetic
+715,60,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+716,60,Creatinine,1.0,0.6-1.3 mg/dL,2,Synthetic
+717,60,Hemoglobin,15.6,12-17 g/dL,1,Synthetic
+718,60,Hemoglobin,16.5,12-17 g/dL,2,Synthetic
+719,60,Vitamin D,26.5,20-50 ng/mL,1,Synthetic
+720,60,Vitamin D,26.5,20-50 ng/mL,2,Synthetic
+721,61,Blood Pressure,114.2,90-120 mmHg,1,Synthetic
+722,61,Blood Pressure,115.5,90-120 mmHg,2,Synthetic
+723,61,Blood Sugar,106.4,70-140 mg/dL,1,Synthetic
+724,61,Blood Sugar,108.0,70-140 mg/dL,2,Synthetic
+725,61,Cholesterol,189.4,125-200 mg/dL,1,Synthetic
+726,61,Cholesterol,200.4,125-200 mg/dL,2,Synthetic
+727,61,Creatinine,191.9,0.6-1.3 mg/dL,1,Real
+728,61,Creatinine,194.7,0.6-1.3 mg/dL,2,Synthetic
+729,61,Hemoglobin,14.1,12-17 g/dL,1,Synthetic
+730,61,Hemoglobin,10.9,12-17 g/dL,2,Synthetic
+731,61,Vitamin D,29.9,20-50 ng/mL,1,Synthetic
+732,61,Vitamin D,29.7,20-50 ng/mL,2,Synthetic
+733,62,Blood Pressure,129.8,90-120 mmHg,1,Synthetic
+734,62,Blood Pressure,134.5,90-120 mmHg,2,Synthetic
+735,62,Blood Sugar,81.6,70-140 mg/dL,1,Synthetic
+736,62,Blood Sugar,83.1,70-140 mg/dL,2,Synthetic
+737,62,Cholesterol,70.4,125-200 mg/dL,1,Real
+738,62,Cholesterol,80.2,125-200 mg/dL,2,Synthetic
+739,62,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+740,62,Creatinine,4.4,0.6-1.3 mg/dL,2,Synthetic
+741,62,Hemoglobin,10.7,12-17 g/dL,1,Synthetic
+742,62,Hemoglobin,7.6,12-17 g/dL,2,Synthetic
+743,62,Vitamin D,19.4,20-50 ng/mL,1,Synthetic
+744,62,Vitamin D,17.2,20-50 ng/mL,2,Synthetic
+745,63,Blood Pressure,114.5,90-120 mmHg,1,Synthetic
+746,63,Blood Pressure,115.0,90-120 mmHg,2,Synthetic
+747,63,Blood Sugar,186.3,70-140 mg/dL,1,Synthetic
+748,63,Blood Sugar,183.9,70-140 mg/dL,2,Synthetic
+749,63,Cholesterol,189.4,125-200 mg/dL,1,Synthetic
+750,63,Cholesterol,191.4,125-200 mg/dL,2,Synthetic
+751,63,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+752,63,Creatinine,0.6,0.6-1.3 mg/dL,2,Synthetic
+753,63,Hemoglobin,15.4,12-17 g/dL,1,Synthetic
+754,63,Hemoglobin,16.8,12-17 g/dL,2,Synthetic
+755,63,Vitamin D,23.0,20-50 ng/mL,1,Synthetic
+756,63,Vitamin D,25.7,20-50 ng/mL,2,Synthetic
+757,64,Blood Pressure,116.4,90-120 mmHg,1,Synthetic
+758,64,Blood Pressure,117.8,90-120 mmHg,2,Synthetic
+759,64,Blood Sugar,107.2,70-140 mg/dL,1,Synthetic
+760,64,Blood Sugar,105.5,70-140 mg/dL,2,Synthetic
+761,64,Cholesterol,214.9,125-200 mg/dL,1,Synthetic
+762,64,Cholesterol,209.9,125-200 mg/dL,2,Synthetic
+763,64,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+764,64,Creatinine,3.3,0.6-1.3 mg/dL,2,Synthetic
+765,64,Hemoglobin,13.6,12-17 g/dL,1,Synthetic
+766,64,Hemoglobin,12.6,12-17 g/dL,2,Synthetic
+767,64,Vitamin D,81.3,20-50 ng/mL,1,Real
+768,64,Vitamin D,78.9,20-50 ng/mL,2,Synthetic
+769,65,Blood Pressure,127.2,90-120 mmHg,1,Synthetic
+770,65,Blood Pressure,129.6,90-120 mmHg,2,Synthetic
+771,65,Blood Sugar,173.8,70-140 mg/dL,1,Synthetic
+772,65,Blood Sugar,174.7,70-140 mg/dL,2,Synthetic
+773,65,Cholesterol,189.1,125-200 mg/dL,1,Synthetic
+774,65,Cholesterol,191.0,125-200 mg/dL,2,Synthetic
+775,65,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+776,65,Creatinine,2.3,0.6-1.3 mg/dL,2,Synthetic
+777,65,Hemoglobin,11.6,12-17 g/dL,1,Synthetic
+778,65,Hemoglobin,9.7,12-17 g/dL,2,Synthetic
+779,65,Vitamin D,40.0,20-50 ng/mL,1,Synthetic
+780,65,Vitamin D,43.6,20-50 ng/mL,2,Synthetic
+781,66,Blood Pressure,120.3,90-120 mmHg,1,Synthetic
+782,66,Blood Pressure,120.5,90-120 mmHg,2,Synthetic
+783,66,Blood Sugar,109.2,70-140 mg/dL,1,Synthetic
+784,66,Blood Sugar,108.1,70-140 mg/dL,2,Synthetic
+785,66,Cholesterol,237.9,125-200 mg/dL,1,Synthetic
+786,66,Cholesterol,239.7,125-200 mg/dL,2,Synthetic
+787,66,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+788,66,Creatinine,2.8,0.6-1.3 mg/dL,2,Synthetic
+789,66,Hemoglobin,14.4,12-17 g/dL,1,Synthetic
+790,66,Hemoglobin,11.3,12-17 g/dL,2,Synthetic
+791,66,Vitamin D,25.9,20-50 ng/mL,1,Synthetic
+792,66,Vitamin D,25.2,20-50 ng/mL,2,Synthetic
+793,67,Blood Pressure,168.5,90-120 mmHg,1,Synthetic
+794,67,Blood Pressure,166.2,90-120 mmHg,2,Synthetic
+795,67,Blood Sugar,124.5,70-140 mg/dL,1,Synthetic
+796,67,Blood Sugar,124.0,70-140 mg/dL,2,Synthetic
+797,67,Cholesterol,171.1,125-200 mg/dL,1,Synthetic
+798,67,Cholesterol,171.7,125-200 mg/dL,2,Synthetic
+799,67,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+800,67,Creatinine,0.7,0.6-1.3 mg/dL,2,Synthetic
+801,67,Hemoglobin,14.5,12-17 g/dL,1,Synthetic
+802,67,Hemoglobin,15.4,12-17 g/dL,2,Synthetic
+803,67,Vitamin D,41.5,20-50 ng/mL,1,Synthetic
+804,67,Vitamin D,43.4,20-50 ng/mL,2,Synthetic
+805,68,Blood Pressure,130.4,90-120 mmHg,1,Synthetic
+806,68,Blood Pressure,135.0,90-120 mmHg,2,Synthetic
+807,68,Blood Sugar,97.7,70-140 mg/dL,1,Synthetic
+808,68,Blood Sugar,99.9,70-140 mg/dL,2,Synthetic
+809,68,Cholesterol,190.4,125-200 mg/dL,1,Synthetic
+810,68,Cholesterol,186.3,125-200 mg/dL,2,Synthetic
+811,68,Creatinine,1.3,0.6-1.3 mg/dL,1,Synthetic
+812,68,Creatinine,2.8,0.6-1.3 mg/dL,2,Synthetic
+813,68,Hemoglobin,11.4,12-17 g/dL,1,Synthetic
+814,68,Hemoglobin,9.4,12-17 g/dL,2,Synthetic
+815,68,Vitamin D,45.1,20-50 ng/mL,1,Synthetic
+816,68,Vitamin D,40.9,20-50 ng/mL,2,Synthetic
+817,69,Blood Pressure,185.1,90-120 mmHg,1,Synthetic
+818,69,Blood Pressure,186.5,90-120 mmHg,2,Synthetic
+819,69,Blood Sugar,62.5,70-140 mg/dL,1,Synthetic
+820,69,Blood Sugar,62.4,70-140 mg/dL,2,Synthetic
+821,69,Cholesterol,85.6,125-200 mg/dL,1,Real
+822,69,Cholesterol,89.3,125-200 mg/dL,2,Synthetic
+823,69,Creatinine,1.5,0.6-1.3 mg/dL,1,Synthetic
+824,69,Creatinine,3.8,0.6-1.3 mg/dL,2,Synthetic
+825,69,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+826,69,Hemoglobin,13.0,12-17 g/dL,2,Synthetic
+827,69,Vitamin D,34.2,20-50 ng/mL,1,Synthetic
+828,69,Vitamin D,32.9,20-50 ng/mL,2,Synthetic
+829,70,Blood Pressure,113.0,90-120 mmHg,1,Synthetic
+830,70,Blood Pressure,110.9,90-120 mmHg,2,Synthetic
+831,70,Blood Sugar,98.5,70-140 mg/dL,1,Synthetic
+832,70,Blood Sugar,96.5,70-140 mg/dL,2,Synthetic
+833,70,Cholesterol,118.3,125-200 mg/dL,1,Real
+834,70,Cholesterol,124.9,125-200 mg/dL,2,Synthetic
+835,70,Creatinine,2.9,0.6-1.3 mg/dL,1,Synthetic
+836,70,Creatinine,2.8,0.6-1.3 mg/dL,2,Synthetic
+837,70,Hemoglobin,15.1,12-17 g/dL,1,Synthetic
+838,70,Hemoglobin,14.7,12-17 g/dL,2,Synthetic
+839,70,Vitamin D,36.4,20-50 ng/mL,1,Synthetic
+840,70,Vitamin D,36.1,20-50 ng/mL,2,Synthetic
+841,71,Blood Pressure,106.0,90-120 mmHg,1,Synthetic
+842,71,Blood Pressure,105.7,90-120 mmHg,2,Synthetic
+843,71,Blood Sugar,76.1,70-140 mg/dL,1,Synthetic
+844,71,Blood Sugar,75.7,70-140 mg/dL,2,Synthetic
+845,71,Cholesterol,203.8,125-200 mg/dL,1,Synthetic
+846,71,Cholesterol,208.4,125-200 mg/dL,2,Synthetic
+847,71,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+848,71,Creatinine,0.2,0.6-1.3 mg/dL,2,Synthetic
+849,71,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+850,71,Hemoglobin,15.2,12-17 g/dL,2,Synthetic
+851,71,Vitamin D,26.4,20-50 ng/mL,1,Synthetic
+852,71,Vitamin D,25.6,20-50 ng/mL,2,Synthetic
+853,72,Blood Pressure,143.0,90-120 mmHg,1,Synthetic
+854,72,Blood Pressure,142.0,90-120 mmHg,2,Synthetic
+855,72,Blood Sugar,89.2,70-140 mg/dL,1,Synthetic
+856,72,Blood Sugar,90.5,70-140 mg/dL,2,Synthetic
+857,72,Cholesterol,221.2,125-200 mg/dL,1,Synthetic
+858,72,Cholesterol,222.9,125-200 mg/dL,2,Synthetic
+859,72,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+860,72,Creatinine,3.7,0.6-1.3 mg/dL,2,Synthetic
+861,72,Hemoglobin,159.7,12-17 g/dL,1,Real
+862,72,Hemoglobin,158.4,12-17 g/dL,2,Synthetic
+863,72,Vitamin D,35.3,20-50 ng/mL,1,Synthetic
+864,72,Vitamin D,34.1,20-50 ng/mL,2,Synthetic
+865,73,Blood Pressure,122.5,90-120 mmHg,1,Synthetic
+866,73,Blood Pressure,123.6,90-120 mmHg,2,Synthetic
+867,73,Blood Sugar,133.2,70-140 mg/dL,1,Synthetic
+868,73,Blood Sugar,129.2,70-140 mg/dL,2,Synthetic
+869,73,Cholesterol,187.8,125-200 mg/dL,1,Synthetic
+870,73,Cholesterol,185.5,125-200 mg/dL,2,Synthetic
+871,73,Creatinine,1.3,0.6-1.3 mg/dL,1,Synthetic
+872,73,Creatinine,1.6,0.6-1.3 mg/dL,2,Synthetic
+873,73,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+874,73,Hemoglobin,14.4,12-17 g/dL,2,Synthetic
+875,73,Vitamin D,58.3,20-50 ng/mL,1,Real
+876,73,Vitamin D,58.3,20-50 ng/mL,2,Synthetic
+877,74,Blood Pressure,109.8,90-120 mmHg,1,Synthetic
+878,74,Blood Pressure,109.4,90-120 mmHg,2,Synthetic
+879,74,Blood Sugar,100.5,70-140 mg/dL,1,Synthetic
+880,74,Blood Sugar,102.7,70-140 mg/dL,2,Synthetic
+881,74,Cholesterol,151.1,125-200 mg/dL,1,Synthetic
+882,74,Cholesterol,157.0,125-200 mg/dL,2,Synthetic
+883,74,Creatinine,0.6,0.6-1.3 mg/dL,1,Synthetic
+884,74,Creatinine,3.4,0.6-1.3 mg/dL,2,Synthetic
+885,74,Hemoglobin,235.9,12-17 g/dL,1,Real
+886,74,Hemoglobin,235.0,12-17 g/dL,2,Synthetic
+887,74,Vitamin D,35.4,20-50 ng/mL,1,Synthetic
+888,74,Vitamin D,33.6,20-50 ng/mL,2,Synthetic
+889,75,Blood Pressure,128.7,90-120 mmHg,1,Synthetic
+890,75,Blood Pressure,129.1,90-120 mmHg,2,Synthetic
+891,75,Blood Sugar,86.2,70-140 mg/dL,1,Synthetic
+892,75,Blood Sugar,82.5,70-140 mg/dL,2,Synthetic
+893,75,Cholesterol,187.2,125-200 mg/dL,1,Synthetic
+894,75,Cholesterol,183.4,125-200 mg/dL,2,Synthetic
+895,75,Creatinine,213.6,0.6-1.3 mg/dL,1,Real
+896,75,Creatinine,213.7,0.6-1.3 mg/dL,2,Synthetic
+897,75,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+898,75,Hemoglobin,15.8,12-17 g/dL,2,Synthetic
+899,75,Vitamin D,35.6,20-50 ng/mL,1,Synthetic
+900,75,Vitamin D,39.0,20-50 ng/mL,2,Synthetic
+901,76,Blood Pressure,139.2,90-120 mmHg,1,Synthetic
+902,76,Blood Pressure,138.1,90-120 mmHg,2,Synthetic
+903,76,Blood Sugar,102.0,70-140 mg/dL,1,Synthetic
+904,76,Blood Sugar,102.9,70-140 mg/dL,2,Synthetic
+905,76,Cholesterol,253.7,125-200 mg/dL,1,Synthetic
+906,76,Cholesterol,247.7,125-200 mg/dL,2,Synthetic
+907,76,Creatinine,0.6,0.6-1.3 mg/dL,1,Synthetic
+908,76,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+909,76,Hemoglobin,103.3,12-17 g/dL,1,Real
+910,76,Hemoglobin,105.0,12-17 g/dL,2,Synthetic
+911,76,Vitamin D,51.9,20-50 ng/mL,1,Synthetic
+912,76,Vitamin D,53.6,20-50 ng/mL,2,Synthetic
+913,77,Blood Pressure,123.0,90-120 mmHg,1,Synthetic
+914,77,Blood Pressure,124.0,90-120 mmHg,2,Synthetic
+915,77,Blood Sugar,173.0,70-140 mg/dL,1,Synthetic
+916,77,Blood Sugar,173.3,70-140 mg/dL,2,Synthetic
+917,77,Cholesterol,173.3,125-200 mg/dL,1,Synthetic
+918,77,Cholesterol,172.5,125-200 mg/dL,2,Synthetic
+919,77,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+920,77,Creatinine,0.5,0.6-1.3 mg/dL,2,Synthetic
+921,77,Hemoglobin,14.0,12-17 g/dL,1,Synthetic
+922,77,Hemoglobin,14.8,12-17 g/dL,2,Synthetic
+923,77,Vitamin D,35.8,20-50 ng/mL,1,Synthetic
+924,77,Vitamin D,37.4,20-50 ng/mL,2,Synthetic
+925,78,Blood Pressure,138.7,90-120 mmHg,1,Synthetic
+926,78,Blood Pressure,138.4,90-120 mmHg,2,Synthetic
+927,78,Blood Sugar,80.3,70-140 mg/dL,1,Synthetic
+928,78,Blood Sugar,78.5,70-140 mg/dL,2,Synthetic
+929,78,Cholesterol,174.8,125-200 mg/dL,1,Synthetic
+930,78,Cholesterol,174.3,125-200 mg/dL,2,Synthetic
+931,78,Creatinine,2.7,0.6-1.3 mg/dL,1,Synthetic
+932,78,Creatinine,2.1,0.6-1.3 mg/dL,2,Synthetic
+933,78,Hemoglobin,14.1,12-17 g/dL,1,Synthetic
+934,78,Hemoglobin,15.5,12-17 g/dL,2,Synthetic
+935,78,Vitamin D,30.8,20-50 ng/mL,1,Synthetic
+936,78,Vitamin D,32.8,20-50 ng/mL,2,Synthetic
+937,79,Blood Pressure,140.4,90-120 mmHg,1,Synthetic
+938,79,Blood Pressure,143.6,90-120 mmHg,2,Synthetic
+939,79,Blood Sugar,122.4,70-140 mg/dL,1,Synthetic
+940,79,Blood Sugar,124.2,70-140 mg/dL,2,Synthetic
+941,79,Cholesterol,174.7,125-200 mg/dL,1,Synthetic
+942,79,Cholesterol,175.3,125-200 mg/dL,2,Synthetic
+943,79,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+944,79,Creatinine,3.6,0.6-1.3 mg/dL,2,Synthetic
+945,79,Hemoglobin,14.5,12-17 g/dL,1,Synthetic
+946,79,Hemoglobin,11.1,12-17 g/dL,2,Synthetic
+947,79,Vitamin D,136.5,20-50 ng/mL,1,Real
+948,79,Vitamin D,132.5,20-50 ng/mL,2,Synthetic
+949,80,Blood Pressure,133.2,90-120 mmHg,1,Synthetic
+950,80,Blood Pressure,133.8,90-120 mmHg,2,Synthetic
+951,80,Blood Sugar,82.4,70-140 mg/dL,1,Synthetic
+952,80,Blood Sugar,84.3,70-140 mg/dL,2,Synthetic
+953,80,Cholesterol,209.0,125-200 mg/dL,1,Synthetic
+954,80,Cholesterol,201.1,125-200 mg/dL,2,Synthetic
+955,80,Creatinine,65.1,0.6-1.3 mg/dL,1,Real
+956,80,Creatinine,67.0,0.6-1.3 mg/dL,2,Synthetic
+957,80,Hemoglobin,12.2,12-17 g/dL,1,Synthetic
+958,80,Hemoglobin,9.6,12-17 g/dL,2,Synthetic
+959,80,Vitamin D,29.6,20-50 ng/mL,1,Synthetic
+960,80,Vitamin D,25.9,20-50 ng/mL,2,Synthetic
+961,81,Blood Pressure,136.4,90-120 mmHg,1,Synthetic
+962,81,Blood Pressure,137.4,90-120 mmHg,2,Synthetic
+963,81,Blood Sugar,52.4,70-140 mg/dL,1,Real
+964,81,Blood Sugar,51.9,70-140 mg/dL,2,Synthetic
+965,81,Cholesterol,167.9,125-200 mg/dL,1,Synthetic
+966,81,Cholesterol,175.4,125-200 mg/dL,2,Synthetic
+967,81,Creatinine,0.7,0.6-1.3 mg/dL,1,Synthetic
+968,81,Creatinine,0.7,0.6-1.3 mg/dL,2,Synthetic
+969,81,Hemoglobin,104.8,12-17 g/dL,1,Real
+970,81,Hemoglobin,103.6,12-17 g/dL,2,Synthetic
+971,81,Vitamin D,292.2,20-50 ng/mL,1,Real
+972,81,Vitamin D,289.4,20-50 ng/mL,2,Synthetic
+973,82,Blood Pressure,143.9,90-120 mmHg,1,Synthetic
+974,82,Blood Pressure,146.1,90-120 mmHg,2,Synthetic
+975,82,Blood Sugar,132.4,70-140 mg/dL,1,Synthetic
+976,82,Blood Sugar,135.8,70-140 mg/dL,2,Synthetic
+977,82,Cholesterol,197.5,125-200 mg/dL,1,Synthetic
+978,82,Cholesterol,207.0,125-200 mg/dL,2,Synthetic
+979,82,Creatinine,185.0,0.6-1.3 mg/dL,1,Real
+980,82,Creatinine,187.4,0.6-1.3 mg/dL,2,Synthetic
+981,82,Hemoglobin,14.6,12-17 g/dL,1,Synthetic
+982,82,Hemoglobin,13.2,12-17 g/dL,2,Synthetic
+983,82,Vitamin D,33.1,20-50 ng/mL,1,Synthetic
+984,82,Vitamin D,31.3,20-50 ng/mL,2,Synthetic
+985,83,Blood Pressure,105.8,90-120 mmHg,1,Synthetic
+986,83,Blood Pressure,109.4,90-120 mmHg,2,Synthetic
+987,83,Blood Sugar,90.1,70-140 mg/dL,1,Synthetic
+988,83,Blood Sugar,92.7,70-140 mg/dL,2,Synthetic
+989,83,Cholesterol,219.6,125-200 mg/dL,1,Synthetic
+990,83,Cholesterol,226.5,125-200 mg/dL,2,Synthetic
+991,83,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+992,83,Creatinine,1.9,0.6-1.3 mg/dL,2,Synthetic
+993,83,Hemoglobin,13.6,12-17 g/dL,1,Synthetic
+994,83,Hemoglobin,11.7,12-17 g/dL,2,Synthetic
+995,83,Vitamin D,111.8,20-50 ng/mL,1,Real
+996,83,Vitamin D,109.4,20-50 ng/mL,2,Synthetic
+997,84,Blood Pressure,148.0,90-120 mmHg,1,Synthetic
+998,84,Blood Pressure,150.3,90-120 mmHg,2,Synthetic
+999,84,Blood Sugar,100.9,70-140 mg/dL,1,Synthetic
+1000,84,Blood Sugar,105.7,70-140 mg/dL,2,Synthetic
+1001,84,Cholesterol,202.7,125-200 mg/dL,1,Synthetic
+1002,84,Cholesterol,208.3,125-200 mg/dL,2,Synthetic
+1003,84,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1004,84,Creatinine,1.4,0.6-1.3 mg/dL,2,Synthetic
+1005,84,Hemoglobin,11.6,12-17 g/dL,1,Synthetic
+1006,84,Hemoglobin,8.6,12-17 g/dL,2,Synthetic
+1007,84,Vitamin D,30.2,20-50 ng/mL,1,Synthetic
+1008,84,Vitamin D,29.6,20-50 ng/mL,2,Synthetic
+1009,85,Blood Pressure,176.9,90-120 mmHg,1,Real
+1010,85,Blood Pressure,181.7,90-120 mmHg,2,Synthetic
+1011,85,Blood Sugar,91.3,70-140 mg/dL,1,Synthetic
+1012,85,Blood Sugar,94.1,70-140 mg/dL,2,Synthetic
+1013,85,Cholesterol,183.8,125-200 mg/dL,1,Synthetic
+1014,85,Cholesterol,189.6,125-200 mg/dL,2,Synthetic
+1015,85,Creatinine,158.1,0.6-1.3 mg/dL,1,Real
+1016,85,Creatinine,161.3,0.6-1.3 mg/dL,2,Synthetic
+1017,85,Hemoglobin,15.4,12-17 g/dL,1,Synthetic
+1018,85,Hemoglobin,12.6,12-17 g/dL,2,Synthetic
+1019,85,Vitamin D,35.2,20-50 ng/mL,1,Synthetic
+1020,85,Vitamin D,32.8,20-50 ng/mL,2,Synthetic
+1021,86,Blood Pressure,61.4,90-120 mmHg,1,Real
+1022,86,Blood Pressure,63.3,90-120 mmHg,2,Synthetic
+1023,86,Blood Sugar,100.3,70-140 mg/dL,1,Synthetic
+1024,86,Blood Sugar,103.7,70-140 mg/dL,2,Synthetic
+1025,86,Cholesterol,196.0,125-200 mg/dL,1,Synthetic
+1026,86,Cholesterol,198.8,125-200 mg/dL,2,Synthetic
+1027,86,Creatinine,0.6,0.6-1.3 mg/dL,1,Synthetic
+1028,86,Creatinine,0.4,0.6-1.3 mg/dL,2,Synthetic
+1029,86,Hemoglobin,15.5,12-17 g/dL,1,Synthetic
+1030,86,Hemoglobin,15.8,12-17 g/dL,2,Synthetic
+1031,86,Vitamin D,266.1,20-50 ng/mL,1,Real
+1032,86,Vitamin D,267.1,20-50 ng/mL,2,Synthetic
+1033,87,Blood Pressure,57.8,90-120 mmHg,1,Real
+1034,87,Blood Pressure,55.7,90-120 mmHg,2,Synthetic
+1035,87,Blood Sugar,108.8,70-140 mg/dL,1,Synthetic
+1036,87,Blood Sugar,110.0,70-140 mg/dL,2,Synthetic
+1037,87,Cholesterol,189.1,125-200 mg/dL,1,Synthetic
+1038,87,Cholesterol,193.2,125-200 mg/dL,2,Synthetic
+1039,87,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1040,87,Creatinine,0.2,0.6-1.3 mg/dL,2,Synthetic
+1041,87,Hemoglobin,13.1,12-17 g/dL,1,Synthetic
+1042,87,Hemoglobin,13.3,12-17 g/dL,2,Synthetic
+1043,87,Vitamin D,35.4,20-50 ng/mL,1,Synthetic
+1044,87,Vitamin D,35.9,20-50 ng/mL,2,Synthetic
+1045,88,Blood Pressure,130.7,90-120 mmHg,1,Synthetic
+1046,88,Blood Pressure,134.7,90-120 mmHg,2,Synthetic
+1047,88,Blood Sugar,94.0,70-140 mg/dL,1,Synthetic
+1048,88,Blood Sugar,97.5,70-140 mg/dL,2,Synthetic
+1049,88,Cholesterol,154.5,125-200 mg/dL,1,Synthetic
+1050,88,Cholesterol,148.6,125-200 mg/dL,2,Synthetic
+1051,88,Creatinine,1.3,0.6-1.3 mg/dL,1,Synthetic
+1052,88,Creatinine,2.1,0.6-1.3 mg/dL,2,Synthetic
+1053,88,Hemoglobin,10.1,12-17 g/dL,1,Synthetic
+1054,88,Hemoglobin,9.0,12-17 g/dL,2,Synthetic
+1055,88,Vitamin D,48.0,20-50 ng/mL,1,Synthetic
+1056,88,Vitamin D,46.6,20-50 ng/mL,2,Synthetic
+1057,89,Blood Pressure,134.3,90-120 mmHg,1,Synthetic
+1058,89,Blood Pressure,137.4,90-120 mmHg,2,Synthetic
+1059,89,Blood Sugar,166.8,70-140 mg/dL,1,Synthetic
+1060,89,Blood Sugar,167.3,70-140 mg/dL,2,Synthetic
+1061,89,Cholesterol,185.7,125-200 mg/dL,1,Synthetic
+1062,89,Cholesterol,189.2,125-200 mg/dL,2,Synthetic
+1063,89,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1064,89,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+1065,89,Hemoglobin,12.6,12-17 g/dL,1,Synthetic
+1066,89,Hemoglobin,11.5,12-17 g/dL,2,Synthetic
+1067,89,Vitamin D,214.7,20-50 ng/mL,1,Real
+1068,89,Vitamin D,214.9,20-50 ng/mL,2,Synthetic
+1069,90,Blood Pressure,120.5,90-120 mmHg,1,Synthetic
+1070,90,Blood Pressure,124.1,90-120 mmHg,2,Synthetic
+1071,90,Blood Sugar,155.4,70-140 mg/dL,1,Synthetic
+1072,90,Blood Sugar,160.9,70-140 mg/dL,2,Synthetic
+1073,90,Cholesterol,204.6,125-200 mg/dL,1,Synthetic
+1074,90,Cholesterol,202.0,125-200 mg/dL,2,Synthetic
+1075,90,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1076,90,Creatinine,3.1,0.6-1.3 mg/dL,2,Synthetic
+1077,90,Hemoglobin,15.9,12-17 g/dL,1,Synthetic
+1078,90,Hemoglobin,14.8,12-17 g/dL,2,Synthetic
+1079,90,Vitamin D,33.1,20-50 ng/mL,1,Synthetic
+1080,90,Vitamin D,33.7,20-50 ng/mL,2,Synthetic
+1081,91,Blood Pressure,120.2,90-120 mmHg,1,Synthetic
+1082,91,Blood Pressure,116.5,90-120 mmHg,2,Synthetic
+1083,91,Blood Sugar,107.7,70-140 mg/dL,1,Synthetic
+1084,91,Blood Sugar,104.2,70-140 mg/dL,2,Synthetic
+1085,91,Cholesterol,118.2,125-200 mg/dL,1,Synthetic
+1086,91,Cholesterol,124.2,125-200 mg/dL,2,Synthetic
+1087,91,Creatinine,1.3,0.6-1.3 mg/dL,1,Synthetic
+1088,91,Creatinine,0.5,0.6-1.3 mg/dL,2,Synthetic
+1089,91,Hemoglobin,11.7,12-17 g/dL,1,Synthetic
+1090,91,Hemoglobin,12.9,12-17 g/dL,2,Synthetic
+1091,91,Vitamin D,38.1,20-50 ng/mL,1,Synthetic
+1092,91,Vitamin D,38.0,20-50 ng/mL,2,Synthetic
+1093,92,Blood Pressure,119.6,90-120 mmHg,1,Synthetic
+1094,92,Blood Pressure,119.6,90-120 mmHg,2,Synthetic
+1095,92,Blood Sugar,96.6,70-140 mg/dL,1,Synthetic
+1096,92,Blood Sugar,101.4,70-140 mg/dL,2,Synthetic
+1097,92,Cholesterol,169.9,125-200 mg/dL,1,Synthetic
+1098,92,Cholesterol,172.8,125-200 mg/dL,2,Synthetic
+1099,92,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1100,92,Creatinine,2.6,0.6-1.3 mg/dL,2,Synthetic
+1101,92,Hemoglobin,15.1,12-17 g/dL,1,Synthetic
+1102,92,Hemoglobin,11.9,12-17 g/dL,2,Synthetic
+1103,92,Vitamin D,32.5,20-50 ng/mL,1,Synthetic
+1104,92,Vitamin D,27.7,20-50 ng/mL,2,Synthetic
+1105,93,Blood Pressure,127.0,90-120 mmHg,1,Synthetic
+1106,93,Blood Pressure,124.6,90-120 mmHg,2,Synthetic
+1107,93,Blood Sugar,104.4,70-140 mg/dL,1,Synthetic
+1108,93,Blood Sugar,104.2,70-140 mg/dL,2,Synthetic
+1109,93,Cholesterol,223.9,125-200 mg/dL,1,Synthetic
+1110,93,Cholesterol,226.9,125-200 mg/dL,2,Synthetic
+1111,93,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1112,93,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+1113,93,Hemoglobin,15.4,12-17 g/dL,1,Synthetic
+1114,93,Hemoglobin,16.5,12-17 g/dL,2,Synthetic
+1115,93,Vitamin D,35.4,20-50 ng/mL,1,Synthetic
+1116,93,Vitamin D,35.9,20-50 ng/mL,2,Synthetic
+1117,94,Blood Pressure,117.6,90-120 mmHg,1,Synthetic
+1118,94,Blood Pressure,118.3,90-120 mmHg,2,Synthetic
+1119,94,Blood Sugar,83.9,70-140 mg/dL,1,Synthetic
+1120,94,Blood Sugar,83.8,70-140 mg/dL,2,Synthetic
+1121,94,Cholesterol,212.6,125-200 mg/dL,1,Synthetic
+1122,94,Cholesterol,208.1,125-200 mg/dL,2,Synthetic
+1123,94,Creatinine,2.8,0.6-1.3 mg/dL,1,Synthetic
+1124,94,Creatinine,5.6,0.6-1.3 mg/dL,2,Synthetic
+1125,94,Hemoglobin,13.1,12-17 g/dL,1,Synthetic
+1126,94,Hemoglobin,12.3,12-17 g/dL,2,Synthetic
+1127,94,Vitamin D,26.8,20-50 ng/mL,1,Synthetic
+1128,94,Vitamin D,25.7,20-50 ng/mL,2,Synthetic
+1129,95,Blood Pressure,110.6,90-120 mmHg,1,Synthetic
+1130,95,Blood Pressure,116.0,90-120 mmHg,2,Synthetic
+1131,95,Blood Sugar,104.8,70-140 mg/dL,1,Synthetic
+1132,95,Blood Sugar,106.3,70-140 mg/dL,2,Synthetic
+1133,95,Cholesterol,150.9,125-200 mg/dL,1,Synthetic
+1134,95,Cholesterol,153.9,125-200 mg/dL,2,Synthetic
+1135,95,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1136,95,Creatinine,6.6,0.6-1.3 mg/dL,2,Synthetic
+1137,95,Hemoglobin,13.1,12-17 g/dL,1,Synthetic
+1138,95,Hemoglobin,11.3,12-17 g/dL,2,Synthetic
+1139,95,Vitamin D,25.1,20-50 ng/mL,1,Synthetic
+1140,95,Vitamin D,25.2,20-50 ng/mL,2,Synthetic
+1141,96,Blood Pressure,114.0,90-120 mmHg,1,Synthetic
+1142,96,Blood Pressure,120.2,90-120 mmHg,2,Synthetic
+1143,96,Blood Sugar,93.3,70-140 mg/dL,1,Synthetic
+1144,96,Blood Sugar,97.1,70-140 mg/dL,2,Synthetic
+1145,96,Cholesterol,211.3,125-200 mg/dL,1,Synthetic
+1146,96,Cholesterol,211.0,125-200 mg/dL,2,Synthetic
+1147,96,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1148,96,Creatinine,4.3,0.6-1.3 mg/dL,2,Synthetic
+1149,96,Hemoglobin,13.5,12-17 g/dL,1,Synthetic
+1150,96,Hemoglobin,12.1,12-17 g/dL,2,Synthetic
+1151,96,Vitamin D,48.5,20-50 ng/mL,1,Synthetic
+1152,96,Vitamin D,47.2,20-50 ng/mL,2,Synthetic
+1153,97,Blood Pressure,138.9,90-120 mmHg,1,Synthetic
+1154,97,Blood Pressure,139.1,90-120 mmHg,2,Synthetic
+1155,97,Blood Sugar,84.1,70-140 mg/dL,1,Synthetic
+1156,97,Blood Sugar,83.3,70-140 mg/dL,2,Synthetic
+1157,97,Cholesterol,214.6,125-200 mg/dL,1,Synthetic
+1158,97,Cholesterol,224.3,125-200 mg/dL,2,Synthetic
+1159,97,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1160,97,Creatinine,0.7,0.6-1.3 mg/dL,2,Synthetic
+1161,97,Hemoglobin,13.6,12-17 g/dL,1,Synthetic
+1162,97,Hemoglobin,14.0,12-17 g/dL,2,Synthetic
+1163,97,Vitamin D,25.6,20-50 ng/mL,1,Synthetic
+1164,97,Vitamin D,24.4,20-50 ng/mL,2,Synthetic
+1165,98,Blood Pressure,242.7,90-120 mmHg,1,Real
+1166,98,Blood Pressure,247.2,90-120 mmHg,2,Synthetic
+1167,98,Blood Sugar,98.2,70-140 mg/dL,1,Synthetic
+1168,98,Blood Sugar,96.4,70-140 mg/dL,2,Synthetic
+1169,98,Cholesterol,227.3,125-200 mg/dL,1,Real
+1170,98,Cholesterol,229.5,125-200 mg/dL,2,Synthetic
+1171,98,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+1172,98,Creatinine,1.6,0.6-1.3 mg/dL,2,Synthetic
+1173,98,Hemoglobin,59.9,12-17 g/dL,1,Real
+1174,98,Hemoglobin,58.2,12-17 g/dL,2,Synthetic
+1175,98,Vitamin D,70.6,20-50 ng/mL,1,Real
+1176,98,Vitamin D,69.2,20-50 ng/mL,2,Synthetic
+1177,99,Blood Pressure,205.2,90-120 mmHg,1,Real
+1178,99,Blood Pressure,207.0,90-120 mmHg,2,Synthetic
+1179,99,Blood Sugar,95.2,70-140 mg/dL,1,Synthetic
+1180,99,Blood Sugar,98.6,70-140 mg/dL,2,Synthetic
+1181,99,Cholesterol,215.0,125-200 mg/dL,1,Synthetic
+1182,99,Cholesterol,215.7,125-200 mg/dL,2,Synthetic
+1183,99,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1184,99,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+1185,99,Hemoglobin,12.6,12-17 g/dL,1,Synthetic
+1186,99,Hemoglobin,12.5,12-17 g/dL,2,Synthetic
+1187,99,Vitamin D,33.6,20-50 ng/mL,1,Synthetic
+1188,99,Vitamin D,33.8,20-50 ng/mL,2,Synthetic
+1189,100,Blood Pressure,159.2,90-120 mmHg,1,Synthetic
+1190,100,Blood Pressure,162.6,90-120 mmHg,2,Synthetic
+1191,100,Blood Sugar,154.9,70-140 mg/dL,1,Real
+1192,100,Blood Sugar,156.2,70-140 mg/dL,2,Synthetic
+1193,100,Cholesterol,238.5,125-200 mg/dL,1,Synthetic
+1194,100,Cholesterol,237.3,125-200 mg/dL,2,Synthetic
+1195,100,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1196,100,Creatinine,3.7,0.6-1.3 mg/dL,2,Synthetic
+1197,100,Hemoglobin,14.6,12-17 g/dL,1,Synthetic
+1198,100,Hemoglobin,11.8,12-17 g/dL,2,Synthetic
+1199,100,Vitamin D,35.3,20-50 ng/mL,1,Synthetic
+1200,100,Vitamin D,33.9,20-50 ng/mL,2,Synthetic
+1201,101,Blood Pressure,144.8,90-120 mmHg,1,Synthetic
+1202,101,Blood Pressure,142.4,90-120 mmHg,2,Synthetic
+1203,101,Blood Sugar,250.4,70-140 mg/dL,1,Real
+1204,101,Blood Sugar,250.1,70-140 mg/dL,2,Synthetic
+1205,101,Cholesterol,135.7,125-200 mg/dL,1,Synthetic
+1206,101,Cholesterol,133.5,125-200 mg/dL,2,Synthetic
+1207,101,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1208,101,Creatinine,0.6,0.6-1.3 mg/dL,2,Synthetic
+1209,101,Hemoglobin,14.9,12-17 g/dL,1,Synthetic
+1210,101,Hemoglobin,15.8,12-17 g/dL,2,Synthetic
+1211,101,Vitamin D,29.9,20-50 ng/mL,1,Synthetic
+1212,101,Vitamin D,30.9,20-50 ng/mL,2,Synthetic
+1213,102,Blood Pressure,110.8,90-120 mmHg,1,Synthetic
+1214,102,Blood Pressure,109.8,90-120 mmHg,2,Synthetic
+1215,102,Blood Sugar,185.3,70-140 mg/dL,1,Real
+1216,102,Blood Sugar,185.9,70-140 mg/dL,2,Synthetic
+1217,102,Cholesterol,236.0,125-200 mg/dL,1,Synthetic
+1218,102,Cholesterol,233.9,125-200 mg/dL,2,Synthetic
+1219,102,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1220,102,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+1221,102,Hemoglobin,12.1,12-17 g/dL,1,Synthetic
+1222,102,Hemoglobin,13.0,12-17 g/dL,2,Synthetic
+1223,102,Vitamin D,33.1,20-50 ng/mL,1,Synthetic
+1224,102,Vitamin D,32.7,20-50 ng/mL,2,Synthetic
+1225,103,Blood Pressure,120.0,90-120 mmHg,1,Synthetic
+1226,103,Blood Pressure,123.3,90-120 mmHg,2,Synthetic
+1227,103,Blood Sugar,299.3,70-140 mg/dL,1,Real
+1228,103,Blood Sugar,300.3,70-140 mg/dL,2,Synthetic
+1229,103,Cholesterol,214.4,125-200 mg/dL,1,Synthetic
+1230,103,Cholesterol,216.7,125-200 mg/dL,2,Synthetic
+1231,103,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1232,103,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+1233,103,Hemoglobin,13.2,12-17 g/dL,1,Synthetic
+1234,103,Hemoglobin,13.6,12-17 g/dL,2,Synthetic
+1235,103,Vitamin D,43.0,20-50 ng/mL,1,Synthetic
+1236,103,Vitamin D,43.0,20-50 ng/mL,2,Synthetic
+1237,104,Blood Pressure,141.3,90-120 mmHg,1,Synthetic
+1238,104,Blood Pressure,146.6,90-120 mmHg,2,Synthetic
+1239,104,Blood Sugar,111.1,70-140 mg/dL,1,Synthetic
+1240,104,Blood Sugar,108.8,70-140 mg/dL,2,Synthetic
+1241,104,Cholesterol,250.1,125-200 mg/dL,1,Real
+1242,104,Cholesterol,247.9,125-200 mg/dL,2,Synthetic
+1243,104,Creatinine,1.4,0.6-1.3 mg/dL,1,Synthetic
+1244,104,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+1245,104,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+1246,104,Hemoglobin,13.7,12-17 g/dL,2,Synthetic
+1247,104,Vitamin D,27.0,20-50 ng/mL,1,Synthetic
+1248,104,Vitamin D,24.8,20-50 ng/mL,2,Synthetic
+1249,105,Blood Pressure,136.4,90-120 mmHg,1,Synthetic
+1250,105,Blood Pressure,138.1,90-120 mmHg,2,Synthetic
+1251,105,Blood Sugar,93.6,70-140 mg/dL,1,Synthetic
+1252,105,Blood Sugar,92.1,70-140 mg/dL,2,Synthetic
+1253,105,Cholesterol,187.9,125-200 mg/dL,1,Synthetic
+1254,105,Cholesterol,191.7,125-200 mg/dL,2,Synthetic
+1255,105,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1256,105,Creatinine,1.9,0.6-1.3 mg/dL,2,Synthetic
+1257,105,Hemoglobin,13.1,12-17 g/dL,1,Synthetic
+1258,105,Hemoglobin,10.6,12-17 g/dL,2,Synthetic
+1259,105,Vitamin D,17.0,20-50 ng/mL,1,Synthetic
+1260,105,Vitamin D,14.3,20-50 ng/mL,2,Synthetic
+1261,106,Blood Pressure,160.5,90-120 mmHg,1,Synthetic
+1262,106,Blood Pressure,158.6,90-120 mmHg,2,Synthetic
+1263,106,Blood Sugar,95.2,70-140 mg/dL,1,Synthetic
+1264,106,Blood Sugar,96.6,70-140 mg/dL,2,Synthetic
+1265,106,Cholesterol,190.5,125-200 mg/dL,1,Synthetic
+1266,106,Cholesterol,190.7,125-200 mg/dL,2,Synthetic
+1267,106,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1268,106,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+1269,106,Hemoglobin,12.1,12-17 g/dL,1,Synthetic
+1270,106,Hemoglobin,12.7,12-17 g/dL,2,Synthetic
+1271,106,Vitamin D,142.1,20-50 ng/mL,1,Real
+1272,106,Vitamin D,144.6,20-50 ng/mL,2,Synthetic
+1273,107,Blood Pressure,116.2,90-120 mmHg,1,Synthetic
+1274,107,Blood Pressure,118.6,90-120 mmHg,2,Synthetic
+1275,107,Blood Sugar,113.5,70-140 mg/dL,1,Synthetic
+1276,107,Blood Sugar,110.7,70-140 mg/dL,2,Synthetic
+1277,107,Cholesterol,136.2,125-200 mg/dL,1,Synthetic
+1278,107,Cholesterol,134.5,125-200 mg/dL,2,Synthetic
+1279,107,Creatinine,100.1,0.6-1.3 mg/dL,1,Real
+1280,107,Creatinine,99.0,0.6-1.3 mg/dL,2,Synthetic
+1281,107,Hemoglobin,14.1,12-17 g/dL,1,Synthetic
+1282,107,Hemoglobin,14.7,12-17 g/dL,2,Synthetic
+1283,107,Vitamin D,33.3,20-50 ng/mL,1,Synthetic
+1284,107,Vitamin D,32.4,20-50 ng/mL,2,Synthetic
+1285,108,Blood Pressure,179.0,90-120 mmHg,1,Synthetic
+1286,108,Blood Pressure,178.4,90-120 mmHg,2,Synthetic
+1287,108,Blood Sugar,110.6,70-140 mg/dL,1,Synthetic
+1288,108,Blood Sugar,112.3,70-140 mg/dL,2,Synthetic
+1289,108,Cholesterol,197.2,125-200 mg/dL,1,Synthetic
+1290,108,Cholesterol,197.6,125-200 mg/dL,2,Synthetic
+1291,108,Creatinine,267.9,0.6-1.3 mg/dL,1,Real
+1292,108,Creatinine,266.7,0.6-1.3 mg/dL,2,Synthetic
+1293,108,Hemoglobin,14.0,12-17 g/dL,1,Synthetic
+1294,108,Hemoglobin,14.6,12-17 g/dL,2,Synthetic
+1295,108,Vitamin D,57.9,20-50 ng/mL,1,Real
+1296,108,Vitamin D,58.8,20-50 ng/mL,2,Synthetic
+1297,109,Blood Pressure,105.2,90-120 mmHg,1,Real
+1298,109,Blood Pressure,108.0,90-120 mmHg,2,Synthetic
+1299,109,Blood Sugar,84.6,70-140 mg/dL,1,Synthetic
+1300,109,Blood Sugar,86.3,70-140 mg/dL,2,Synthetic
+1301,109,Cholesterol,214.2,125-200 mg/dL,1,Synthetic
+1302,109,Cholesterol,214.6,125-200 mg/dL,2,Synthetic
+1303,109,Creatinine,1.4,0.6-1.3 mg/dL,1,Synthetic
+1304,109,Creatinine,2.6,0.6-1.3 mg/dL,2,Synthetic
+1305,109,Hemoglobin,15.2,12-17 g/dL,1,Synthetic
+1306,109,Hemoglobin,13.7,12-17 g/dL,2,Synthetic
+1307,109,Vitamin D,30.0,20-50 ng/mL,1,Synthetic
+1308,109,Vitamin D,27.6,20-50 ng/mL,2,Synthetic
+1309,110,Blood Pressure,120.4,90-120 mmHg,1,Synthetic
+1310,110,Blood Pressure,125.0,90-120 mmHg,2,Synthetic
+1311,110,Blood Sugar,73.8,70-140 mg/dL,1,Synthetic
+1312,110,Blood Sugar,73.7,70-140 mg/dL,2,Synthetic
+1313,110,Cholesterol,215.8,125-200 mg/dL,1,Synthetic
+1314,110,Cholesterol,215.2,125-200 mg/dL,2,Synthetic
+1315,110,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1316,110,Creatinine,2.2,0.6-1.3 mg/dL,2,Synthetic
+1317,110,Hemoglobin,10.5,12-17 g/dL,1,Synthetic
+1318,110,Hemoglobin,7.6,12-17 g/dL,2,Synthetic
+1319,110,Vitamin D,43.2,20-50 ng/mL,1,Synthetic
+1320,110,Vitamin D,41.1,20-50 ng/mL,2,Synthetic
+1321,111,Blood Pressure,101.8,90-120 mmHg,1,Synthetic
+1322,111,Blood Pressure,104.1,90-120 mmHg,2,Synthetic
+1323,111,Blood Sugar,76.2,70-140 mg/dL,1,Real
+1324,111,Blood Sugar,75.9,70-140 mg/dL,2,Synthetic
+1325,111,Cholesterol,175.2,125-200 mg/dL,1,Synthetic
+1326,111,Cholesterol,177.4,125-200 mg/dL,2,Synthetic
+1327,111,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+1328,111,Creatinine,2.4,0.6-1.3 mg/dL,2,Synthetic
+1329,111,Hemoglobin,14.0,12-17 g/dL,1,Synthetic
+1330,111,Hemoglobin,12.3,12-17 g/dL,2,Synthetic
+1331,111,Vitamin D,28.5,20-50 ng/mL,1,Synthetic
+1332,111,Vitamin D,27.3,20-50 ng/mL,2,Synthetic
+1333,112,Blood Pressure,121.8,90-120 mmHg,1,Real
+1334,112,Blood Pressure,122.2,90-120 mmHg,2,Synthetic
+1335,112,Blood Sugar,124.0,70-140 mg/dL,1,Synthetic
+1336,112,Blood Sugar,125.0,70-140 mg/dL,2,Synthetic
+1337,112,Cholesterol,207.4,125-200 mg/dL,1,Synthetic
+1338,112,Cholesterol,212.8,125-200 mg/dL,2,Synthetic
+1339,112,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1340,112,Creatinine,2.2,0.6-1.3 mg/dL,2,Synthetic
+1341,112,Hemoglobin,12.1,12-17 g/dL,1,Synthetic
+1342,112,Hemoglobin,11.6,12-17 g/dL,2,Synthetic
+1343,112,Vitamin D,33.1,20-50 ng/mL,1,Synthetic
+1344,112,Vitamin D,33.2,20-50 ng/mL,2,Synthetic
+1345,113,Blood Pressure,129.7,90-120 mmHg,1,Synthetic
+1346,113,Blood Pressure,128.0,90-120 mmHg,2,Synthetic
+1347,113,Blood Sugar,91.9,70-140 mg/dL,1,Synthetic
+1348,113,Blood Sugar,91.0,70-140 mg/dL,2,Synthetic
+1349,113,Cholesterol,185.8,125-200 mg/dL,1,Synthetic
+1350,113,Cholesterol,179.2,125-200 mg/dL,2,Synthetic
+1351,113,Creatinine,122.9,0.6-1.3 mg/dL,1,Real
+1352,113,Creatinine,124.7,0.6-1.3 mg/dL,2,Synthetic
+1353,113,Hemoglobin,14.3,12-17 g/dL,1,Synthetic
+1354,113,Hemoglobin,11.3,12-17 g/dL,2,Synthetic
+1355,113,Vitamin D,11.8,20-50 ng/mL,1,Synthetic
+1356,113,Vitamin D,12.1,20-50 ng/mL,2,Synthetic
+1357,114,Blood Pressure,159.9,90-120 mmHg,1,Synthetic
+1358,114,Blood Pressure,159.5,90-120 mmHg,2,Synthetic
+1359,114,Blood Sugar,93.0,70-140 mg/dL,1,Synthetic
+1360,114,Blood Sugar,98.3,70-140 mg/dL,2,Synthetic
+1361,114,Cholesterol,179.9,125-200 mg/dL,1,Synthetic
+1362,114,Cholesterol,181.2,125-200 mg/dL,2,Synthetic
+1363,114,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1364,114,Creatinine,0.7,0.6-1.3 mg/dL,2,Synthetic
+1365,114,Hemoglobin,13.5,12-17 g/dL,1,Synthetic
+1366,114,Hemoglobin,13.9,12-17 g/dL,2,Synthetic
+1367,114,Vitamin D,55.5,20-50 ng/mL,1,Real
+1368,114,Vitamin D,55.3,20-50 ng/mL,2,Synthetic
+1369,115,Blood Pressure,126.5,90-120 mmHg,1,Synthetic
+1370,115,Blood Pressure,127.9,90-120 mmHg,2,Synthetic
+1371,115,Blood Sugar,99.2,70-140 mg/dL,1,Synthetic
+1372,115,Blood Sugar,100.6,70-140 mg/dL,2,Synthetic
+1373,115,Cholesterol,249.4,125-200 mg/dL,1,Real
+1374,115,Cholesterol,245.9,125-200 mg/dL,2,Synthetic
+1375,115,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1376,115,Creatinine,0.9,0.6-1.3 mg/dL,2,Synthetic
+1377,115,Hemoglobin,130.9,12-17 g/dL,1,Real
+1378,115,Hemoglobin,130.1,12-17 g/dL,2,Synthetic
+1379,115,Vitamin D,266.8,20-50 ng/mL,1,Real
+1380,115,Vitamin D,267.2,20-50 ng/mL,2,Synthetic
+1381,116,Blood Pressure,125.4,90-120 mmHg,1,Synthetic
+1382,116,Blood Pressure,128.2,90-120 mmHg,2,Synthetic
+1383,116,Blood Sugar,108.3,70-140 mg/dL,1,Synthetic
+1384,116,Blood Sugar,109.2,70-140 mg/dL,2,Synthetic
+1385,116,Cholesterol,186.2,125-200 mg/dL,1,Synthetic
+1386,116,Cholesterol,191.5,125-200 mg/dL,2,Synthetic
+1387,116,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1388,116,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+1389,116,Hemoglobin,268.4,12-17 g/dL,1,Real
+1390,116,Hemoglobin,267.0,12-17 g/dL,2,Synthetic
+1391,116,Vitamin D,28.9,20-50 ng/mL,1,Synthetic
+1392,116,Vitamin D,27.9,20-50 ng/mL,2,Synthetic
+1393,117,Blood Pressure,142.8,90-120 mmHg,1,Real
+1394,117,Blood Pressure,142.5,90-120 mmHg,2,Synthetic
+1395,117,Blood Sugar,85.4,70-140 mg/dL,1,Synthetic
+1396,117,Blood Sugar,82.7,70-140 mg/dL,2,Synthetic
+1397,117,Cholesterol,212.9,125-200 mg/dL,1,Real
+1398,117,Cholesterol,216.3,125-200 mg/dL,2,Synthetic
+1399,117,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1400,117,Creatinine,0.9,0.6-1.3 mg/dL,2,Synthetic
+1401,117,Hemoglobin,13.2,12-17 g/dL,1,Synthetic
+1402,117,Hemoglobin,13.8,12-17 g/dL,2,Synthetic
+1403,117,Vitamin D,38.0,20-50 ng/mL,1,Synthetic
+1404,117,Vitamin D,38.9,20-50 ng/mL,2,Synthetic
+1405,118,Blood Pressure,126.2,90-120 mmHg,1,Synthetic
+1406,118,Blood Pressure,128.2,90-120 mmHg,2,Synthetic
+1407,118,Blood Sugar,158.8,70-140 mg/dL,1,Synthetic
+1408,118,Blood Sugar,158.2,70-140 mg/dL,2,Synthetic
+1409,118,Cholesterol,173.1,125-200 mg/dL,1,Synthetic
+1410,118,Cholesterol,171.2,125-200 mg/dL,2,Synthetic
+1411,118,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1412,118,Creatinine,0.6,0.6-1.3 mg/dL,2,Synthetic
+1413,118,Hemoglobin,14.0,12-17 g/dL,1,Synthetic
+1414,118,Hemoglobin,13.6,12-17 g/dL,2,Synthetic
+1415,118,Vitamin D,294.0,20-50 ng/mL,1,Real
+1416,118,Vitamin D,290.1,20-50 ng/mL,2,Synthetic
+1417,119,Blood Pressure,112.8,90-120 mmHg,1,Synthetic
+1418,119,Blood Pressure,112.8,90-120 mmHg,2,Synthetic
+1419,119,Blood Sugar,112.4,70-140 mg/dL,1,Synthetic
+1420,119,Blood Sugar,114.1,70-140 mg/dL,2,Synthetic
+1421,119,Cholesterol,75.6,125-200 mg/dL,1,Real
+1422,119,Cholesterol,78.4,125-200 mg/dL,2,Synthetic
+1423,119,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+1424,119,Creatinine,3.2,0.6-1.3 mg/dL,2,Synthetic
+1425,119,Hemoglobin,15.6,12-17 g/dL,1,Synthetic
+1426,119,Hemoglobin,14.0,12-17 g/dL,2,Synthetic
+1427,119,Vitamin D,25.8,20-50 ng/mL,1,Synthetic
+1428,119,Vitamin D,23.1,20-50 ng/mL,2,Synthetic
+1429,120,Blood Pressure,136.8,90-120 mmHg,1,Synthetic
+1430,120,Blood Pressure,139.0,90-120 mmHg,2,Synthetic
+1431,120,Blood Sugar,82.5,70-140 mg/dL,1,Real
+1432,120,Blood Sugar,84.0,70-140 mg/dL,2,Synthetic
+1433,120,Cholesterol,240.2,125-200 mg/dL,1,Synthetic
+1434,120,Cholesterol,252.6,125-200 mg/dL,2,Synthetic
+1435,120,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1436,120,Creatinine,1.9,0.6-1.3 mg/dL,2,Synthetic
+1437,120,Hemoglobin,11.9,12-17 g/dL,1,Synthetic
+1438,120,Hemoglobin,11.2,12-17 g/dL,2,Synthetic
+1439,120,Vitamin D,27.8,20-50 ng/mL,1,Synthetic
+1440,120,Vitamin D,25.5,20-50 ng/mL,2,Synthetic
+1441,121,Blood Pressure,167.5,90-120 mmHg,1,Synthetic
+1442,121,Blood Pressure,169.9,90-120 mmHg,2,Synthetic
+1443,121,Blood Sugar,95.1,70-140 mg/dL,1,Synthetic
+1444,121,Blood Sugar,99.5,70-140 mg/dL,2,Synthetic
+1445,121,Cholesterol,168.3,125-200 mg/dL,1,Synthetic
+1446,121,Cholesterol,168.9,125-200 mg/dL,2,Synthetic
+1447,121,Creatinine,0.7,0.6-1.3 mg/dL,1,Synthetic
+1448,121,Creatinine,2.3,0.6-1.3 mg/dL,2,Synthetic
+1449,121,Hemoglobin,15.0,12-17 g/dL,1,Synthetic
+1450,121,Hemoglobin,12.4,12-17 g/dL,2,Synthetic
+1451,121,Vitamin D,38.8,20-50 ng/mL,1,Synthetic
+1452,121,Vitamin D,37.0,20-50 ng/mL,2,Synthetic
+1453,122,Blood Pressure,120.8,90-120 mmHg,1,Synthetic
+1454,122,Blood Pressure,119.2,90-120 mmHg,2,Synthetic
+1455,122,Blood Sugar,63.4,70-140 mg/dL,1,Synthetic
+1456,122,Blood Sugar,66.0,70-140 mg/dL,2,Synthetic
+1457,122,Cholesterol,213.2,125-200 mg/dL,1,Synthetic
+1458,122,Cholesterol,217.7,125-200 mg/dL,2,Synthetic
+1459,122,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1460,122,Creatinine,0.5,0.6-1.3 mg/dL,2,Synthetic
+1461,122,Hemoglobin,107.5,12-17 g/dL,1,Real
+1462,122,Hemoglobin,108.4,12-17 g/dL,2,Synthetic
+1463,122,Vitamin D,170.4,20-50 ng/mL,1,Real
+1464,122,Vitamin D,170.2,20-50 ng/mL,2,Synthetic
+1465,123,Blood Pressure,128.1,90-120 mmHg,1,Synthetic
+1466,123,Blood Pressure,130.3,90-120 mmHg,2,Synthetic
+1467,123,Blood Sugar,78.3,70-140 mg/dL,1,Synthetic
+1468,123,Blood Sugar,76.5,70-140 mg/dL,2,Synthetic
+1469,123,Cholesterol,188.4,125-200 mg/dL,1,Synthetic
+1470,123,Cholesterol,188.6,125-200 mg/dL,2,Synthetic
+1471,123,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1472,123,Creatinine,3.3,0.6-1.3 mg/dL,2,Synthetic
+1473,123,Hemoglobin,14.4,12-17 g/dL,1,Synthetic
+1474,123,Hemoglobin,12.5,12-17 g/dL,2,Synthetic
+1475,123,Vitamin D,40.3,20-50 ng/mL,1,Synthetic
+1476,123,Vitamin D,40.0,20-50 ng/mL,2,Synthetic
+1477,124,Blood Pressure,109.1,90-120 mmHg,1,Synthetic
+1478,124,Blood Pressure,109.2,90-120 mmHg,2,Synthetic
+1479,124,Blood Sugar,105.6,70-140 mg/dL,1,Synthetic
+1480,124,Blood Sugar,102.6,70-140 mg/dL,2,Synthetic
+1481,124,Cholesterol,218.1,125-200 mg/dL,1,Synthetic
+1482,124,Cholesterol,223.1,125-200 mg/dL,2,Synthetic
+1483,124,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+1484,124,Creatinine,0.5,0.6-1.3 mg/dL,2,Synthetic
+1485,124,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+1486,124,Hemoglobin,15.6,12-17 g/dL,2,Synthetic
+1487,124,Vitamin D,24.4,20-50 ng/mL,1,Synthetic
+1488,124,Vitamin D,26.4,20-50 ng/mL,2,Synthetic
+1489,125,Blood Pressure,115.8,90-120 mmHg,1,Synthetic
+1490,125,Blood Pressure,116.2,90-120 mmHg,2,Synthetic
+1491,125,Blood Sugar,61.6,70-140 mg/dL,1,Synthetic
+1492,125,Blood Sugar,69.2,70-140 mg/dL,2,Synthetic
+1493,125,Cholesterol,204.2,125-200 mg/dL,1,Real
+1494,125,Cholesterol,207.3,125-200 mg/dL,2,Synthetic
+1495,125,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1496,125,Creatinine,3.4,0.6-1.3 mg/dL,2,Synthetic
+1497,125,Hemoglobin,9.2,12-17 g/dL,1,Synthetic
+1498,125,Hemoglobin,5.8,12-17 g/dL,2,Synthetic
+1499,125,Vitamin D,37.7,20-50 ng/mL,1,Synthetic
+1500,125,Vitamin D,34.9,20-50 ng/mL,2,Synthetic
+1501,126,Blood Pressure,130.1,90-120 mmHg,1,Synthetic
+1502,126,Blood Pressure,132.4,90-120 mmHg,2,Synthetic
+1503,126,Blood Sugar,91.4,70-140 mg/dL,1,Synthetic
+1504,126,Blood Sugar,97.4,70-140 mg/dL,2,Synthetic
+1505,126,Cholesterol,159.0,125-200 mg/dL,1,Synthetic
+1506,126,Cholesterol,160.6,125-200 mg/dL,2,Synthetic
+1507,126,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1508,126,Creatinine,3.6,0.6-1.3 mg/dL,2,Synthetic
+1509,126,Hemoglobin,13.7,12-17 g/dL,1,Synthetic
+1510,126,Hemoglobin,9.6,12-17 g/dL,2,Synthetic
+1511,126,Vitamin D,16.0,20-50 ng/mL,1,Synthetic
+1512,126,Vitamin D,11.8,20-50 ng/mL,2,Synthetic
+1513,127,Blood Pressure,154.3,90-120 mmHg,1,Synthetic
+1514,127,Blood Pressure,158.4,90-120 mmHg,2,Synthetic
+1515,127,Blood Sugar,103.5,70-140 mg/dL,1,Synthetic
+1516,127,Blood Sugar,103.2,70-140 mg/dL,2,Synthetic
+1517,127,Cholesterol,180.6,125-200 mg/dL,1,Synthetic
+1518,127,Cholesterol,187.5,125-200 mg/dL,2,Synthetic
+1519,127,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1520,127,Creatinine,2.4,0.6-1.3 mg/dL,2,Synthetic
+1521,127,Hemoglobin,14.6,12-17 g/dL,1,Synthetic
+1522,127,Hemoglobin,11.3,12-17 g/dL,2,Synthetic
+1523,127,Vitamin D,23.9,20-50 ng/mL,1,Synthetic
+1524,127,Vitamin D,20.8,20-50 ng/mL,2,Synthetic
+1525,128,Blood Pressure,119.2,90-120 mmHg,1,Synthetic
+1526,128,Blood Pressure,120.6,90-120 mmHg,2,Synthetic
+1527,128,Blood Sugar,98.9,70-140 mg/dL,1,Synthetic
+1528,128,Blood Sugar,98.4,70-140 mg/dL,2,Synthetic
+1529,128,Cholesterol,87.8,125-200 mg/dL,1,Real
+1530,128,Cholesterol,94.6,125-200 mg/dL,2,Synthetic
+1531,128,Creatinine,56.1,0.6-1.3 mg/dL,1,Real
+1532,128,Creatinine,54.7,0.6-1.3 mg/dL,2,Synthetic
+1533,128,Hemoglobin,16.4,12-17 g/dL,1,Synthetic
+1534,128,Hemoglobin,17.0,12-17 g/dL,2,Synthetic
+1535,128,Vitamin D,20.6,20-50 ng/mL,1,Synthetic
+1536,128,Vitamin D,22.9,20-50 ng/mL,2,Synthetic
+1537,129,Blood Pressure,122.5,90-120 mmHg,1,Synthetic
+1538,129,Blood Pressure,120.1,90-120 mmHg,2,Synthetic
+1539,129,Blood Sugar,96.0,70-140 mg/dL,1,Synthetic
+1540,129,Blood Sugar,96.5,70-140 mg/dL,2,Synthetic
+1541,129,Cholesterol,150.0,125-200 mg/dL,1,Synthetic
+1542,129,Cholesterol,157.3,125-200 mg/dL,2,Synthetic
+1543,129,Creatinine,0.7,0.6-1.3 mg/dL,1,Synthetic
+1544,129,Creatinine,0.2,0.6-1.3 mg/dL,2,Synthetic
+1545,129,Hemoglobin,83.2,12-17 g/dL,1,Real
+1546,129,Hemoglobin,83.6,12-17 g/dL,2,Synthetic
+1547,129,Vitamin D,76.7,20-50 ng/mL,1,Real
+1548,129,Vitamin D,78.2,20-50 ng/mL,2,Synthetic
+1549,130,Blood Pressure,221.4,90-120 mmHg,1,Real
+1550,130,Blood Pressure,221.4,90-120 mmHg,2,Synthetic
+1551,130,Blood Sugar,110.8,70-140 mg/dL,1,Synthetic
+1552,130,Blood Sugar,107.4,70-140 mg/dL,2,Synthetic
+1553,130,Cholesterol,201.8,125-200 mg/dL,1,Synthetic
+1554,130,Cholesterol,203.3,125-200 mg/dL,2,Synthetic
+1555,130,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1556,130,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+1557,130,Hemoglobin,208.2,12-17 g/dL,1,Real
+1558,130,Hemoglobin,208.7,12-17 g/dL,2,Synthetic
+1559,130,Vitamin D,28.4,20-50 ng/mL,1,Synthetic
+1560,130,Vitamin D,29.5,20-50 ng/mL,2,Synthetic
+1561,131,Blood Pressure,116.8,90-120 mmHg,1,Synthetic
+1562,131,Blood Pressure,119.9,90-120 mmHg,2,Synthetic
+1563,131,Blood Sugar,96.3,70-140 mg/dL,1,Synthetic
+1564,131,Blood Sugar,94.1,70-140 mg/dL,2,Synthetic
+1565,131,Cholesterol,208.6,125-200 mg/dL,1,Synthetic
+1566,131,Cholesterol,205.5,125-200 mg/dL,2,Synthetic
+1567,131,Creatinine,3.0,0.6-1.3 mg/dL,1,Synthetic
+1568,131,Creatinine,3.1,0.6-1.3 mg/dL,2,Synthetic
+1569,131,Hemoglobin,226.6,12-17 g/dL,1,Real
+1570,131,Hemoglobin,228.3,12-17 g/dL,2,Synthetic
+1571,131,Vitamin D,26.5,20-50 ng/mL,1,Synthetic
+1572,131,Vitamin D,24.4,20-50 ng/mL,2,Synthetic
+1573,132,Blood Pressure,170.9,90-120 mmHg,1,Synthetic
+1574,132,Blood Pressure,173.4,90-120 mmHg,2,Synthetic
+1575,132,Blood Sugar,100.2,70-140 mg/dL,1,Synthetic
+1576,132,Blood Sugar,100.7,70-140 mg/dL,2,Synthetic
+1577,132,Cholesterol,207.2,125-200 mg/dL,1,Synthetic
+1578,132,Cholesterol,211.9,125-200 mg/dL,2,Synthetic
+1579,132,Creatinine,1.4,0.6-1.3 mg/dL,1,Synthetic
+1580,132,Creatinine,2.3,0.6-1.3 mg/dL,2,Synthetic
+1581,132,Hemoglobin,14.1,12-17 g/dL,1,Synthetic
+1582,132,Hemoglobin,12.4,12-17 g/dL,2,Synthetic
+1583,132,Vitamin D,30.5,20-50 ng/mL,1,Synthetic
+1584,132,Vitamin D,27.0,20-50 ng/mL,2,Synthetic
+1585,133,Blood Pressure,173.6,90-120 mmHg,1,Synthetic
+1586,133,Blood Pressure,174.5,90-120 mmHg,2,Synthetic
+1587,133,Blood Sugar,81.2,70-140 mg/dL,1,Synthetic
+1588,133,Blood Sugar,86.0,70-140 mg/dL,2,Synthetic
+1589,133,Cholesterol,179.5,125-200 mg/dL,1,Synthetic
+1590,133,Cholesterol,180.0,125-200 mg/dL,2,Synthetic
+1591,133,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1592,133,Creatinine,3.9,0.6-1.3 mg/dL,2,Synthetic
+1593,133,Hemoglobin,12.7,12-17 g/dL,1,Synthetic
+1594,133,Hemoglobin,9.8,12-17 g/dL,2,Synthetic
+1595,133,Vitamin D,17.8,20-50 ng/mL,1,Synthetic
+1596,133,Vitamin D,14.4,20-50 ng/mL,2,Synthetic
+1597,134,Blood Pressure,121.0,90-120 mmHg,1,Synthetic
+1598,134,Blood Pressure,121.6,90-120 mmHg,2,Synthetic
+1599,134,Blood Sugar,89.9,70-140 mg/dL,1,Synthetic
+1600,134,Blood Sugar,88.6,70-140 mg/dL,2,Synthetic
+1601,134,Cholesterol,162.9,125-200 mg/dL,1,Synthetic
+1602,134,Cholesterol,160.3,125-200 mg/dL,2,Synthetic
+1603,134,Creatinine,267.2,0.6-1.3 mg/dL,1,Real
+1604,134,Creatinine,268.9,0.6-1.3 mg/dL,2,Synthetic
+1605,134,Hemoglobin,11.9,12-17 g/dL,1,Synthetic
+1606,134,Hemoglobin,11.5,12-17 g/dL,2,Synthetic
+1607,134,Vitamin D,14.6,20-50 ng/mL,1,Synthetic
+1608,134,Vitamin D,14.3,20-50 ng/mL,2,Synthetic
+1609,135,Blood Pressure,235.7,90-120 mmHg,1,Real
+1610,135,Blood Pressure,237.1,90-120 mmHg,2,Synthetic
+1611,135,Blood Sugar,91.0,70-140 mg/dL,1,Synthetic
+1612,135,Blood Sugar,97.3,70-140 mg/dL,2,Synthetic
+1613,135,Cholesterol,214.5,125-200 mg/dL,1,Synthetic
+1614,135,Cholesterol,212.7,125-200 mg/dL,2,Synthetic
+1615,135,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+1616,135,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+1617,135,Hemoglobin,15.7,12-17 g/dL,1,Synthetic
+1618,135,Hemoglobin,13.7,12-17 g/dL,2,Synthetic
+1619,135,Vitamin D,34.1,20-50 ng/mL,1,Synthetic
+1620,135,Vitamin D,33.2,20-50 ng/mL,2,Synthetic
+1621,136,Blood Pressure,153.9,90-120 mmHg,1,Synthetic
+1622,136,Blood Pressure,159.9,90-120 mmHg,2,Synthetic
+1623,136,Blood Sugar,109.1,70-140 mg/dL,1,Synthetic
+1624,136,Blood Sugar,109.6,70-140 mg/dL,2,Synthetic
+1625,136,Cholesterol,212.2,125-200 mg/dL,1,Synthetic
+1626,136,Cholesterol,218.2,125-200 mg/dL,2,Synthetic
+1627,136,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1628,136,Creatinine,0.7,0.6-1.3 mg/dL,2,Synthetic
+1629,136,Hemoglobin,14.5,12-17 g/dL,1,Synthetic
+1630,136,Hemoglobin,14.6,12-17 g/dL,2,Synthetic
+1631,136,Vitamin D,27.5,20-50 ng/mL,1,Synthetic
+1632,136,Vitamin D,29.2,20-50 ng/mL,2,Synthetic
+1633,137,Blood Pressure,131.3,90-120 mmHg,1,Synthetic
+1634,137,Blood Pressure,137.2,90-120 mmHg,2,Synthetic
+1635,137,Blood Sugar,60.0,70-140 mg/dL,1,Real
+1636,137,Blood Sugar,63.9,70-140 mg/dL,2,Synthetic
+1637,137,Cholesterol,162.7,125-200 mg/dL,1,Synthetic
+1638,137,Cholesterol,167.3,125-200 mg/dL,2,Synthetic
+1639,137,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1640,137,Creatinine,3.3,0.6-1.3 mg/dL,2,Synthetic
+1641,137,Hemoglobin,12.2,12-17 g/dL,1,Synthetic
+1642,137,Hemoglobin,10.3,12-17 g/dL,2,Synthetic
+1643,137,Vitamin D,66.8,20-50 ng/mL,1,Real
+1644,137,Vitamin D,64.4,20-50 ng/mL,2,Synthetic
+1645,138,Blood Pressure,122.6,90-120 mmHg,1,Synthetic
+1646,138,Blood Pressure,123.8,90-120 mmHg,2,Synthetic
+1647,138,Blood Sugar,82.8,70-140 mg/dL,1,Real
+1648,138,Blood Sugar,86.8,70-140 mg/dL,2,Synthetic
+1649,138,Cholesterol,202.3,125-200 mg/dL,1,Synthetic
+1650,138,Cholesterol,196.1,125-200 mg/dL,2,Synthetic
+1651,138,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1652,138,Creatinine,3.1,0.6-1.3 mg/dL,2,Synthetic
+1653,138,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+1654,138,Hemoglobin,13.0,12-17 g/dL,2,Synthetic
+1655,138,Vitamin D,36.9,20-50 ng/mL,1,Synthetic
+1656,138,Vitamin D,32.2,20-50 ng/mL,2,Synthetic
+1657,139,Blood Pressure,136.5,90-120 mmHg,1,Synthetic
+1658,139,Blood Pressure,138.5,90-120 mmHg,2,Synthetic
+1659,139,Blood Sugar,102.2,70-140 mg/dL,1,Synthetic
+1660,139,Blood Sugar,103.7,70-140 mg/dL,2,Synthetic
+1661,139,Cholesterol,164.3,125-200 mg/dL,1,Synthetic
+1662,139,Cholesterol,159.6,125-200 mg/dL,2,Synthetic
+1663,139,Creatinine,2.9,0.6-1.3 mg/dL,1,Synthetic
+1664,139,Creatinine,4.7,0.6-1.3 mg/dL,2,Synthetic
+1665,139,Hemoglobin,13.4,12-17 g/dL,1,Synthetic
+1666,139,Hemoglobin,12.5,12-17 g/dL,2,Synthetic
+1667,139,Vitamin D,41.9,20-50 ng/mL,1,Synthetic
+1668,139,Vitamin D,39.0,20-50 ng/mL,2,Synthetic
+1669,140,Blood Pressure,284.3,90-120 mmHg,1,Real
+1670,140,Blood Pressure,286.5,90-120 mmHg,2,Synthetic
+1671,140,Blood Sugar,116.8,70-140 mg/dL,1,Synthetic
+1672,140,Blood Sugar,118.3,70-140 mg/dL,2,Synthetic
+1673,140,Cholesterol,156.8,125-200 mg/dL,1,Synthetic
+1674,140,Cholesterol,158.7,125-200 mg/dL,2,Synthetic
+1675,140,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+1676,140,Creatinine,1.3,0.6-1.3 mg/dL,2,Synthetic
+1677,140,Hemoglobin,13.9,12-17 g/dL,1,Synthetic
+1678,140,Hemoglobin,12.6,12-17 g/dL,2,Synthetic
+1679,140,Vitamin D,30.2,20-50 ng/mL,1,Synthetic
+1680,140,Vitamin D,30.8,20-50 ng/mL,2,Synthetic
+1681,141,Blood Pressure,173.1,90-120 mmHg,1,Synthetic
+1682,141,Blood Pressure,171.2,90-120 mmHg,2,Synthetic
+1683,141,Blood Sugar,77.6,70-140 mg/dL,1,Synthetic
+1684,141,Blood Sugar,78.0,70-140 mg/dL,2,Synthetic
+1685,141,Cholesterol,153.8,125-200 mg/dL,1,Synthetic
+1686,141,Cholesterol,150.5,125-200 mg/dL,2,Synthetic
+1687,141,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1688,141,Creatinine,2.3,0.6-1.3 mg/dL,2,Synthetic
+1689,141,Hemoglobin,14.2,12-17 g/dL,1,Synthetic
+1690,141,Hemoglobin,13.4,12-17 g/dL,2,Synthetic
+1691,141,Vitamin D,45.4,20-50 ng/mL,1,Synthetic
+1692,141,Vitamin D,41.6,20-50 ng/mL,2,Synthetic
+1693,142,Blood Pressure,162.9,90-120 mmHg,1,Synthetic
+1694,142,Blood Pressure,164.1,90-120 mmHg,2,Synthetic
+1695,142,Blood Sugar,112.3,70-140 mg/dL,1,Synthetic
+1696,142,Blood Sugar,113.7,70-140 mg/dL,2,Synthetic
+1697,142,Cholesterol,57.3,125-200 mg/dL,1,Real
+1698,142,Cholesterol,62.6,125-200 mg/dL,2,Synthetic
+1699,142,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1700,142,Creatinine,4.0,0.6-1.3 mg/dL,2,Synthetic
+1701,142,Hemoglobin,14.5,12-17 g/dL,1,Synthetic
+1702,142,Hemoglobin,13.6,12-17 g/dL,2,Synthetic
+1703,142,Vitamin D,41.4,20-50 ng/mL,1,Synthetic
+1704,142,Vitamin D,39.1,20-50 ng/mL,2,Synthetic
+1705,143,Blood Pressure,103.6,90-120 mmHg,1,Synthetic
+1706,143,Blood Pressure,107.6,90-120 mmHg,2,Synthetic
+1707,143,Blood Sugar,99.1,70-140 mg/dL,1,Synthetic
+1708,143,Blood Sugar,101.8,70-140 mg/dL,2,Synthetic
+1709,143,Cholesterol,204.1,125-200 mg/dL,1,Synthetic
+1710,143,Cholesterol,205.4,125-200 mg/dL,2,Synthetic
+1711,143,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1712,143,Creatinine,3.6,0.6-1.3 mg/dL,2,Synthetic
+1713,143,Hemoglobin,10.8,12-17 g/dL,1,Synthetic
+1714,143,Hemoglobin,7.5,12-17 g/dL,2,Synthetic
+1715,143,Vitamin D,188.8,20-50 ng/mL,1,Real
+1716,143,Vitamin D,190.1,20-50 ng/mL,2,Synthetic
+1717,144,Blood Pressure,178.6,90-120 mmHg,1,Synthetic
+1718,144,Blood Pressure,180.9,90-120 mmHg,2,Synthetic
+1719,144,Blood Sugar,92.5,70-140 mg/dL,1,Synthetic
+1720,144,Blood Sugar,95.8,70-140 mg/dL,2,Synthetic
+1721,144,Cholesterol,184.1,125-200 mg/dL,1,Synthetic
+1722,144,Cholesterol,183.2,125-200 mg/dL,2,Synthetic
+1723,144,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+1724,144,Creatinine,2.4,0.6-1.3 mg/dL,2,Synthetic
+1725,144,Hemoglobin,13.1,12-17 g/dL,1,Synthetic
+1726,144,Hemoglobin,10.3,12-17 g/dL,2,Synthetic
+1727,144,Vitamin D,27.4,20-50 ng/mL,1,Synthetic
+1728,144,Vitamin D,25.3,20-50 ng/mL,2,Synthetic
+1729,145,Blood Pressure,114.4,90-120 mmHg,1,Real
+1730,145,Blood Pressure,116.1,90-120 mmHg,2,Synthetic
+1731,145,Blood Sugar,111.1,70-140 mg/dL,1,Synthetic
+1732,145,Blood Sugar,109.9,70-140 mg/dL,2,Synthetic
+1733,145,Cholesterol,211.7,125-200 mg/dL,1,Synthetic
+1734,145,Cholesterol,210.8,125-200 mg/dL,2,Synthetic
+1735,145,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1736,145,Creatinine,2.7,0.6-1.3 mg/dL,2,Synthetic
+1737,145,Hemoglobin,280.2,12-17 g/dL,1,Real
+1738,145,Hemoglobin,278.6,12-17 g/dL,2,Synthetic
+1739,145,Vitamin D,25.7,20-50 ng/mL,1,Synthetic
+1740,145,Vitamin D,26.0,20-50 ng/mL,2,Synthetic
+1741,146,Blood Pressure,130.7,90-120 mmHg,1,Synthetic
+1742,146,Blood Pressure,135.4,90-120 mmHg,2,Synthetic
+1743,146,Blood Sugar,79.9,70-140 mg/dL,1,Synthetic
+1744,146,Blood Sugar,81.7,70-140 mg/dL,2,Synthetic
+1745,146,Cholesterol,233.0,125-200 mg/dL,1,Synthetic
+1746,146,Cholesterol,234.5,125-200 mg/dL,2,Synthetic
+1747,146,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1748,146,Creatinine,4.1,0.6-1.3 mg/dL,2,Synthetic
+1749,146,Hemoglobin,287.7,12-17 g/dL,1,Real
+1750,146,Hemoglobin,285.3,12-17 g/dL,2,Synthetic
+1751,146,Vitamin D,16.6,20-50 ng/mL,1,Synthetic
+1752,146,Vitamin D,13.4,20-50 ng/mL,2,Synthetic
+1753,147,Blood Pressure,127.5,90-120 mmHg,1,Synthetic
+1754,147,Blood Pressure,129.1,90-120 mmHg,2,Synthetic
+1755,147,Blood Sugar,112.2,70-140 mg/dL,1,Synthetic
+1756,147,Blood Sugar,113.7,70-140 mg/dL,2,Synthetic
+1757,147,Cholesterol,248.7,125-200 mg/dL,1,Synthetic
+1758,147,Cholesterol,253.6,125-200 mg/dL,2,Synthetic
+1759,147,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1760,147,Creatinine,3.2,0.6-1.3 mg/dL,2,Synthetic
+1761,147,Hemoglobin,295.3,12-17 g/dL,1,Real
+1762,147,Hemoglobin,293.8,12-17 g/dL,2,Synthetic
+1763,147,Vitamin D,51.6,20-50 ng/mL,1,Real
+1764,147,Vitamin D,47.7,20-50 ng/mL,2,Synthetic
+1765,148,Blood Pressure,105.8,90-120 mmHg,1,Synthetic
+1766,148,Blood Pressure,105.4,90-120 mmHg,2,Synthetic
+1767,148,Blood Sugar,108.2,70-140 mg/dL,1,Synthetic
+1768,148,Blood Sugar,107.3,70-140 mg/dL,2,Synthetic
+1769,148,Cholesterol,186.9,125-200 mg/dL,1,Synthetic
+1770,148,Cholesterol,186.7,125-200 mg/dL,2,Synthetic
+1771,148,Creatinine,189.9,0.6-1.3 mg/dL,1,Real
+1772,148,Creatinine,188.2,0.6-1.3 mg/dL,2,Synthetic
+1773,148,Hemoglobin,13.0,12-17 g/dL,1,Synthetic
+1774,148,Hemoglobin,14.0,12-17 g/dL,2,Synthetic
+1775,148,Vitamin D,290.7,20-50 ng/mL,1,Real
+1776,148,Vitamin D,290.7,20-50 ng/mL,2,Synthetic
+1777,149,Blood Pressure,146.2,90-120 mmHg,1,Synthetic
+1778,149,Blood Pressure,146.6,90-120 mmHg,2,Synthetic
+1779,149,Blood Sugar,109.1,70-140 mg/dL,1,Synthetic
+1780,149,Blood Sugar,107.0,70-140 mg/dL,2,Synthetic
+1781,149,Cholesterol,52.9,125-200 mg/dL,1,Real
+1782,149,Cholesterol,49.1,125-200 mg/dL,2,Synthetic
+1783,149,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1784,149,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+1785,149,Hemoglobin,13.6,12-17 g/dL,1,Synthetic
+1786,149,Hemoglobin,13.9,12-17 g/dL,2,Synthetic
+1787,149,Vitamin D,267.9,20-50 ng/mL,1,Real
+1788,149,Vitamin D,269.2,20-50 ng/mL,2,Synthetic
+1789,150,Blood Pressure,296.7,90-120 mmHg,1,Real
+1790,150,Blood Pressure,295.1,90-120 mmHg,2,Synthetic
+1791,150,Blood Sugar,96.7,70-140 mg/dL,1,Synthetic
+1792,150,Blood Sugar,103.2,70-140 mg/dL,2,Synthetic
+1793,150,Cholesterol,200.8,125-200 mg/dL,1,Synthetic
+1794,150,Cholesterol,198.8,125-200 mg/dL,2,Synthetic
+1795,150,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1796,150,Creatinine,4.0,0.6-1.3 mg/dL,2,Synthetic
+1797,150,Hemoglobin,11.7,12-17 g/dL,1,Synthetic
+1798,150,Hemoglobin,9.1,12-17 g/dL,2,Synthetic
+1799,150,Vitamin D,25.1,20-50 ng/mL,1,Synthetic
+1800,150,Vitamin D,20.3,20-50 ng/mL,2,Synthetic
+1801,151,Blood Pressure,122.0,90-120 mmHg,1,Synthetic
+1802,151,Blood Pressure,126.4,90-120 mmHg,2,Synthetic
+1803,151,Blood Sugar,84.8,70-140 mg/dL,1,Synthetic
+1804,151,Blood Sugar,85.2,70-140 mg/dL,2,Synthetic
+1805,151,Cholesterol,258.0,125-200 mg/dL,1,Real
+1806,151,Cholesterol,257.3,125-200 mg/dL,2,Synthetic
+1807,151,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+1808,151,Creatinine,2.3,0.6-1.3 mg/dL,2,Synthetic
+1809,151,Hemoglobin,165.7,12-17 g/dL,1,Real
+1810,151,Hemoglobin,162.4,12-17 g/dL,2,Synthetic
+1811,151,Vitamin D,32.3,20-50 ng/mL,1,Synthetic
+1812,151,Vitamin D,31.0,20-50 ng/mL,2,Synthetic
+1813,152,Blood Pressure,121.4,90-120 mmHg,1,Synthetic
+1814,152,Blood Pressure,124.4,90-120 mmHg,2,Synthetic
+1815,152,Blood Sugar,122.0,70-140 mg/dL,1,Synthetic
+1816,152,Blood Sugar,126.0,70-140 mg/dL,2,Synthetic
+1817,152,Cholesterol,234.0,125-200 mg/dL,1,Synthetic
+1818,152,Cholesterol,238.2,125-200 mg/dL,2,Synthetic
+1819,152,Creatinine,2.6,0.6-1.3 mg/dL,1,Synthetic
+1820,152,Creatinine,6.2,0.6-1.3 mg/dL,2,Synthetic
+1821,152,Hemoglobin,13.2,12-17 g/dL,1,Synthetic
+1822,152,Hemoglobin,12.1,12-17 g/dL,2,Synthetic
+1823,152,Vitamin D,110.5,20-50 ng/mL,1,Real
+1824,152,Vitamin D,108.8,20-50 ng/mL,2,Synthetic
+1825,153,Blood Pressure,176.3,90-120 mmHg,1,Synthetic
+1826,153,Blood Pressure,175.4,90-120 mmHg,2,Synthetic
+1827,153,Blood Sugar,273.5,70-140 mg/dL,1,Real
+1828,153,Blood Sugar,274.8,70-140 mg/dL,2,Synthetic
+1829,153,Cholesterol,133.8,125-200 mg/dL,1,Synthetic
+1830,153,Cholesterol,133.7,125-200 mg/dL,2,Synthetic
+1831,153,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1832,153,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+1833,153,Hemoglobin,14.7,12-17 g/dL,1,Synthetic
+1834,153,Hemoglobin,15.4,12-17 g/dL,2,Synthetic
+1835,153,Vitamin D,27.0,20-50 ng/mL,1,Synthetic
+1836,153,Vitamin D,27.0,20-50 ng/mL,2,Synthetic
+1837,154,Blood Pressure,204.2,90-120 mmHg,1,Real
+1838,154,Blood Pressure,205.3,90-120 mmHg,2,Synthetic
+1839,154,Blood Sugar,90.9,70-140 mg/dL,1,Real
+1840,154,Blood Sugar,94.6,70-140 mg/dL,2,Synthetic
+1841,154,Cholesterol,107.1,125-200 mg/dL,1,Real
+1842,154,Cholesterol,106.6,125-200 mg/dL,2,Synthetic
+1843,154,Creatinine,72.0,0.6-1.3 mg/dL,1,Real
+1844,154,Creatinine,73.2,0.6-1.3 mg/dL,2,Synthetic
+1845,154,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+1846,154,Hemoglobin,14.2,12-17 g/dL,2,Synthetic
+1847,154,Vitamin D,35.7,20-50 ng/mL,1,Synthetic
+1848,154,Vitamin D,34.1,20-50 ng/mL,2,Synthetic
+1849,155,Blood Pressure,131.5,90-120 mmHg,1,Synthetic
+1850,155,Blood Pressure,133.4,90-120 mmHg,2,Synthetic
+1851,155,Blood Sugar,106.1,70-140 mg/dL,1,Synthetic
+1852,155,Blood Sugar,108.3,70-140 mg/dL,2,Synthetic
+1853,155,Cholesterol,207.4,125-200 mg/dL,1,Synthetic
+1854,155,Cholesterol,204.8,125-200 mg/dL,2,Synthetic
+1855,155,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1856,155,Creatinine,0.7,0.6-1.3 mg/dL,2,Synthetic
+1857,155,Hemoglobin,14.4,12-17 g/dL,1,Synthetic
+1858,155,Hemoglobin,14.3,12-17 g/dL,2,Synthetic
+1859,155,Vitamin D,33.5,20-50 ng/mL,1,Synthetic
+1860,155,Vitamin D,32.4,20-50 ng/mL,2,Synthetic
+1861,156,Blood Pressure,163.2,90-120 mmHg,1,Synthetic
+1862,156,Blood Pressure,163.1,90-120 mmHg,2,Synthetic
+1863,156,Blood Sugar,87.3,70-140 mg/dL,1,Synthetic
+1864,156,Blood Sugar,83.9,70-140 mg/dL,2,Synthetic
+1865,156,Cholesterol,170.4,125-200 mg/dL,1,Synthetic
+1866,156,Cholesterol,164.3,125-200 mg/dL,2,Synthetic
+1867,156,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1868,156,Creatinine,0.8,0.6-1.3 mg/dL,2,Synthetic
+1869,156,Hemoglobin,15.8,12-17 g/dL,1,Synthetic
+1870,156,Hemoglobin,16.4,12-17 g/dL,2,Synthetic
+1871,156,Vitamin D,26.7,20-50 ng/mL,1,Synthetic
+1872,156,Vitamin D,25.6,20-50 ng/mL,2,Synthetic
+1873,157,Blood Pressure,132.7,90-120 mmHg,1,Synthetic
+1874,157,Blood Pressure,133.2,90-120 mmHg,2,Synthetic
+1875,157,Blood Sugar,82.4,70-140 mg/dL,1,Synthetic
+1876,157,Blood Sugar,82.7,70-140 mg/dL,2,Synthetic
+1877,157,Cholesterol,166.3,125-200 mg/dL,1,Synthetic
+1878,157,Cholesterol,160.8,125-200 mg/dL,2,Synthetic
+1879,157,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1880,157,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+1881,157,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+1882,157,Hemoglobin,15.8,12-17 g/dL,2,Synthetic
+1883,157,Vitamin D,26.5,20-50 ng/mL,1,Synthetic
+1884,157,Vitamin D,26.2,20-50 ng/mL,2,Synthetic
+1885,158,Blood Pressure,98.4,90-120 mmHg,1,Synthetic
+1886,158,Blood Pressure,95.2,90-120 mmHg,2,Synthetic
+1887,158,Blood Sugar,101.4,70-140 mg/dL,1,Synthetic
+1888,158,Blood Sugar,102.2,70-140 mg/dL,2,Synthetic
+1889,158,Cholesterol,182.4,125-200 mg/dL,1,Synthetic
+1890,158,Cholesterol,184.4,125-200 mg/dL,2,Synthetic
+1891,158,Creatinine,237.4,0.6-1.3 mg/dL,1,Real
+1892,158,Creatinine,237.0,0.6-1.3 mg/dL,2,Synthetic
+1893,158,Hemoglobin,14.6,12-17 g/dL,1,Synthetic
+1894,158,Hemoglobin,16.1,12-17 g/dL,2,Synthetic
+1895,158,Vitamin D,29.9,20-50 ng/mL,1,Synthetic
+1896,158,Vitamin D,30.7,20-50 ng/mL,2,Synthetic
+1897,159,Blood Pressure,156.4,90-120 mmHg,1,Synthetic
+1898,159,Blood Pressure,159.3,90-120 mmHg,2,Synthetic
+1899,159,Blood Sugar,121.5,70-140 mg/dL,1,Synthetic
+1900,159,Blood Sugar,122.0,70-140 mg/dL,2,Synthetic
+1901,159,Cholesterol,205.6,125-200 mg/dL,1,Synthetic
+1902,159,Cholesterol,210.7,125-200 mg/dL,2,Synthetic
+1903,159,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+1904,159,Creatinine,5.7,0.6-1.3 mg/dL,2,Synthetic
+1905,159,Hemoglobin,14.3,12-17 g/dL,1,Synthetic
+1906,159,Hemoglobin,10.9,12-17 g/dL,2,Synthetic
+1907,159,Vitamin D,32.2,20-50 ng/mL,1,Synthetic
+1908,159,Vitamin D,32.0,20-50 ng/mL,2,Synthetic
+1909,160,Blood Pressure,112.2,90-120 mmHg,1,Synthetic
+1910,160,Blood Pressure,117.0,90-120 mmHg,2,Synthetic
+1911,160,Blood Sugar,79.0,70-140 mg/dL,1,Synthetic
+1912,160,Blood Sugar,77.1,70-140 mg/dL,2,Synthetic
+1913,160,Cholesterol,205.6,125-200 mg/dL,1,Synthetic
+1914,160,Cholesterol,206.7,125-200 mg/dL,2,Synthetic
+1915,160,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1916,160,Creatinine,5.4,0.6-1.3 mg/dL,2,Synthetic
+1917,160,Hemoglobin,9.3,12-17 g/dL,1,Synthetic
+1918,160,Hemoglobin,5.8,12-17 g/dL,2,Synthetic
+1919,160,Vitamin D,32.0,20-50 ng/mL,1,Synthetic
+1920,160,Vitamin D,30.2,20-50 ng/mL,2,Synthetic
+1921,161,Blood Pressure,113.1,90-120 mmHg,1,Synthetic
+1922,161,Blood Pressure,114.5,90-120 mmHg,2,Synthetic
+1923,161,Blood Sugar,125.3,70-140 mg/dL,1,Synthetic
+1924,161,Blood Sugar,123.0,70-140 mg/dL,2,Synthetic
+1925,161,Cholesterol,239.7,125-200 mg/dL,1,Synthetic
+1926,161,Cholesterol,237.6,125-200 mg/dL,2,Synthetic
+1927,161,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1928,161,Creatinine,1.3,0.6-1.3 mg/dL,2,Synthetic
+1929,161,Hemoglobin,14.5,12-17 g/dL,1,Synthetic
+1930,161,Hemoglobin,14.9,12-17 g/dL,2,Synthetic
+1931,161,Vitamin D,254.5,20-50 ng/mL,1,Real
+1932,161,Vitamin D,251.8,20-50 ng/mL,2,Synthetic
+1933,162,Blood Pressure,145.4,90-120 mmHg,1,Synthetic
+1934,162,Blood Pressure,144.7,90-120 mmHg,2,Synthetic
+1935,162,Blood Sugar,105.8,70-140 mg/dL,1,Synthetic
+1936,162,Blood Sugar,110.8,70-140 mg/dL,2,Synthetic
+1937,162,Cholesterol,229.3,125-200 mg/dL,1,Synthetic
+1938,162,Cholesterol,229.6,125-200 mg/dL,2,Synthetic
+1939,162,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1940,162,Creatinine,1.8,0.6-1.3 mg/dL,2,Synthetic
+1941,162,Hemoglobin,13.1,12-17 g/dL,1,Synthetic
+1942,162,Hemoglobin,12.9,12-17 g/dL,2,Synthetic
+1943,162,Vitamin D,37.0,20-50 ng/mL,1,Synthetic
+1944,162,Vitamin D,37.6,20-50 ng/mL,2,Synthetic
+1945,163,Blood Pressure,147.1,90-120 mmHg,1,Synthetic
+1946,163,Blood Pressure,150.0,90-120 mmHg,2,Synthetic
+1947,163,Blood Sugar,99.5,70-140 mg/dL,1,Synthetic
+1948,163,Blood Sugar,99.9,70-140 mg/dL,2,Synthetic
+1949,163,Cholesterol,185.1,125-200 mg/dL,1,Synthetic
+1950,163,Cholesterol,183.3,125-200 mg/dL,2,Synthetic
+1951,163,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1952,163,Creatinine,0.9,0.6-1.3 mg/dL,2,Synthetic
+1953,163,Hemoglobin,13.7,12-17 g/dL,1,Synthetic
+1954,163,Hemoglobin,12.6,12-17 g/dL,2,Synthetic
+1955,163,Vitamin D,31.5,20-50 ng/mL,1,Synthetic
+1956,163,Vitamin D,31.0,20-50 ng/mL,2,Synthetic
+1957,164,Blood Pressure,114.2,90-120 mmHg,1,Synthetic
+1958,164,Blood Pressure,112.6,90-120 mmHg,2,Synthetic
+1959,164,Blood Sugar,92.7,70-140 mg/dL,1,Synthetic
+1960,164,Blood Sugar,91.9,70-140 mg/dL,2,Synthetic
+1961,164,Cholesterol,157.6,125-200 mg/dL,1,Synthetic
+1962,164,Cholesterol,159.1,125-200 mg/dL,2,Synthetic
+1963,164,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+1964,164,Creatinine,1.9,0.6-1.3 mg/dL,2,Synthetic
+1965,164,Hemoglobin,9.6,12-17 g/dL,1,Synthetic
+1966,164,Hemoglobin,8.2,12-17 g/dL,2,Synthetic
+1967,164,Vitamin D,200.0,20-50 ng/mL,1,Real
+1968,164,Vitamin D,196.2,20-50 ng/mL,2,Synthetic
+1969,165,Blood Pressure,117.7,90-120 mmHg,1,Synthetic
+1970,165,Blood Pressure,119.5,90-120 mmHg,2,Synthetic
+1971,165,Blood Sugar,152.3,70-140 mg/dL,1,Real
+1972,165,Blood Sugar,156.4,70-140 mg/dL,2,Synthetic
+1973,165,Cholesterol,270.2,125-200 mg/dL,1,Real
+1974,165,Cholesterol,270.2,125-200 mg/dL,2,Synthetic
+1975,165,Creatinine,0.6,0.6-1.3 mg/dL,1,Synthetic
+1976,165,Creatinine,1.8,0.6-1.3 mg/dL,2,Synthetic
+1977,165,Hemoglobin,15.1,12-17 g/dL,1,Synthetic
+1978,165,Hemoglobin,14.3,12-17 g/dL,2,Synthetic
+1979,165,Vitamin D,17.9,20-50 ng/mL,1,Synthetic
+1980,165,Vitamin D,14.9,20-50 ng/mL,2,Synthetic
+1981,166,Blood Pressure,227.0,90-120 mmHg,1,Real
+1982,166,Blood Pressure,228.8,90-120 mmHg,2,Synthetic
+1983,166,Blood Sugar,107.2,70-140 mg/dL,1,Synthetic
+1984,166,Blood Sugar,107.7,70-140 mg/dL,2,Synthetic
+1985,166,Cholesterol,141.8,125-200 mg/dL,1,Synthetic
+1986,166,Cholesterol,144.2,125-200 mg/dL,2,Synthetic
+1987,166,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+1988,166,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+1989,166,Hemoglobin,16.0,12-17 g/dL,1,Synthetic
+1990,166,Hemoglobin,16.0,12-17 g/dL,2,Synthetic
+1991,166,Vitamin D,149.4,20-50 ng/mL,1,Real
+1992,166,Vitamin D,149.1,20-50 ng/mL,2,Synthetic
+1993,167,Blood Pressure,101.6,90-120 mmHg,1,Synthetic
+1994,167,Blood Pressure,105.8,90-120 mmHg,2,Synthetic
+1995,167,Blood Sugar,95.9,70-140 mg/dL,1,Synthetic
+1996,167,Blood Sugar,97.4,70-140 mg/dL,2,Synthetic
+1997,167,Cholesterol,237.6,125-200 mg/dL,1,Synthetic
+1998,167,Cholesterol,249.9,125-200 mg/dL,2,Synthetic
+1999,167,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+2000,167,Creatinine,3.6,0.6-1.3 mg/dL,2,Synthetic
+2001,167,Hemoglobin,15.8,12-17 g/dL,1,Synthetic
+2002,167,Hemoglobin,14.6,12-17 g/dL,2,Synthetic
+2003,167,Vitamin D,23.2,20-50 ng/mL,1,Synthetic
+2004,167,Vitamin D,20.4,20-50 ng/mL,2,Synthetic
+2005,168,Blood Pressure,147.5,90-120 mmHg,1,Synthetic
+2006,168,Blood Pressure,147.3,90-120 mmHg,2,Synthetic
+2007,168,Blood Sugar,112.5,70-140 mg/dL,1,Synthetic
+2008,168,Blood Sugar,113.3,70-140 mg/dL,2,Synthetic
+2009,168,Cholesterol,220.4,125-200 mg/dL,1,Synthetic
+2010,168,Cholesterol,218.5,125-200 mg/dL,2,Synthetic
+2011,168,Creatinine,244.1,0.6-1.3 mg/dL,1,Real
+2012,168,Creatinine,245.2,0.6-1.3 mg/dL,2,Synthetic
+2013,168,Hemoglobin,14.2,12-17 g/dL,1,Synthetic
+2014,168,Hemoglobin,13.5,12-17 g/dL,2,Synthetic
+2015,168,Vitamin D,23.2,20-50 ng/mL,1,Synthetic
+2016,168,Vitamin D,21.9,20-50 ng/mL,2,Synthetic
+2017,169,Blood Pressure,118.3,90-120 mmHg,1,Synthetic
+2018,169,Blood Pressure,115.7,90-120 mmHg,2,Synthetic
+2019,169,Blood Sugar,108.0,70-140 mg/dL,1,Synthetic
+2020,169,Blood Sugar,106.6,70-140 mg/dL,2,Synthetic
+2021,169,Cholesterol,201.5,125-200 mg/dL,1,Synthetic
+2022,169,Cholesterol,197.6,125-200 mg/dL,2,Synthetic
+2023,169,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+2024,169,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+2025,169,Hemoglobin,13.2,12-17 g/dL,1,Synthetic
+2026,169,Hemoglobin,13.6,12-17 g/dL,2,Synthetic
+2027,169,Vitamin D,14.1,20-50 ng/mL,1,Synthetic
+2028,169,Vitamin D,15.0,20-50 ng/mL,2,Synthetic
+2029,170,Blood Pressure,127.5,90-120 mmHg,1,Synthetic
+2030,170,Blood Pressure,125.6,90-120 mmHg,2,Synthetic
+2031,170,Blood Sugar,167.4,70-140 mg/dL,1,Synthetic
+2032,170,Blood Sugar,168.8,70-140 mg/dL,2,Synthetic
+2033,170,Cholesterol,199.6,125-200 mg/dL,1,Synthetic
+2034,170,Cholesterol,192.9,125-200 mg/dL,2,Synthetic
+2035,170,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+2036,170,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+2037,170,Hemoglobin,18.7,12-17 g/dL,1,Synthetic
+2038,170,Hemoglobin,19.5,12-17 g/dL,2,Synthetic
+2039,170,Vitamin D,29.7,20-50 ng/mL,1,Synthetic
+2040,170,Vitamin D,28.2,20-50 ng/mL,2,Synthetic
+2041,171,Blood Pressure,116.9,90-120 mmHg,1,Synthetic
+2042,171,Blood Pressure,118.2,90-120 mmHg,2,Synthetic
+2043,171,Blood Sugar,77.2,70-140 mg/dL,1,Synthetic
+2044,171,Blood Sugar,78.1,70-140 mg/dL,2,Synthetic
+2045,171,Cholesterol,161.7,125-200 mg/dL,1,Synthetic
+2046,171,Cholesterol,167.3,125-200 mg/dL,2,Synthetic
+2047,171,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+2048,171,Creatinine,2.4,0.6-1.3 mg/dL,2,Synthetic
+2049,171,Hemoglobin,14.9,12-17 g/dL,1,Synthetic
+2050,171,Hemoglobin,13.5,12-17 g/dL,2,Synthetic
+2051,171,Vitamin D,222.4,20-50 ng/mL,1,Real
+2052,171,Vitamin D,222.1,20-50 ng/mL,2,Synthetic
+2053,172,Blood Pressure,123.2,90-120 mmHg,1,Synthetic
+2054,172,Blood Pressure,121.9,90-120 mmHg,2,Synthetic
+2055,172,Blood Sugar,284.1,70-140 mg/dL,1,Real
+2056,172,Blood Sugar,283.4,70-140 mg/dL,2,Synthetic
+2057,172,Cholesterol,136.5,125-200 mg/dL,1,Real
+2058,172,Cholesterol,136.2,125-200 mg/dL,2,Synthetic
+2059,172,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2060,172,Creatinine,0.4,0.6-1.3 mg/dL,2,Synthetic
+2061,172,Hemoglobin,15.9,12-17 g/dL,1,Synthetic
+2062,172,Hemoglobin,16.2,12-17 g/dL,2,Synthetic
+2063,172,Vitamin D,19.6,20-50 ng/mL,1,Synthetic
+2064,172,Vitamin D,21.8,20-50 ng/mL,2,Synthetic
+2065,173,Blood Pressure,132.5,90-120 mmHg,1,Synthetic
+2066,173,Blood Pressure,135.3,90-120 mmHg,2,Synthetic
+2067,173,Blood Sugar,96.6,70-140 mg/dL,1,Synthetic
+2068,173,Blood Sugar,96.4,70-140 mg/dL,2,Synthetic
+2069,173,Cholesterol,214.9,125-200 mg/dL,1,Synthetic
+2070,173,Cholesterol,219.2,125-200 mg/dL,2,Synthetic
+2071,173,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+2072,173,Creatinine,3.7,0.6-1.3 mg/dL,2,Synthetic
+2073,173,Hemoglobin,58.1,12-17 g/dL,1,Real
+2074,173,Hemoglobin,55.1,12-17 g/dL,2,Synthetic
+2075,173,Vitamin D,22.2,20-50 ng/mL,1,Synthetic
+2076,173,Vitamin D,22.9,20-50 ng/mL,2,Synthetic
+2077,174,Blood Pressure,144.3,90-120 mmHg,1,Synthetic
+2078,174,Blood Pressure,149.9,90-120 mmHg,2,Synthetic
+2079,174,Blood Sugar,85.8,70-140 mg/dL,1,Synthetic
+2080,174,Blood Sugar,92.0,70-140 mg/dL,2,Synthetic
+2081,174,Cholesterol,217.9,125-200 mg/dL,1,Synthetic
+2082,174,Cholesterol,217.3,125-200 mg/dL,2,Synthetic
+2083,174,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+2084,174,Creatinine,2.6,0.6-1.3 mg/dL,2,Synthetic
+2085,174,Hemoglobin,12.7,12-17 g/dL,1,Synthetic
+2086,174,Hemoglobin,9.1,12-17 g/dL,2,Synthetic
+2087,174,Vitamin D,34.8,20-50 ng/mL,1,Synthetic
+2088,174,Vitamin D,30.8,20-50 ng/mL,2,Synthetic
+2089,175,Blood Pressure,125.2,90-120 mmHg,1,Synthetic
+2090,175,Blood Pressure,123.6,90-120 mmHg,2,Synthetic
+2091,175,Blood Sugar,79.5,70-140 mg/dL,1,Synthetic
+2092,175,Blood Sugar,81.9,70-140 mg/dL,2,Synthetic
+2093,175,Cholesterol,192.6,125-200 mg/dL,1,Synthetic
+2094,175,Cholesterol,189.5,125-200 mg/dL,2,Synthetic
+2095,175,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2096,175,Creatinine,0.6,0.6-1.3 mg/dL,2,Synthetic
+2097,175,Hemoglobin,15.5,12-17 g/dL,1,Synthetic
+2098,175,Hemoglobin,15.8,12-17 g/dL,2,Synthetic
+2099,175,Vitamin D,8.1,20-50 ng/mL,1,Synthetic
+2100,175,Vitamin D,9.0,20-50 ng/mL,2,Synthetic
+2101,176,Blood Pressure,151.5,90-120 mmHg,1,Synthetic
+2102,176,Blood Pressure,157.1,90-120 mmHg,2,Synthetic
+2103,176,Blood Sugar,122.7,70-140 mg/dL,1,Synthetic
+2104,176,Blood Sugar,125.9,70-140 mg/dL,2,Synthetic
+2105,176,Cholesterol,194.7,125-200 mg/dL,1,Real
+2106,176,Cholesterol,193.3,125-200 mg/dL,2,Synthetic
+2107,176,Creatinine,82.2,0.6-1.3 mg/dL,1,Real
+2108,176,Creatinine,84.7,0.6-1.3 mg/dL,2,Synthetic
+2109,176,Hemoglobin,12.5,12-17 g/dL,1,Synthetic
+2110,176,Hemoglobin,9.7,12-17 g/dL,2,Synthetic
+2111,176,Vitamin D,16.7,20-50 ng/mL,1,Synthetic
+2112,176,Vitamin D,14.7,20-50 ng/mL,2,Synthetic
+2113,177,Blood Pressure,144.7,90-120 mmHg,1,Synthetic
+2114,177,Blood Pressure,141.9,90-120 mmHg,2,Synthetic
+2115,177,Blood Sugar,107.3,70-140 mg/dL,1,Synthetic
+2116,177,Blood Sugar,108.4,70-140 mg/dL,2,Synthetic
+2117,177,Cholesterol,178.2,125-200 mg/dL,1,Synthetic
+2118,177,Cholesterol,182.5,125-200 mg/dL,2,Synthetic
+2119,177,Creatinine,0.7,0.6-1.3 mg/dL,1,Synthetic
+2120,177,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+2121,177,Hemoglobin,15.2,12-17 g/dL,1,Synthetic
+2122,177,Hemoglobin,16.1,12-17 g/dL,2,Synthetic
+2123,177,Vitamin D,28.4,20-50 ng/mL,1,Synthetic
+2124,177,Vitamin D,30.2,20-50 ng/mL,2,Synthetic
+2125,178,Blood Pressure,149.8,90-120 mmHg,1,Synthetic
+2126,178,Blood Pressure,151.0,90-120 mmHg,2,Synthetic
+2127,178,Blood Sugar,72.0,70-140 mg/dL,1,Synthetic
+2128,178,Blood Sugar,71.6,70-140 mg/dL,2,Synthetic
+2129,178,Cholesterol,201.2,125-200 mg/dL,1,Synthetic
+2130,178,Cholesterol,200.5,125-200 mg/dL,2,Synthetic
+2131,178,Creatinine,0.5,0.6-1.3 mg/dL,1,Synthetic
+2132,178,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+2133,178,Hemoglobin,12.8,12-17 g/dL,1,Synthetic
+2134,178,Hemoglobin,13.5,12-17 g/dL,2,Synthetic
+2135,178,Vitamin D,29.3,20-50 ng/mL,1,Synthetic
+2136,178,Vitamin D,28.6,20-50 ng/mL,2,Synthetic
+2137,179,Blood Pressure,63.0,90-120 mmHg,1,Real
+2138,179,Blood Pressure,63.4,90-120 mmHg,2,Synthetic
+2139,179,Blood Sugar,102.4,70-140 mg/dL,1,Synthetic
+2140,179,Blood Sugar,102.0,70-140 mg/dL,2,Synthetic
+2141,179,Cholesterol,207.9,125-200 mg/dL,1,Synthetic
+2142,179,Cholesterol,210.6,125-200 mg/dL,2,Synthetic
+2143,179,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+2144,179,Creatinine,0.6,0.6-1.3 mg/dL,2,Synthetic
+2145,179,Hemoglobin,12.4,12-17 g/dL,1,Synthetic
+2146,179,Hemoglobin,13.3,12-17 g/dL,2,Synthetic
+2147,179,Vitamin D,25.7,20-50 ng/mL,1,Synthetic
+2148,179,Vitamin D,24.4,20-50 ng/mL,2,Synthetic
+2149,180,Blood Pressure,115.3,90-120 mmHg,1,Synthetic
+2150,180,Blood Pressure,115.8,90-120 mmHg,2,Synthetic
+2151,180,Blood Sugar,94.1,70-140 mg/dL,1,Synthetic
+2152,180,Blood Sugar,96.0,70-140 mg/dL,2,Synthetic
+2153,180,Cholesterol,187.7,125-200 mg/dL,1,Synthetic
+2154,180,Cholesterol,183.9,125-200 mg/dL,2,Synthetic
+2155,180,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2156,180,Creatinine,5.2,0.6-1.3 mg/dL,2,Synthetic
+2157,180,Hemoglobin,14.3,12-17 g/dL,1,Synthetic
+2158,180,Hemoglobin,10.9,12-17 g/dL,2,Synthetic
+2159,180,Vitamin D,45.6,20-50 ng/mL,1,Synthetic
+2160,180,Vitamin D,45.0,20-50 ng/mL,2,Synthetic
+2161,181,Blood Pressure,113.2,90-120 mmHg,1,Synthetic
+2162,181,Blood Pressure,114.9,90-120 mmHg,2,Synthetic
+2163,181,Blood Sugar,108.3,70-140 mg/dL,1,Synthetic
+2164,181,Blood Sugar,107.3,70-140 mg/dL,2,Synthetic
+2165,181,Cholesterol,195.5,125-200 mg/dL,1,Real
+2166,181,Cholesterol,196.0,125-200 mg/dL,2,Synthetic
+2167,181,Creatinine,0.6,0.6-1.3 mg/dL,1,Synthetic
+2168,181,Creatinine,0.1,0.6-1.3 mg/dL,2,Synthetic
+2169,181,Hemoglobin,11.5,12-17 g/dL,1,Synthetic
+2170,181,Hemoglobin,12.3,12-17 g/dL,2,Synthetic
+2171,181,Vitamin D,16.4,20-50 ng/mL,1,Synthetic
+2172,181,Vitamin D,14.7,20-50 ng/mL,2,Synthetic
+2173,182,Blood Pressure,268.0,90-120 mmHg,1,Real
+2174,182,Blood Pressure,269.6,90-120 mmHg,2,Synthetic
+2175,182,Blood Sugar,190.1,70-140 mg/dL,1,Synthetic
+2176,182,Blood Sugar,193.5,70-140 mg/dL,2,Synthetic
+2177,182,Cholesterol,216.0,125-200 mg/dL,1,Synthetic
+2178,182,Cholesterol,217.2,125-200 mg/dL,2,Synthetic
+2179,182,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2180,182,Creatinine,1.8,0.6-1.3 mg/dL,2,Synthetic
+2181,182,Hemoglobin,16.0,12-17 g/dL,1,Synthetic
+2182,182,Hemoglobin,13.8,12-17 g/dL,2,Synthetic
+2183,182,Vitamin D,34.9,20-50 ng/mL,1,Synthetic
+2184,182,Vitamin D,35.4,20-50 ng/mL,2,Synthetic
+2185,183,Blood Pressure,157.0,90-120 mmHg,1,Synthetic
+2186,183,Blood Pressure,155.5,90-120 mmHg,2,Synthetic
+2187,183,Blood Sugar,95.8,70-140 mg/dL,1,Synthetic
+2188,183,Blood Sugar,95.1,70-140 mg/dL,2,Synthetic
+2189,183,Cholesterol,199.7,125-200 mg/dL,1,Synthetic
+2190,183,Cholesterol,201.6,125-200 mg/dL,2,Synthetic
+2191,183,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+2192,183,Creatinine,4.3,0.6-1.3 mg/dL,2,Synthetic
+2193,183,Hemoglobin,13.4,12-17 g/dL,1,Synthetic
+2194,183,Hemoglobin,11.7,12-17 g/dL,2,Synthetic
+2195,183,Vitamin D,29.1,20-50 ng/mL,1,Synthetic
+2196,183,Vitamin D,27.8,20-50 ng/mL,2,Synthetic
+2197,184,Blood Pressure,99.1,90-120 mmHg,1,Synthetic
+2198,184,Blood Pressure,102.9,90-120 mmHg,2,Synthetic
+2199,184,Blood Sugar,93.8,70-140 mg/dL,1,Synthetic
+2200,184,Blood Sugar,96.1,70-140 mg/dL,2,Synthetic
+2201,184,Cholesterol,146.7,125-200 mg/dL,1,Synthetic
+2202,184,Cholesterol,150.8,125-200 mg/dL,2,Synthetic
+2203,184,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2204,184,Creatinine,4.4,0.6-1.3 mg/dL,2,Synthetic
+2205,184,Hemoglobin,14.6,12-17 g/dL,1,Synthetic
+2206,184,Hemoglobin,12.6,12-17 g/dL,2,Synthetic
+2207,184,Vitamin D,15.0,20-50 ng/mL,1,Synthetic
+2208,184,Vitamin D,12.0,20-50 ng/mL,2,Synthetic
+2209,185,Blood Pressure,127.2,90-120 mmHg,1,Synthetic
+2210,185,Blood Pressure,128.8,90-120 mmHg,2,Synthetic
+2211,185,Blood Sugar,89.3,70-140 mg/dL,1,Synthetic
+2212,185,Blood Sugar,89.6,70-140 mg/dL,2,Synthetic
+2213,185,Cholesterol,211.0,125-200 mg/dL,1,Synthetic
+2214,185,Cholesterol,202.2,125-200 mg/dL,2,Synthetic
+2215,185,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+2216,185,Creatinine,2.2,0.6-1.3 mg/dL,2,Synthetic
+2217,185,Hemoglobin,12.5,12-17 g/dL,1,Synthetic
+2218,185,Hemoglobin,10.2,12-17 g/dL,2,Synthetic
+2219,185,Vitamin D,34.5,20-50 ng/mL,1,Synthetic
+2220,185,Vitamin D,33.3,20-50 ng/mL,2,Synthetic
+2221,186,Blood Pressure,116.5,90-120 mmHg,1,Synthetic
+2222,186,Blood Pressure,116.1,90-120 mmHg,2,Synthetic
+2223,186,Blood Sugar,138.0,70-140 mg/dL,1,Synthetic
+2224,186,Blood Sugar,140.3,70-140 mg/dL,2,Synthetic
+2225,186,Cholesterol,187.6,125-200 mg/dL,1,Synthetic
+2226,186,Cholesterol,186.0,125-200 mg/dL,2,Synthetic
+2227,186,Creatinine,248.7,0.6-1.3 mg/dL,1,Real
+2228,186,Creatinine,251.7,0.6-1.3 mg/dL,2,Synthetic
+2229,186,Hemoglobin,14.9,12-17 g/dL,1,Synthetic
+2230,186,Hemoglobin,13.4,12-17 g/dL,2,Synthetic
+2231,186,Vitamin D,20.3,20-50 ng/mL,1,Synthetic
+2232,186,Vitamin D,19.5,20-50 ng/mL,2,Synthetic
+2233,187,Blood Pressure,140.8,90-120 mmHg,1,Synthetic
+2234,187,Blood Pressure,143.7,90-120 mmHg,2,Synthetic
+2235,187,Blood Sugar,223.7,70-140 mg/dL,1,Real
+2236,187,Blood Sugar,223.3,70-140 mg/dL,2,Synthetic
+2237,187,Cholesterol,201.6,125-200 mg/dL,1,Synthetic
+2238,187,Cholesterol,199.4,125-200 mg/dL,2,Synthetic
+2239,187,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+2240,187,Creatinine,3.1,0.6-1.3 mg/dL,2,Synthetic
+2241,187,Hemoglobin,13.5,12-17 g/dL,1,Synthetic
+2242,187,Hemoglobin,12.1,12-17 g/dL,2,Synthetic
+2243,187,Vitamin D,253.7,20-50 ng/mL,1,Real
+2244,187,Vitamin D,251.2,20-50 ng/mL,2,Synthetic
+2245,188,Blood Pressure,120.7,90-120 mmHg,1,Synthetic
+2246,188,Blood Pressure,120.4,90-120 mmHg,2,Synthetic
+2247,188,Blood Sugar,94.4,70-140 mg/dL,1,Synthetic
+2248,188,Blood Sugar,97.7,70-140 mg/dL,2,Synthetic
+2249,188,Cholesterol,200.6,125-200 mg/dL,1,Synthetic
+2250,188,Cholesterol,208.1,125-200 mg/dL,2,Synthetic
+2251,188,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+2252,188,Creatinine,2.5,0.6-1.3 mg/dL,2,Synthetic
+2253,188,Hemoglobin,15.0,12-17 g/dL,1,Synthetic
+2254,188,Hemoglobin,11.8,12-17 g/dL,2,Synthetic
+2255,188,Vitamin D,208.5,20-50 ng/mL,1,Real
+2256,188,Vitamin D,203.5,20-50 ng/mL,2,Synthetic
+2257,189,Blood Pressure,273.7,90-120 mmHg,1,Real
+2258,189,Blood Pressure,280.5,90-120 mmHg,2,Synthetic
+2259,189,Blood Sugar,111.0,70-140 mg/dL,1,Synthetic
+2260,189,Blood Sugar,111.5,70-140 mg/dL,2,Synthetic
+2261,189,Cholesterol,176.9,125-200 mg/dL,1,Synthetic
+2262,189,Cholesterol,181.3,125-200 mg/dL,2,Synthetic
+2263,189,Creatinine,0.8,0.6-1.3 mg/dL,1,Synthetic
+2264,189,Creatinine,4.0,0.6-1.3 mg/dL,2,Synthetic
+2265,189,Hemoglobin,14.8,12-17 g/dL,1,Synthetic
+2266,189,Hemoglobin,12.0,12-17 g/dL,2,Synthetic
+2267,189,Vitamin D,25.2,20-50 ng/mL,1,Synthetic
+2268,189,Vitamin D,22.5,20-50 ng/mL,2,Synthetic
+2269,190,Blood Pressure,131.6,90-120 mmHg,1,Real
+2270,190,Blood Pressure,130.2,90-120 mmHg,2,Synthetic
+2271,190,Blood Sugar,69.6,70-140 mg/dL,1,Synthetic
+2272,190,Blood Sugar,72.8,70-140 mg/dL,2,Synthetic
+2273,190,Cholesterol,186.6,125-200 mg/dL,1,Synthetic
+2274,190,Cholesterol,189.9,125-200 mg/dL,2,Synthetic
+2275,190,Creatinine,0.7,0.6-1.3 mg/dL,1,Synthetic
+2276,190,Creatinine,0.3,0.6-1.3 mg/dL,2,Synthetic
+2277,190,Hemoglobin,249.1,12-17 g/dL,1,Real
+2278,190,Hemoglobin,250.2,12-17 g/dL,2,Synthetic
+2279,190,Vitamin D,18.7,20-50 ng/mL,1,Synthetic
+2280,190,Vitamin D,18.5,20-50 ng/mL,2,Synthetic
+2281,191,Blood Pressure,169.0,90-120 mmHg,1,Synthetic
+2282,191,Blood Pressure,170.6,90-120 mmHg,2,Synthetic
+2283,191,Blood Sugar,103.4,70-140 mg/dL,1,Synthetic
+2284,191,Blood Sugar,105.3,70-140 mg/dL,2,Synthetic
+2285,191,Cholesterol,197.5,125-200 mg/dL,1,Synthetic
+2286,191,Cholesterol,204.5,125-200 mg/dL,2,Synthetic
+2287,191,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2288,191,Creatinine,3.6,0.6-1.3 mg/dL,2,Synthetic
+2289,191,Hemoglobin,13.1,12-17 g/dL,1,Synthetic
+2290,191,Hemoglobin,9.8,12-17 g/dL,2,Synthetic
+2291,191,Vitamin D,30.1,20-50 ng/mL,1,Synthetic
+2292,191,Vitamin D,26.6,20-50 ng/mL,2,Synthetic
+2293,192,Blood Pressure,149.5,90-120 mmHg,1,Synthetic
+2294,192,Blood Pressure,154.7,90-120 mmHg,2,Synthetic
+2295,192,Blood Sugar,86.8,70-140 mg/dL,1,Synthetic
+2296,192,Blood Sugar,88.2,70-140 mg/dL,2,Synthetic
+2297,192,Cholesterol,244.4,125-200 mg/dL,1,Synthetic
+2298,192,Cholesterol,242.1,125-200 mg/dL,2,Synthetic
+2299,192,Creatinine,1.2,0.6-1.3 mg/dL,1,Synthetic
+2300,192,Creatinine,2.9,0.6-1.3 mg/dL,2,Synthetic
+2301,192,Hemoglobin,15.6,12-17 g/dL,1,Synthetic
+2302,192,Hemoglobin,13.5,12-17 g/dL,2,Synthetic
+2303,192,Vitamin D,32.6,20-50 ng/mL,1,Synthetic
+2304,192,Vitamin D,30.0,20-50 ng/mL,2,Synthetic
+2305,193,Blood Pressure,150.5,90-120 mmHg,1,Synthetic
+2306,193,Blood Pressure,151.5,90-120 mmHg,2,Synthetic
+2307,193,Blood Sugar,76.6,70-140 mg/dL,1,Synthetic
+2308,193,Blood Sugar,78.2,70-140 mg/dL,2,Synthetic
+2309,193,Cholesterol,172.9,125-200 mg/dL,1,Real
+2310,193,Cholesterol,171.6,125-200 mg/dL,2,Synthetic
+2311,193,Creatinine,0.9,0.6-1.3 mg/dL,1,Synthetic
+2312,193,Creatinine,3.2,0.6-1.3 mg/dL,2,Synthetic
+2313,193,Hemoglobin,15.5,12-17 g/dL,1,Synthetic
+2314,193,Hemoglobin,13.8,12-17 g/dL,2,Synthetic
+2315,193,Vitamin D,23.4,20-50 ng/mL,1,Synthetic
+2316,193,Vitamin D,19.7,20-50 ng/mL,2,Synthetic
+2317,194,Blood Pressure,132.0,90-120 mmHg,1,Synthetic
+2318,194,Blood Pressure,134.7,90-120 mmHg,2,Synthetic
+2319,194,Blood Sugar,85.9,70-140 mg/dL,1,Synthetic
+2320,194,Blood Sugar,85.0,70-140 mg/dL,2,Synthetic
+2321,194,Cholesterol,161.5,125-200 mg/dL,1,Real
+2322,194,Cholesterol,167.6,125-200 mg/dL,2,Synthetic
+2323,194,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2324,194,Creatinine,2.6,0.6-1.3 mg/dL,2,Synthetic
+2325,194,Hemoglobin,14.0,12-17 g/dL,1,Synthetic
+2326,194,Hemoglobin,13.8,12-17 g/dL,2,Synthetic
+2327,194,Vitamin D,137.7,20-50 ng/mL,1,Real
+2328,194,Vitamin D,133.6,20-50 ng/mL,2,Synthetic
+2329,195,Blood Pressure,117.7,90-120 mmHg,1,Synthetic
+2330,195,Blood Pressure,119.1,90-120 mmHg,2,Synthetic
+2331,195,Blood Sugar,85.3,70-140 mg/dL,1,Synthetic
+2332,195,Blood Sugar,92.6,70-140 mg/dL,2,Synthetic
+2333,195,Cholesterol,194.9,125-200 mg/dL,1,Synthetic
+2334,195,Cholesterol,189.6,125-200 mg/dL,2,Synthetic
+2335,195,Creatinine,283.0,0.6-1.3 mg/dL,1,Real
+2336,195,Creatinine,284.4,0.6-1.3 mg/dL,2,Synthetic
+2337,195,Hemoglobin,14.6,12-17 g/dL,1,Synthetic
+2338,195,Hemoglobin,13.3,12-17 g/dL,2,Synthetic
+2339,195,Vitamin D,23.3,20-50 ng/mL,1,Synthetic
+2340,195,Vitamin D,22.5,20-50 ng/mL,2,Synthetic
+2341,196,Blood Pressure,89.7,90-120 mmHg,1,Real
+2342,196,Blood Pressure,93.4,90-120 mmHg,2,Synthetic
+2343,196,Blood Sugar,108.6,70-140 mg/dL,1,Synthetic
+2344,196,Blood Sugar,109.4,70-140 mg/dL,2,Synthetic
+2345,196,Cholesterol,155.9,125-200 mg/dL,1,Synthetic
+2346,196,Cholesterol,160.0,125-200 mg/dL,2,Synthetic
+2347,196,Creatinine,1.4,0.6-1.3 mg/dL,1,Synthetic
+2348,196,Creatinine,4.5,0.6-1.3 mg/dL,2,Synthetic
+2349,196,Hemoglobin,12.8,12-17 g/dL,1,Synthetic
+2350,196,Hemoglobin,9.0,12-17 g/dL,2,Synthetic
+2351,196,Vitamin D,39.6,20-50 ng/mL,1,Synthetic
+2352,196,Vitamin D,39.4,20-50 ng/mL,2,Synthetic
+2353,197,Blood Pressure,130.1,90-120 mmHg,1,Synthetic
+2354,197,Blood Pressure,131.5,90-120 mmHg,2,Synthetic
+2355,197,Blood Sugar,185.3,70-140 mg/dL,1,Real
+2356,197,Blood Sugar,188.3,70-140 mg/dL,2,Synthetic
+2357,197,Cholesterol,191.9,125-200 mg/dL,1,Synthetic
+2358,197,Cholesterol,193.1,125-200 mg/dL,2,Synthetic
+2359,197,Creatinine,1.0,0.6-1.3 mg/dL,1,Synthetic
+2360,197,Creatinine,1.3,0.6-1.3 mg/dL,2,Synthetic
+2361,197,Hemoglobin,12.8,12-17 g/dL,1,Synthetic
+2362,197,Hemoglobin,11.3,12-17 g/dL,2,Synthetic
+2363,197,Vitamin D,17.6,20-50 ng/mL,1,Synthetic
+2364,197,Vitamin D,15.8,20-50 ng/mL,2,Synthetic
+2365,198,Blood Pressure,159.8,90-120 mmHg,1,Synthetic
+2366,198,Blood Pressure,160.9,90-120 mmHg,2,Synthetic
+2367,198,Blood Sugar,106.0,70-140 mg/dL,1,Synthetic
+2368,198,Blood Sugar,107.1,70-140 mg/dL,2,Synthetic
+2369,198,Cholesterol,189.1,125-200 mg/dL,1,Synthetic
+2370,198,Cholesterol,198.3,125-200 mg/dL,2,Synthetic
+2371,198,Creatinine,0.7,0.6-1.3 mg/dL,1,Synthetic
+2372,198,Creatinine,1.0,0.6-1.3 mg/dL,2,Synthetic
+2373,198,Hemoglobin,12.8,12-17 g/dL,1,Synthetic
+2374,198,Hemoglobin,11.1,12-17 g/dL,2,Synthetic
+2375,198,Vitamin D,134.2,20-50 ng/mL,1,Real
+2376,198,Vitamin D,132.7,20-50 ng/mL,2,Synthetic
+2377,199,Blood Pressure,124.6,90-120 mmHg,1,Synthetic
+2378,199,Blood Pressure,128.6,90-120 mmHg,2,Synthetic
+2379,199,Blood Sugar,166.5,70-140 mg/dL,1,Synthetic
+2380,199,Blood Sugar,167.2,70-140 mg/dL,2,Synthetic
+2381,199,Cholesterol,206.6,125-200 mg/dL,1,Real
+2382,199,Cholesterol,209.0,125-200 mg/dL,2,Synthetic
+2383,199,Creatinine,57.7,0.6-1.3 mg/dL,1,Real
+2384,199,Creatinine,57.6,0.6-1.3 mg/dL,2,Synthetic
+2385,199,Hemoglobin,13.9,12-17 g/dL,1,Synthetic
+2386,199,Hemoglobin,13.1,12-17 g/dL,2,Synthetic
+2387,199,Vitamin D,20.9,20-50 ng/mL,1,Synthetic
+2388,199,Vitamin D,21.1,20-50 ng/mL,2,Synthetic
+2389,200,Blood Pressure,164.0,90-120 mmHg,1,Synthetic
+2390,200,Blood Pressure,166.9,90-120 mmHg,2,Synthetic
+2391,200,Blood Sugar,95.5,70-140 mg/dL,1,Real
+2392,200,Blood Sugar,98.9,70-140 mg/dL,2,Synthetic
+2393,200,Cholesterol,222.0,125-200 mg/dL,1,Synthetic
+2394,200,Cholesterol,215.4,125-200 mg/dL,2,Synthetic
+2395,200,Creatinine,1.1,0.6-1.3 mg/dL,1,Synthetic
+2396,200,Creatinine,3.7,0.6-1.3 mg/dL,2,Synthetic
+2397,200,Hemoglobin,16.5,12-17 g/dL,1,Synthetic
+2398,200,Hemoglobin,14.7,12-17 g/dL,2,Synthetic
+2399,200,Vitamin D,47.9,20-50 ng/mL,1,Synthetic
+2400,200,Vitamin D,45.7,20-50 ng/mL,2,Synthetic
